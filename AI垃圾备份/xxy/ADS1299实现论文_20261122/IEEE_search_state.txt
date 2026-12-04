@@ -1,0 +1,1606 @@
+URL: https://ieeexplore.ieee.org/search/searchresult.jsp?queryText=ADS1299
+
+url: https://ieeexplore.ieee.org/search/searchresult.jsp?queryText=ADS1299
+title: IEEE Xplore Search Results
+viewport: 1707x842
+page_scroll: 0↑ 8.1↓
+---
+<body />
+  <div />
+    [1]<button>Skip to main content</button>
+  <div id=lightningjs-usabilla_live />
+    <div />
+      |iframe|<iframe id=lightningjs-frame-usabilla_live />
+  |iframe|<iframe name=__uspapiLocator />
+  <div id=global-notification />
+    <div />
+      [3]<a aria-label=close message button />
+        [2]<i />
+  <div id=LayoutWrapper />
+    <div />
+      <div />
+        <div />
+          <div />
+            <xpl-root />
+              <div />
+                [4]<button>Skip to Main Content</button>
+              <header />
+                <xpl-meta-nav />
+                  <div />
+                    <div />
+                      <div />
+                        <div />
+                          <ul />
+                            <li />
+                              [5]<a href=https://www.ieee.org/ id=u-home>IEEE.org</a>
+                            <li />
+                              [6]<a href=/Xplore/home.jsp />
+                                IEEE
+                                <em>Xplore</em>
+                            <li />
+                              [7]<a href=https://standards.ieee.org/ id=u-standards>IEEE SA</a>
+                            <li />
+                              [8]<a href=https://spectrum.ieee.org/ id=u-spectrum>IEEE Spectrum</a>
+                            <li />
+                              [9]<a href=https://www.ieee.org/sitemap.html id=u-more>More Sites</a>
+                        <div />
+                          <div />
+                            <ul />
+                              <li />
+                                [10]<a href=https://www.ieee.org/give>Donate</a>
+                              <li id=global-header-cart-count />
+                                [12]<a title=View Cart tabindex=0 href=https://www.ieee.org/cart/public/myCart/page.html?refSite=https://ieeexplore.ieee.org&refSiteName=IEEE%20Xplore />
+                                  [11]<span id=cartCount>Cart</span>
+                                <div id=mc_ieee-mini-cart-include_wrapper />
+                                  [13]<a tabindex=0 />
+                              <li />
+                                [15]<a title=Create Account />
+                                  [14]<i />
+                              <li />
+                                [17]<a title=Sign In />
+                                  [16]<i />
+                              <li />
+                                [18]<a title=Create Account>Create Account</a>
+                              <li />
+                                [19]<a title=Sign In>Personal Sign In</a>
+                <xpl-header />
+                  <div />
+                    <xpl-navbar />
+                      <div />
+                        <div />
+                          <div />
+                            [21]<a />
+                              [20]<i />
+                          <div />
+                            <div />
+                              <div />
+                                <xpl-xplore-logo />
+                                  <div />
+                                    [22]<a title=Delivering full text access to the world's highest quality technical literature in engineering and technology alt=IEEE Advancing Technology for Humanity href=/Xplore/home.jsp />
+                              <div />
+                                <nav />
+                                  <ul />
+                                    <li />
+                                      <div />
+                                        [23]<button id=mainMenu1 aria-expanded=false>Browse</button>
+                                    <li />
+                                      <div />
+                                        [24]<button id=mainMenu2 aria-expanded=false>My Settings</button>
+                                    <li />
+                                      <div />
+                                        [25]<button id=mainMenu3 aria-expanded=false>Help</button>
+                          <div />
+                            <div />
+                              <xpl-institution-details />
+                                <div />
+                                  <div />
+                                    <div />
+                                      <div />
+                                        <span />
+                                          <span>Access provided by:</span>
+                                          <div title=Nanjing University>Nanjing University</div>
+                                      <div />
+                                        [26]<a title=Sign Out href=/servlet/Login?logout=/Xplore/guesthome.jsp>Sign Out</a>
+                        <div />
+                          <div />
+                            <xpl-institution-details />
+                              <div />
+                                <div />
+                                  <div />
+                                    <div />
+                                      <span />
+                                        <span>Access provided by:</span>
+                                        <div>Nanjing University</div>
+                                    <div />
+                                      [27]<a title=Sign Out href=/servlet/Login?logout=/Xplore/guesthome.jsp>Sign Out</a>
+                    <div />
+                      <div id=global-search-comp />
+                        <xpl-search-bar-migr />
+                          <div />
+                            <form role=search />
+                              <div />
+                                <label />
+                                  [37]<select name=searchType value=All options=[All|Books|Conferences|Courses|Journals & Magazines|Standards|…3 more] />
+                                    [28]<option value=0: all aria-label=Search by All>All</option>
+                                    [29]<option value=1: books aria-label=Search by Books>Books</option>
+                                    [30]<option value=2: conferences aria-label=Search by Conferences>Conferences</option>
+                                    [31]<option value=3: courses aria-label=Search by Courses>Courses</option>
+                                    [32]<option value=4: periodicals aria-label=Search by Journals & Magazines>Journals & Magazines</option>
+                                    [33]<option value=5: standards aria-label=Search by Standards>Standards</option>
+                                    [34]<option value=6: authors aria-label=Search by Authors>Authors</option>
+                                    [35]<option value=7: citations aria-label=Search by Citations>Citations</option>
+                                    [36]<option value=8: images aria-label=Search by Images (Beta)>Images (Beta)</option>
+                              <div />
+                                <div />
+                                  <div />
+                                    <xpl-typeahead-migr name=search-term />
+                                      <div />
+                                        [38]<input type=search autocomplete=off aria-label=main />
+                                  [40]<div />
+                                    [39]<button type=submit aria-label=Search />
+                            <div />
+                              <div />
+                                <div />
+                                  [42]<a href=/search/advanced />
+                                    <span>ADVANCED SEARCH</span>
+                                    [41]<i />
+                    <div />
+                      <div id=global-search-comp />
+                        <xpl-search-bar-migr />
+                          <div />
+                            <form role=search />
+                              <label id=content-type-search>Search by Content Type</label>
+                              <div />
+                                <label />
+                                  [52]<select name=searchType value=All options=[All|Books|Conferences|Courses|Journals & Magazines|Standards|…3 more] />
+                                    [43]<option value=0: all aria-label=Search by All>All</option>
+                                    [44]<option value=1: books aria-label=Search by Books>Books</option>
+                                    [45]<option value=2: conferences aria-label=Search by Conferences>Conferences</option>
+                                    [46]<option value=3: courses aria-label=Search by Courses>Courses</option>
+                                    [47]<option value=4: periodicals aria-label=Search by Journals & Magazines>Journals & Magazines</option>
+                                    [48]<option value=5: standards aria-label=Search by Standards>Standards</option>
+                                    [49]<option value=6: authors aria-label=Search by Authors>Authors</option>
+                                    [50]<option value=7: citations aria-label=Search by Citations>Citations</option>
+                                    [51]<option value=8: images aria-label=Search by Images (Beta)>Images (Beta)</option>
+                              <div />
+                                <div />
+                                  <div />
+                                    <xpl-typeahead-migr name=search-term />
+                                      <div />
+                                        [53]<input type=search autocomplete=off aria-label=main />
+                                  [55]<div />
+                                    [54]<button type=submit aria-label=Search />
+                            <div />
+                              <div />
+                                <div />
+                                  [58]<a href=/search/advanced />
+                                    [56]<span>ADVANCED SEARCH</span>
+                                    [57]<i />
+              <main id=xplMainContentLandmark />
+                <div />
+                  <xpl-search-results />
+                    <div id=xplMainContent />
+                      <div />
+                        <div />
+                          <div />
+                            <xpl-search-within-migr />
+                              <form role=search />
+                                <div />
+                                  <xpl-typeahead-migr placeholder=Search within results name=search-term />
+                                    <div />
+                                      [59]<input type=search autocomplete=off placeholder=Search within results aria-label=search within results />
+                                [60]<button type=submit aria-label=Search Within />
+                          <ul />
+                            <li />
+                              <xpl-download-pdf />
+                                [61]<button>Download PDFs</button>
+                            <li />
+                              <xpl-rows-per-page-drop-down />
+                                <div />
+                                  [62]<button id=dropdownPerPageLabel aria-expanded=false>Items Per Page</button>
+                                  <div />
+                                    [63]<button tabindex=0>10</button>
+                                    [64]<button tabindex=0>25</button>
+                                    [65]<button tabindex=0>50</button>
+                            <li />
+                              <xpl-export-search-results />
+                                [66]<button>Export</button>
+                            <li />
+                              <xpl-search-alert />
+                                [68]<button />
+                                  Alert
+                                  [67]<i />
+                                [69]<button>Set Search Alerts</button>
+                            <li />
+                              [70]<a href=/search-history>Search History</a>
+                        <div />
+                          <xpl-search-dashboard />
+                            <section />
+                              <div />
+                                <h1 />
+                                  <span />
+                                    Showing of
+                                    <span>1-25</span>
+                                    <span>38</span>
+                                    <span>results</span>
+                                  <span />
+                                    for
+                                    <strong />
+                                      <xpl-breadcrumb />
+                                        <div />
+                                          <span />
+                                            <span />
+                                              <span />
+                                                <span>ADS1299</span>
+                                              [71]<i role=button tabindex=0 id=ADS1299 aria-label=Remove ADS1299 filter />
+                                <div />
+                                  <xpl-facet-content-type-migr />
+                                    <div />
+                                      <div />
+                                        <div />
+                                          <label for=refinement-ContentType:Conferences />
+                                            Conferences (29)
+                                            [72]<input type=checkbox id=refinement-ContentType:Conferences />
+                                        <div />
+                                          <label for=refinement-ContentType:Journals />
+                                            Journals (9)
+                                            [73]<input type=checkbox id=refinement-ContentType:Journals />
+                                <div />
+                                  <div />
+                                    [74]<button>Filter</button>
+                                  <div />
+                                    <ul />
+                                      <li />
+                                        <xpl-search-alert />
+                                          [76]<button />
+                                            Alert
+                                            [75]<i />
+                                          [77]<button>Set Search Alerts</button>
+                                      <li />
+                                        <xpl-select-dropdown />
+                                          <div />
+                                            <span>Sort</span>
+                                            [80]<button id=dropdownLabel-1795347414443-2 aria-expanded=false />
+                                              [78]<span>Relevance</span>
+                                              [79]<span>Sort</span>
+                                            <div />
+                                              [81]<button tabindex=0>Relevance</button>
+                                              [82]<button tabindex=0>Newest</button>
+                                              [83]<button tabindex=0>Oldest</button>
+                                              [84]<button tabindex=0>Most Cited By Papers</button>
+                                              [85]<button tabindex=0>Most Cited By Patents</button>
+                                              [86]<button tabindex=0>Most Popular</button>
+                                              [87]<button tabindex=0>Publication Title A-Z</button>
+                                              [88]<button tabindex=0>Publication Title Z-A</button>
+                      <div />
+                        <div />
+                          <div />
+                            <h2>Search</h2>
+                            <div />
+                              <xpl-search-type />
+                                <div />
+                                  <xpl-toggle-button />
+                                    <div role=radiogroup aria-label=Search by documents and images />
+                                      [89]<button role=radio id=toggle-button-1 tabindex=0 aria-checked=true>Documents</button>
+                                      [90]<button role=radio id=toggle-button-2 tabindex=-1 aria-checked=false>Images (Beta)</button>
+                          <div />
+                            <xpl-filter-box />
+                              <div />
+                                <header />
+                                  <h2>Show</h2>
+                                <div />
+                                  <div />
+                                    <div />
+                                      <label />
+                                        [92]<a />
+                                          [91]<input type=radio checked />
+                                          <span>All Results</span>
+                                    <div />
+                                      <label />
+                                        [94]<a />
+                                          [93]<input type=radio />
+                                          <span>Subscribed Content</span>
+                                      <xpl-help-link />
+                                        [95]<a aria-label=Also includes Open Access content />
+                                    <div />
+                                      <label />
+                                        [97]<a />
+                                          [96]<input type=radio />
+                                          <span>Open Access Only</span>
+                          <xpl-facets />
+                            <section />
+                              <ul />
+                                <li />
+                                  <section />
+                                    <header />
+                                      [99]<h2 />
+                                        [98]<button id=reg-PublicationYear-facet aria-expanded=true />
+                                          <span>Year</span>
+                                    <div />
+                                      <xpl-nouislider-facet />
+                                        <div />
+                                          <div />
+                                            <div />
+                                              [100]<input type=radio id=range name=range checked />
+                                              <label for=range>Range</label>
+                                          <div />
+                                            <div />
+                                              [101]<input type=radio id=singleYear name=range />
+                                              <label for=singleYear>Single Year</label>
+                                        <div />
+                                          <div />
+                                            <span />
+                                              [104]<span />
+                                                [103]<span />
+                                                  [102]<input type=text aria-label=Enter start year of range value=2014 />
+                                            <span />
+                                              [107]<span />
+                                                [106]<span />
+                                                  [105]<input type=text aria-label=Enter end year of range value=2026 />
+                                    <div />
+                                      [108]<button>Clear</button>
+                                      <button type=submit id=Year-apply-btn>Apply</button>
+                                <li />
+                                  <section />
+                                    <header />
+                                      [110]<h2 />
+                                        [109]<button id=reg-Author-facet aria-expanded=false />
+                                          <span>Author</span>
+                                    <div />
+                                      <xpl-dimension-search-facet />
+                                        <div />
+                                          <div />
+                                            <form />
+                                              <xpl-typeahead-migr />
+                                                <div />
+                                                  [111]<input type=search autocomplete=off placeholder=Enter Author Name aria-label=Enter search text />
+                                          <div id=reg-Author-list />
+                                            <ul />
+                                              <li />
+                                                <label />
+                                                  [112]<input type=checkbox />
+                                                  <span>Max Ortiz-Catalan</span>
+                                                  <span>(3)</span>
+                                              <li />
+                                                <label />
+                                                  [113]<input type=checkbox />
+                                                  <span>Enzo Mastinu</span>
+                                                  <span>(3)</span>
+                                              <li />
+                                                <label />
+                                                  [114]<input type=checkbox />
+                                                  <span>Bo Håkansson</span>
+                                                  <span>(2)</span>
+                                              <li />
+                                                <label />
+                                                  [115]<input type=checkbox />
+                                                  <span>Chenglu Sun</span>
+                                                  <span>(2)</span>
+                                              <li />
+                                                <label />
+                                                  [116]<input type=checkbox />
+                                                  <span>Wei Chen</span>
+                                                  <span>(2)</span>
+                                            [117]<button>Show More</button>
+                                    <div />
+                                      [118]<button type=submit id=Author-apply-btn>Apply</button>
+                                <li />
+                                  <section />
+                                    <header />
+                                      [120]<h2 />
+                                        [119]<button id=reg-Affiliation-facet aria-expanded=false />
+                                          <span>Affiliation</span>
+                                    <div />
+                                      <xpl-dimension-search-facet />
+                                        <div />
+                                          <div />
+                                            <form />
+                                              <xpl-typeahead-migr />
+                                                <div />
+                                                  [121]<input type=search autocomplete=off placeholder=Enter Affiliation aria-label=Enter search text />
+                                          <div id=reg-Affiliation-list />
+                                            <ul />
+                                              <li />
+                                                <label />
+                                                  [122]<input type=checkbox />
+                                                  <span>Vietnam National University, Ho Chi Minh City, Vietnam</span>
+                                                  <span>(2)</span>
+                                              <li />
+                                                <label />
+                                                  [123]<input type=checkbox />
+                                                  <span>Chinese Academy of Sciences, Shenzhen Institutes of Advanced Technology, Shenzhen, Guangdong, China</span>
+                                                  <span>(2)</span>
+                                              <li />
+                                                <label />
+                                                  [124]<input type=checkbox />
+                                                  <span>University of Information Technology, Ho Chi Minh City, Vietnam</span>
+                                                  <span>(2)</span>
+                                              <li />
+                                                <label />
+                                                  [125]<input type=checkbox />
+                                                  <span>International University, Ho Chi Minh City, Vietnam</span>
+                                                  <span>(2)</span>
+                                              <li />
+                                                <label />
+                                                  [126]<input type=checkbox />
+                                                  <span>University of California, San Diego, La Jolla, CA, 92093</span>
+                                                  <span>(1)</span>
+                                            [127]<button>Show More</button>
+                                    <div />
+                                      [128]<button type=submit id=Affiliation-apply-btn>Apply</button>
+                                <li />
+                                  <section />
+                                    <header />
+                                      [130]<h2 />
+                                        [129]<button id=reg-PublicationTitle-facet aria-expanded=false />
+                                          <span>Publication Title</span>
+                                    <div />
+                                      <xpl-dimension-search-facet />
+                                        <div />
+                                          <div />
+                                            <form />
+                                              <xpl-typeahead-migr />
+                                                <div />
+                                                  [131]<input type=search autocomplete=off placeholder=Enter Title aria-label=Enter search text />
+                                          <div id=reg-PublicationTitle-list />
+                                            <ul />
+                                              <li />
+                                                <label />
+                                                  [132]<input type=checkbox />
+                                                  <span>IEEE Access</span>
+                                                  <span>(5)</span>
+                                              <li />
+                                                <label />
+                                                  [133]<input type=checkbox />
+                                                  <span>2018 40th Annual International Conference of the IEEE Engineering in Medicine and Biology Society (EMBC)</span>
+                                                  <span>(2)</span>
+                                              <li />
+                                                <label />
+                                                  [134]<input type=checkbox />
+                                                  <span>2014 7th International Conference on Biomedical Engineering and Informatics</span>
+                                                  <span>(1)</span>
+                                              <li />
+                                                <label />
+                                                  [135]<input type=checkbox />
+                                                  <span>2015 37th Annual International Conference of the IEEE Engineering in Medicine and Biology Society (EMBC)</span>
+                                                  <span>(1)</span>
+                                              <li />
+                                                <label />
+                                                  [136]<input type=checkbox />
+                                                  <span>2015 41st Annual Northeast Biomedical Engineering Conference (NEBEC)</span>
+                                                  <span>(1)</span>
+                                            [137]<button>Show More</button>
+                                    <div />
+                                      [138]<button type=submit id=Publication Title-apply-btn>Apply</button>
+                                <li />
+                                  <section />
+                                    <header />
+                                      [140]<h2 />
+                                        [139]<button id=reg-Publisher-facet aria-expanded=false />
+                                          <span>Publisher</span>
+                                    <div />
+                                      <xpl-dimension-search-facet />
+                                        <div />
+                                          <div id=reg-Publisher-list />
+                                            <ul />
+                                              <li />
+                                                <label />
+                                                  [141]<input type=checkbox />
+                                                  <span>IEEE</span>
+                                                  <span>(38)</span>
+                                    <div />
+                                      [142]<button type=submit id=Publisher-apply-btn>Apply</button>
+                                <li />
+                                  <section />
+                                    <header />
+                                      [144]<h2 />
+                                        [143]<button id=reg-SupplementalItem-facet aria-expanded=false />
+                                          <span>Supplemental Items</span>
+                                    <div />
+                                      <xpl-dimension-search-facet />
+                                        <div />
+                                          <div id=reg-SupplementalItem-list />
+                                            <ul />
+                                              <li />
+                                                <label />
+                                                  [145]<input type=checkbox />
+                                                  <span>Code</span>
+                                                  <span>(1)</span>
+                                              <li />
+                                                <label />
+                                                  [146]<input type=checkbox />
+                                                  <span>Media</span>
+                                                  <span>(1)</span>
+                                    <div />
+                                      [147]<button type=submit id=Supplemental Items-apply-btn>Apply</button>
+                                <li />
+                                  <section />
+                                    <header />
+                                      [149]<h2 />
+                                        [148]<button id=reg-ConferenceLocation-facet aria-expanded=false />
+                                          <span>Conference Location</span>
+                                    <div />
+                                      <xpl-dimension-search-facet />
+                                        <div />
+                                          <div id=reg-ConferenceLocation-list />
+                                            <ul />
+                                              <li />
+                                                <label />
+                                                  [150]<input type=checkbox />
+                                                  <span>Chengdu, China</span>
+                                                  <span>(3)</span>
+                                              <li />
+                                                <label />
+                                                  [151]<input type=checkbox />
+                                                  <span>Ho Chi Minh City, Vietnam</span>
+                                                  <span>(2)</span>
+                                              <li />
+                                                <label />
+                                                  [152]<input type=checkbox />
+                                                  <span>Honolulu, HI, USA</span>
+                                                  <span>(2)</span>
+                                              <li />
+                                                <label />
+                                                  [153]<input type=checkbox />
+                                                  <span>Houston, TX, USA</span>
+                                                  <span>(2)</span>
+                                              <li />
+                                                <label />
+                                                  [154]<input type=checkbox />
+                                                  <span>Austin, TX, USA</span>
+                                                  <span>(1)</span>
+                                            [155]<button>Show More</button>
+                                    <div />
+                                      [156]<button type=submit id=Conference Location-apply-btn>Apply</button>
+                                <li />
+                                  <section />
+                                    <header />
+                                      [158]<h2 />
+                                        [157]<button id=reg-PublicationTopics-facet aria-expanded=false />
+                                          <span>Publication Topics</span>
+                                    <div />
+                                      <xpl-dimension-search-facet />
+                                        <div />
+                                          <div />
+                                            <form />
+                                              <xpl-typeahead-migr />
+                                                <div />
+                                                  [159]<input type=search autocomplete=off placeholder=Enter Topics aria-label=Enter search text />
+                                          <div id=reg-PublicationTopics-list />
+                                            <ul />
+                                              <li />
+                                                <label />
+                                                  [160]<input type=checkbox />
+                                                  <span>EEG Signals</span>
+                                                  <span>(18)</span>
+                                              <li />
+                                                <label />
+                                                  [161]<input type=checkbox />
+                                                  <span>Signal Acquisition</span>
+                                                  <span>(12)</span>
+                                              <li />
+                                                <label />
+                                                  [162]<input type=checkbox />
+                                                  <span>Analog-to-digital Converter</span>
+                                                  <span>(10)</span>
+                                              <li />
+                                                <label />
+                                                  [163]<input type=checkbox />
+                                                  <span>Dry Electrodes</span>
+                                                  <span>(9)</span>
+                                              <li />
+                                                <label />
+                                                  [164]<input type=checkbox />
+                                                  <span>Texas Instruments</span>
+                                                  <span>(9)</span>
+                                            [165]<button>Show More</button>
+                                    <div />
+                                      [166]<button type=submit id=Publication Topics-apply-btn>Apply</button>
+                        <div />
+                          <xpl-results-list />
+                            <xpl-personal-signin-custom />
+                              <div />
+                                <div />
+                                  <div />
+                                    <div>Sign In to Save Your Search</div>
+                                    <xpl-help-link />
+                                      [167]<a href=/Xplorehelp/personalization-settings/saved-searches aria-label=Learn more about saved searches />
+                                  <div />
+                                    [168]<button aria-label=Close modal />
+                                <p>Get notified when new research is published matching your search criteria.</p>
+                                <form />
+                                  <div />
+                                    <xpl-form-input type=text />
+                                      <div />
+                                        [169]<input type=text aria-label=Enter email address for personal sign in autocomplete=on maxlength=255 />
+                                        <label for=Email Address />
+                                          <span />
+                                            Email Address
+                                            <i>*</i>
+                                  <div />
+                                    <xpl-form-input type=password autocomplete=new-password />
+                                      <div />
+                                        [170]<input type=password aria-label=Enter password for personal sign in autocomplete=new-password maxlength=255 />
+                                        <label for=Password />
+                                          <span />
+                                            Password
+                                            <i>*</i>
+                                  <div />
+                                    [171]<button type=submit />
+                                      <span>Sign In</span>
+                                <div />
+                                  <span />
+                                    [172]<a href=https://www.ieee.org/profile/public/forgotpassword/forgotUsernamePassword.html?sourceCode=xplore&sig…>Forgot Password?</a>
+                                    <span>|</span>
+                                    [173]<a href=https://www.ieee.org/profile/public/createwebaccount/showCreateAccount.html?ShowMGAMarkeatbilityOptI…>Create Account</a>
+                            <div />
+                              [175]<label tabindex=0 />
+                                [174]<input type=checkbox />
+                                <span>Select All on Page</span>
+                              <xpl-select-dropdown />
+                                <div />
+                                  <span>Sort By</span>
+                                  [177]<button id=dropdownLabel-1795347412652-1 aria-expanded=false />
+                                    <span>Relevance</span>
+                                    [176]<span>Sort By</span>
+                                  <div />
+                                    [178]<button tabindex=0>Relevance</button>
+                                    [179]<button tabindex=0>Newest</button>
+                                    [180]<button tabindex=0>Oldest</button>
+                                    [181]<button tabindex=0>Most Cited By Papers</button>
+                                    [182]<button tabindex=0>Most Cited By Patents</button>
+                                    [183]<button tabindex=0>Most Popular</button>
+                                    [184]<button tabindex=0>Publication Title A-Z</button>
+                                    [185]<button tabindex=0>Publication Title Z-A</button>
+                            <div id=8513457 />
+                              <xpl-results-item />
+                                <div />
+                                  <div />
+                                    <div />
+                                      [186]<input type=checkbox aria-label=Select search result />
+                                    <div />
+                                      <h3 />
+                                        [187]<a href=/document/8513457/>Signal Quality and Electrode-Skin Impedance Evaluation in the Context of Wearable Electroencephalographic Systems</a>
+                                      <xpl-authors-name-list />
+                                        <p />
+                                          <span />
+                                            [188]<a href=/author/37086390505 />
+                                              <span>Zhichun Zhao</span>
+                                            <span>;</span>
+                                          <span />
+                                            [189]<a href=/author/37072373500 />
+                                              <span>Kamen Ivanov</span>
+                                            <span>;</span>
+                                          <span />
+                                            [190]<a href=/author/37086496559 />
+                                              <span>Ludwig Lubich</span>
+                                            <span>;</span>
+                                          <span />
+                                            [191]<a href=/author/37086105524 />
+                                              <span>Olatunji Mumini Omisore</span>
+                                            <span>;</span>
+                                          <span />
+                                            [192]<a href=/author/37543000700 />
+                                              <span>Zhanyong Mei</span>
+                                            <span>;</span>
+                                          <span />
+                                            [193]<a href=/author/37086243540 />
+                                              <span>Nan Fu</span>
+                                            <span>;</span>
+                                          <span />
+                                            [194]<a href=/author/37600066100 />
+                                              <span>Jinying Chen</span>
+                                            <span>;</span>
+                                          <span />
+                                            [195]<a href=/author/37406752100 />
+                                              <span>Lei Wang</span>
+                                      <div />
+                                        [196]<a href=/xpl/conhome/8471725/proceeding>2018 40th Annual International Conference of the IEEE Engineering in Medicine and Biology Society (EMBC)</a>
+                                        <div />
+                                          <span>Year: 2018</span>
+                                          <span />
+                                            <span>|</span>
+                                            <span>Conference Paper</span>
+                                          <span />
+                                            <span>|</span>
+                                            <xpl-publisher />
+                                              <span />
+                                                [197]<button />
+                                                  <span>Publisher:</span>
+                                                  <span>IEEE</span>
+                                        <div />
+                                          Cited by:
+                                          <span />
+                                            [198]<a href=/document/8513457/citations?tabFilter=papers#citations>Papers (14)</a>
+                                    <div />
+                                      <span />
+                                        <span />
+                                          <xpl-access-type-icon />
+                                            [199]<span tabindex=0 role=img aria-label=Included in Your Digital Subscription />
+                                  <div />
+                                    <ul />
+                                      <li />
+                                        [200]<button aria-expanded=false />
+                                          <span>Abstract</span>
+                                      <li />
+                                        <xpl-view-html />
+                                          <div />
+                                            [201]<a href=/document/8513457/ />
+                                              <b>HTML</b>
+                                      <li />
+                                        <xpl-view-pdf />
+                                          <div />
+                                            <div />
+                                              [202]<a aria-label=PDF href=/stamp/stamp.jsp?tp=&arnumber=8513457 />
+                                      <li />
+                                        <xpl-copy-right />
+                                          <div />
+                                            [203]<a aria-label=Copyright request permission for reuse />
+                                    [205]<div />
+                                      <span>Recent advancement in technology has brought about increase in the application areas of wearable electroencephalographic…</span>
+                                      [204]<a href=/document/8513457/>Show More</a>
+                                <div />
+                                  <div />
+                                    <h3 />
+                                      [206]<a href=/document/8513457/>Signal Quality and Electrode-Skin Impedance Evaluation in the Context of Wearable Electroencephalographic Systems</a>
+                                    <xpl-authors-name-list />
+                                      <p />
+                                        <span />
+                                          [208]<a href=/author/37086390505 />
+                                            [207]<span>Zhichun Zhao</span>
+                                          <span>;</span>
+                                        <span />
+                                          [210]<a href=/author/37072373500 />
+                                            [209]<span>Kamen Ivanov</span>
+                                          <span>;</span>
+                                        <span />
+                                          [212]<a href=/author/37086496559 />
+                                            [211]<span>Ludwig Lubich</span>
+                                          <span>;</span>
+                                        <span />
+                                          [214]<a href=/author/37086105524 />
+                                            [213]<span>Olatunji Mumini Omisore</span>
+                                          <span>;</span>
+                                        <span />
+                                          [216]<a href=/author/37543000700 />
+                                            [215]<span>Zhanyong Mei</span>
+                                          <span>;</span>
+                                        <span />
+                                          [218]<a href=/author/37086243540 />
+                                            [217]<span>Nan Fu</span>
+                                          <span>;</span>
+                                        <span />
+                                          [220]<a href=/author/37600066100 />
+                                            [219]<span>Jinying Chen</span>
+                                          <span>;</span>
+                                        <span />
+                                          [222]<a href=/author/37406752100 />
+                                            [221]<span>Lei Wang</span>
+                                    <div />
+                                      <div />
+                                        [223]<a href=/xpl/conhome/8471725/proceeding>2018 40th Annual International Conference of the IEEE Engineering in Medicine and Biology Society (EMBC)</a>
+                                      <div />
+                                        <span>Year: 2018</span>
+                                        <span />
+                                          <span>|</span>
+                                          <span>Conference Paper</span>
+                                        <span />
+                                          <span>|</span>
+                                          <xpl-publisher />
+                                            <span />
+                                              [226]<button />
+                                                [224]<span>Publisher:</span>
+                                                [225]<span>IEEE</span>
+                                  <div />
+                                    <div />
+                                      <span />
+                                        <xpl-access-type-icon />
+                                          [227]<span tabindex=0 role=img aria-label=Included in Your Digital Subscription />
+                            <div id=7359346 />
+                              <xpl-results-item />
+                                <div />
+                                  <div />
+                                    <div />
+                                      [228]<input type=checkbox aria-label=Select search result />
+                                    <div />
+                                      <h3 />
+                                        [229]<a href=/document/7359346/>EEG data acquisition circuit system Based on ADS1299EEG FE</a>
+                                      <xpl-authors-name-list />
+                                        <p />
+                                          <span />
+                                            [230]<a href=/author/37085628178 />
+                                              <span>Deepshikha Acharya</span>
+                                            <span>;</span>
+                                          <span />
+                                            [231]<a href=/author/38191222100 />
+                                              <span>Asha Rani</span>
+                                            <span>;</span>
+                                          <span />
+                                            [232]<a href=/author/37085622554 />
+                                              <span>Shivangi Agarwal</span>
+                                      <div />
+                                        [233]<a href=/xpl/conhome/7321997/proceeding>2015 4th International Conference on Reliability, Infocom Technologies and Optimization (ICRITO) (Trends and Future Dire…</a>
+                                        <div />
+                                          <span>Year: 2015</span>
+                                          <span />
+                                            <span>|</span>
+                                            <span>Conference Paper</span>
+                                          <span />
+                                            <span>|</span>
+                                            <xpl-publisher />
+                                              <span />
+                                                [234]<button />
+                                                  <span>Publisher:</span>
+                                                  <span>IEEE</span>
+                                        <div />
+                                          Cited by:
+                                          <span />
+                                            [235]<a href=/document/7359346/citations?tabFilter=papers#citations>Papers (13)</a>
+                                    <div />
+                                      <span />
+                                        <span />
+                                          <xpl-access-type-icon />
+                                            [236]<span tabindex=0 role=img aria-label=Included in Your Digital Subscription />
+                                  <div />
+                                    <ul />
+                                      <li />
+                                        [237]<button aria-expanded=false />
+                                          <span>Abstract</span>
+                                      <li />
+                                        <xpl-view-html />
+                                          <div />
+                                            [238]<a href=/document/7359346/ />
+                                              <b>HTML</b>
+                                      <li />
+                                        <xpl-view-pdf />
+                                          <div />
+                                            <div />
+                                              [239]<a aria-label=PDF href=/stamp/stamp.jsp?tp=&arnumber=7359346 />
+                                      <li />
+                                        <xpl-copy-right />
+                                          <div />
+                                            [240]<a aria-label=Copyright request permission for reuse />
+                                    [242]<div />
+                                      <span />
+                                        The EEG analog front end evaluation module based on is presented in this paper. ADS1299EEG-FE is a recently introduced p…
+                                        <span>ADS1299</span>
+                                      [241]<a href=/document/7359346/>Show More</a>
+                                <div />
+                                  <div />
+                                    <h3 />
+                                      [243]<a href=/document/7359346/>EEG data acquisition circuit system Based on ADS1299EEG FE</a>
+                                    <xpl-authors-name-list />
+                                      <p />
+                                        <span />
+                                          [245]<a href=/author/37085628178 />
+                                            [244]<span>Deepshikha Acharya</span>
+                                          <span>;</span>
+                                        <span />
+                                          [247]<a href=/author/38191222100 />
+                                            [246]<span>Asha Rani</span>
+                                          <span>;</span>
+                                        <span />
+                                          [249]<a href=/author/37085622554 />
+                                            [248]<span>Shivangi Agarwal</span>
+                                    <div />
+                                      <div />
+                                        [250]<a href=/xpl/conhome/7321997/proceeding>2015 4th International Conference on Reliability, Infocom Technologies and Optimization (ICRITO) (Trends and Future Dire…</a>
+                                      <div />
+                                        <span>Year: 2015</span>
+                                        <span />
+                                          <span>|</span>
+                                          <span>Conference Paper</span>
+                                        <span />
+                                          <span>|</span>
+                                          <xpl-publisher />
+                                            <span />
+                                              [253]<button />
+                                                [251]<span>Publisher:</span>
+                                                [252]<span>IEEE</span>
+                                  <div />
+                                    <div />
+                                      <span />
+                                        <xpl-access-type-icon />
+                                          [254]<span tabindex=0 role=img aria-label=Included in Your Digital Subscription />
+                            <div id=7002828 />
+                              <xpl-results-item />
+                                <div />
+                                  <div />
+                                    <div />
+                                      [255]<input type=checkbox aria-label=Select search result />
+                                    <div />
+                                      <h3 />
+                                        [256]<a href=/document/7002828/>A high precision EEG acquisition system based on the CompactPCI platform</a>
+                                      <xpl-authors-name-list />
+                                        <p />
+                                          <span />
+                                            [257]<a href=/author/38240606500 />
+                                              <span>Jingyang Chen</span>
+                                            <span>;</span>
+                                          <span />
+                                            [258]<a href=/author/37065208800 />
+                                              <span>Xiaoqiong Li</span>
+                                            <span>;</span>
+                                          <span />
+                                            [259]<a href=/author/37085548137 />
+                                              <span>Xue Mi</span>
+                                            <span>;</span>
+                                          <span />
+                                            [260]<a href=/author/37085746936 />
+                                              <span>Shaowu Pan</span>
+                                      <div />
+                                        [261]<a href=/xpl/conhome/6992909/proceeding>2014 7th International Conference on Biomedical Engineering and Informatics</a>
+                                        <div />
+                                          <span>Year: 2014</span>
+                                          <span />
+                                            <span>|</span>
+                                            <span>Conference Paper</span>
+                                          <span />
+                                            <span>|</span>
+                                            <xpl-publisher />
+                                              <span />
+                                                [262]<button />
+                                                  <span>Publisher:</span>
+                                                  <span>IEEE</span>
+                                        <div />
+                                          Cited by:
+                                          <span />
+                                            [263]<a href=/document/7002828/citations?tabFilter=papers#citations>Papers (13)</a>
+                                    <div />
+                                      <span />
+                                        <span />
+                                          <xpl-access-type-icon />
+                                            [264]<span tabindex=0 role=img aria-label=Included in Your Digital Subscription />
+                                  <div />
+                                    <ul />
+                                      <li />
+                                        [265]<button aria-expanded=false />
+                                          <span>Abstract</span>
+                                      <li />
+                                        <xpl-view-html />
+                                          <div />
+                                            [266]<a href=/document/7002828/ />
+                                              <b>HTML</b>
+                                      <li />
+                                        <xpl-view-pdf />
+                                          <div />
+                                            <div />
+                                              [267]<a aria-label=PDF href=/stamp/stamp.jsp?tp=&arnumber=7002828 />
+                                      <li />
+                                        <xpl-copy-right />
+                                          <div />
+                                            [268]<a aria-label=Copyright request permission for reuse />
+                                    [270]<div />
+                                      <span>Electroencephalography (EEG) is the recording of electrical activities generated by nerve cells in the cerebral cortex. …</span>
+                                      [269]<a href=/document/7002828/>Show More</a>
+                                <div />
+                                  <div />
+                                    <h3 />
+                                      [271]<a href=/document/7002828/>A high precision EEG acquisition system based on the CompactPCI platform</a>
+                                    <xpl-authors-name-list />
+                                      <p />
+                                        <span />
+                                          [273]<a href=/author/38240606500 />
+                                            [272]<span>Jingyang Chen</span>
+                                          <span>;</span>
+                                        <span />
+                                          [275]<a href=/author/37065208800 />
+                                            [274]<span>Xiaoqiong Li</span>
+                                          <span>;</span>
+                                        <span />
+                                          [277]<a href=/author/37085548137 />
+                                            [276]<span>Xue Mi</span>
+                                          <span>;</span>
+                                        <span />
+                                          [279]<a href=/author/37085746936 />
+                                            [278]<span>Shaowu Pan</span>
+                                    <div />
+                                      <div />
+                                        [280]<a href=/xpl/conhome/6992909/proceeding>2014 7th International Conference on Biomedical Engineering and Informatics</a>
+                                      <div />
+                                        <span>Year: 2014</span>
+                                        <span />
+                                          <span>|</span>
+                                          <span>Conference Paper</span>
+                                        <span />
+                                          <span>|</span>
+                                          <xpl-publisher />
+                                            <span />
+                                              [283]<button />
+                                                [281]<span>Publisher:</span>
+                                                [282]<span>IEEE</span>
+                                  <div />
+                                    <div />
+                                      <span />
+                                        <xpl-access-type-icon />
+                                          [284]<span tabindex=0 role=img aria-label=Included in Your Digital Subscription />
+                            <div id=9263533 />
+                              <xpl-results-item />
+                                <div />
+                                  <div />
+                                    <div />
+                                      [285]<input type=checkbox aria-label=Select search result />
+                                    <div />
+                                      <h3 />
+                                        [286]<a href=/document/9263533/>A Real-Time Impedance Measurement System for EEG Based on Embedded System</a>
+                                      <xpl-authors-name-list />
+                                        <p />
+                                          <span />
+                                            [287]<a href=/author/37088561177 />
+                                              <span>Peng Shen</span>
+                                            <span>;</span>
+                                          <span />
+                                            [288]<a href=/author/37089776645 />
+                                              <span>Yunqing Liu</span>
+                                            <span>;</span>
+                                          <span />
+                                            [289]<a href=/author/37088563545 />
+                                              <span>Wenqiang Xiong</span>
+                                            <span>;</span>
+                                          <span />
+                                            [290]<a href=/author/37950239400 />
+                                              <span>Aijun He</span>
+                                            <span>;</span>
+                                          <span />
+                                            [291]<a href=/author/37088561982 />
+                                              <span>Mengya Zhang</span>
+                                      <div />
+                                        [292]<a href=/xpl/conhome/9263486/proceeding>2020 13th International Congress on Image and Signal Processing, BioMedical Engineering and Informatics (CISP-BMEI)</a>
+                                        <div />
+                                          <span>Year: 2020</span>
+                                          <span />
+                                            <span>|</span>
+                                            <span>Conference Paper</span>
+                                          <span />
+                                            <span>|</span>
+                                            <xpl-publisher />
+                                              <span />
+                                                [293]<button />
+                                                  <span>Publisher:</span>
+                                                  <span>IEEE</span>
+                                        <div />
+                                          Cited by:
+                                          <span />
+                                            [294]<a href=/document/9263533/citations?tabFilter=papers#citations>Papers (3)</a>
+                                    <div />
+                                      <span />
+                                        <span />
+                                          <xpl-access-type-icon />
+                                            [295]<span tabindex=0 role=img aria-label=Included in Your Digital Subscription />
+                                  <div />
+                                    <ul />
+                                      <li />
+                                        [296]<button aria-expanded=false />
+                                          <span>Abstract</span>
+                                      <li />
+                                        <xpl-view-html />
+                                          <div />
+                                            [297]<a href=/document/9263533/ />
+                                              <b>HTML</b>
+                                      <li />
+                                        <xpl-view-pdf />
+                                          <div />
+                                            <div />
+                                              [298]<a aria-label=PDF href=/stamp/stamp.jsp?tp=&arnumber=9263533 />
+                                      <li />
+                                        <xpl-copy-right />
+                                          <div />
+                                            [299]<a aria-label=Copyright request permission for reuse />
+                                    [301]<div />
+                                      <span />
+                                        The contact between the electrodes in the electroencephalogram (EEG) machine and the scalp has a great influence on the …
+                                        <span>ADS1299</span>
+                                      [300]<a href=/document/9263533/>Show More</a>
+                                <div />
+                                  <div />
+                                    <h3 />
+                                      [302]<a href=/document/9263533/>A Real-Time Impedance Measurement System for EEG Based on Embedded System</a>
+                                    <xpl-authors-name-list />
+                                      <p />
+                                        <span />
+                                          [304]<a href=/author/37088561177 />
+                                            [303]<span>Peng Shen</span>
+                                          <span>;</span>
+                                        <span />
+                                          [306]<a href=/author/37089776645 />
+                                            [305]<span>Yunqing Liu</span>
+                                          <span>;</span>
+                                        <span />
+                                          [308]<a href=/author/37088563545 />
+                                            [307]<span>Wenqiang Xiong</span>
+                                          <span>;</span>
+                                        <span />
+                                          [310]<a href=/author/37950239400 />
+                                            [309]<span>Aijun He</span>
+                                          <span>;</span>
+                                        <span />
+                                          [312]<a href=/author/37088561982 />
+                                            [311]<span>Mengya Zhang</span>
+                                    <div />
+                                      <div />
+                                        [313]<a href=/xpl/conhome/9263486/proceeding>2020 13th International Congress on Image and Signal Processing, BioMedical Engineering and Informatics (CISP-BMEI)</a>
+                                      <div />
+                                        <span>Year: 2020</span>
+                                        <span />
+                                          <span>|</span>
+                                          <span>Conference Paper</span>
+                                        <span />
+                                          <span>|</span>
+                                          <xpl-publisher />
+                                            <span />
+                                              [316]<button />
+                                                [314]<span>Publisher:</span>
+                                                [315]<span>IEEE</span>
+                                  <div />
+                                    <div />
+                                      <span />
+                                        <xpl-access-type-icon />
+                                          [317]<span tabindex=0 role=img aria-label=Included in Your Digital Subscription />
+                            <div id=8596959 />
+                              <xpl-results-item />
+                                <div />
+                                  <div />
+                                    <div />
+                                      [318]<input type=checkbox aria-label=Select search result />
+                                    <div />
+                                      <h3 />
+                                        [319]<a href=/document/8596959/>8 Channel Mobile EEG Measurement Device Design</a>
+                                      <xpl-authors-name-list />
+                                        <p />
+                                          <span />
+                                            [320]<a href=/author/37089182746 />
+                                              <span>Mustafa Alper Balim</span>
+                                            <span>;</span>
+                                          <span />
+                                            [321]<a href=/author/37573036500 />
+                                              <span>Nurettin Acir</span>
+                                      <div />
+                                        [322]<a href=/xpl/conhome/8575238/proceeding>2018 Medical Technologies National Congress (TIPTEKNO)</a>
+                                        <div />
+                                          <span>Year: 2018</span>
+                                          <span />
+                                            <span>|</span>
+                                            <span>Conference Paper</span>
+                                          <span />
+                                            <span>|</span>
+                                            <xpl-publisher />
+                                              <span />
+                                                [323]<button />
+                                                  <span>Publisher:</span>
+                                                  <span>IEEE</span>
+                                        <div />
+                                          Cited by:
+                                          <span />
+                                            [324]<a href=/document/8596959/citations?tabFilter=papers#citations>Papers (2)</a>
+                                    <div />
+                                      <span />
+                                        <span />
+                                          <xpl-access-type-icon />
+                                            [325]<span tabindex=0 role=img aria-label=Included in Your Digital Subscription />
+                                  <div />
+                                    <ul />
+                                      <li />
+                                        [326]<button aria-expanded=false />
+                                          <span>Abstract</span>
+                                      <li />
+                                        <xpl-view-pdf />
+                                          <div />
+                                            <div />
+                                              [327]<a aria-label=PDF href=/stamp/stamp.jsp?tp=&arnumber=8596959 />
+                                      <li />
+                                        <xpl-copy-right />
+                                          <div />
+                                            [328]<a aria-label=Copyright request permission for reuse />
+                                    [330]<div />
+                                      <span>The need for portable and wearable EEG measurement systems has increased with the widespread use of EEG signals in many …</span>
+                                      [329]<a href=/document/8596959/>Show More</a>
+                                <div />
+                                  <div />
+                                    <h3 />
+                                      [331]<a href=/document/8596959/>8 Channel Mobile EEG Measurement Device Design</a>
+                                    <xpl-authors-name-list />
+                                      <p />
+                                        <span />
+                                          [333]<a href=/author/37089182746 />
+                                            [332]<span>Mustafa Alper Balim</span>
+                                          <span>;</span>
+                                        <span />
+                                          [335]<a href=/author/37573036500 />
+                                            [334]<span>Nurettin Acir</span>
+                                    <div />
+                                      <div />
+                                        [336]<a href=/xpl/conhome/8575238/proceeding>2018 Medical Technologies National Congress (TIPTEKNO)</a>
+                                      <div />
+                                        <span>Year: 2018</span>
+                                        <span />
+                                          <span>|</span>
+                                          <span>Conference Paper</span>
+                                        <span />
+                                          <span>|</span>
+                                          <xpl-publisher />
+                                            <span />
+                                              [339]<button />
+                                                [337]<span>Publisher:</span>
+                                                [338]<span>IEEE</span>
+                                  <div />
+                                    <div />
+                                      <span />
+                                        <xpl-access-type-icon />
+                                          [340]<span tabindex=0 role=img aria-label=Included in Your Digital Subscription />
+                            <div id=10142276 />
+                              <xpl-results-item />
+                                <div />
+                                  <div />
+                                    <div />
+                                      [341]<input type=checkbox aria-label=Select search result />
+                                    <div />
+                                      <h3 />
+                                        [342]<a href=/document/10142276/>Multi-channel EEG signal acquisition system based on nRF52832</a>
+                                      <xpl-authors-name-list />
+                                        <p />
+                                          <span />
+                                            [343]<a href=/author/37089874926 />
+                                              <span>WenCan Chen</span>
+                                      <div />
+                                        [344]<a href=/xpl/conhome/10142229/proceeding>2023 5th International Conference on Communications, Information System and Computer Engineering (CISCE)</a>
+                                        <div />
+                                          <span>Year: 2023</span>
+                                          <span />
+                                            <span>|</span>
+                                            <span>Conference Paper</span>
+                                          <span />
+                                            <span>|</span>
+                                            <xpl-publisher />
+                                              <span />
+                                                [345]<button />
+                                                  <span>Publisher:</span>
+                                                  <span>IEEE</span>
+                                        <div />
+                                          Cited by:
+                                          <span />
+                                            [346]<a href=/document/10142276/citations?tabFilter=papers#citations>Papers (2)</a>
+                                    <div />
+                                      <span />
+                                        <span />
+                                          <xpl-access-type-icon />
+                                            [347]<span tabindex=0 role=img aria-label=Included in Your Digital Subscription />
+                                  <div />
+                                    <ul />
+                                      <li />
+                                        [348]<button aria-expanded=false />
+                                          <span>Abstract</span>
+                                      <li />
+                                        <xpl-view-html />
+                                          <div />
+                                            [349]<a href=/document/10142276/ />
+                                              <b>HTML</b>
+                                      <li />
+                                        <xpl-view-pdf />
+                                          <div />
+                                            <div />
+                                              [350]<a aria-label=PDF href=/stamp/stamp.jsp?tp=&arnumber=10142276 />
+                                      <li />
+                                        <xpl-copy-right />
+                                          <div />
+                                            [351]<a aria-label=Copyright request permission for reuse />
+                                    [353]<div />
+                                      <span />
+                                        This study examines a portable multi-channel EEG signal acquisition device based on the nRF52832 that can gather human E…
+                                        <span>ADS1299</span>
+                                      [352]<a href=/document/10142276/>Show More</a>
+                                <div />
+                                  <div />
+                                    <h3 />
+                                      [354]<a href=/document/10142276/>Multi-channel EEG signal acquisition system based on nRF52832</a>
+                                    <xpl-authors-name-list />
+                                      <p />
+                                        <span />
+                                          [356]<a href=/author/37089874926 />
+                                            [355]<span>WenCan Chen</span>
+                                    <div />
+                                      <div />
+                                        [357]<a href=/xpl/conhome/10142229/proceeding>2023 5th International Conference on Communications, Information System and Computer Engineering (CISCE)</a>
+                                      <div />
+                                        <span>Year: 2023</span>
+                                        <span />
+                                          <span>|</span>
+                                          <span>Conference Paper</span>
+                                        <span />
+                                          <span>|</span>
+                                          <xpl-publisher />
+                                            <span />
+                                              [360]<button />
+                                                [358]<span>Publisher:</span>
+                                                [359]<span>IEEE</span>
+                                  <div />
+                                    <div />
+                                      <span />
+                                        <xpl-access-type-icon />
+                                          [361]<span tabindex=0 role=img aria-label=Included in Your Digital Subscription />
+                            <div id=9707969 />
+                              <xpl-results-item />
+                                <div />
+                                  <div />
+                                    <div />
+                                      [362]<input type=checkbox aria-label=Select search result />
+                                    <div />
+                                      <h3 />
+                                        [363]<a href=/document/9707969/>Raspberry PI Shield - for measure EEG (PIEEG)</a>
+                                      <xpl-authors-name-list />
+                                        <p />
+                                          <span />
+                                            [364]<a href=/author/37089299923 />
+                                              <span>Ildar Rakhmatuiln</span>
+                                            <span>;</span>
+                                          <span />
+                                            [365]<a href=/author/37297297300 />
+                                              <span>Marat Zhanikeev</span>
+                                            <span>;</span>
+                                          <span />
+                                            [366]<a href=/author/37089300790 />
+                                              <span>Andrey Parfenov</span>
+                                      <div />
+                                        [367]<a href=/xpl/conhome/9707901/proceeding>2021 5th International Conference on Electrical, Electronics, Communication, Computer Technologies and Optimization Tech…</a>
+                                        <div />
+                                          <span>Year: 2021</span>
+                                          <span />
+                                            <span>|</span>
+                                            <span>Conference Paper</span>
+                                          <span />
+                                            <span>|</span>
+                                            <xpl-publisher />
+                                              <span />
+                                                [368]<button />
+                                                  <span>Publisher:</span>
+                                                  <span>IEEE</span>
+                                        <div />
+                                          Cited by:
+                                          <span />
+                                            [369]<a href=/document/9707969/citations?tabFilter=papers#citations>Papers (1)</a>
+                                    <div />
+                                      <span />
+                                        <span />
+                                          <xpl-access-type-icon />
+                                            [370]<span tabindex=0 role=img aria-label=Included in Your Digital Subscription />
+                                  <div />
+                                    <ul />
+                                      <li />
+                                        [371]<button aria-expanded=false />
+                                          <span>Abstract</span>
+                                      <li />
+                                        <xpl-view-html />
+                                          <div />
+                                            [372]<a href=/document/9707969/ />
+                                              <b>HTML</b>
+                                      <li />
+                                        <xpl-view-pdf />
+                                          <div />
+                                            <div />
+                                              [373]<a aria-label=PDF href=/stamp/stamp.jsp?tp=&arnumber=9707969 />
+                                      <li />
+                                        <xpl-copy-right />
+                                          <div />
+                                            [374]<a aria-label=Copyright request permission for reuse />
+                                    [376]<div />
+                                      <span>The paper presented the easiest way to the neuroscience world with a shield for RaspberryPI - PIEEG. Over the past decad…</span>
+                                      [375]<a href=/document/9707969/>Show More</a>
+                                <div />
+                                  <div />
+                                    <h3 />
+                                      [377]<a href=/document/9707969/>Raspberry PI Shield - for measure EEG (PIEEG)</a>
+                                    <xpl-authors-name-list />
+                                      <p />
+                                        <span />
+                                          [379]<a href=/author/37089299923 />
+                                            [378]<span>Ildar Rakhmatuiln</span>
+                                          <span>;</span>
+                                        <span />
+                                          [381]<a href=/author/37297297300 />
+                                            [380]<span>Marat Zhanikeev</span>
+                                          <span>;</span>
+                                        <span />
+                                          [383]<a href=/author/37089300790 />
+                                            [382]<span>Andrey Parfenov</span>
+                                    <div />
+                                      <div />
+                                        [384]<a href=/xpl/conhome/9707901/proceeding>2021 5th International Conference on Electrical, Electronics, Communication, Computer Technologies and Optimization Tech…</a>
+                                      <div />
+                                        <span>Year: 2021</span>
+                                        <span />
+                                          <span>|</span>
+                                          <span>Conference Paper</span>
+                                        <span />
+                                          <span>|</span>
+                                          <xpl-publisher />
+                                            <span />
+                                              [387]<button />
+                                                [385]<span>Publisher:</span>
+                                                [386]<span>IEEE</span>
+                                  <div />
+                                    <div />
+                                      <span />
+                                        <xpl-access-type-icon />
+                                          [388]<span tabindex=0 role=img aria-label=Included in Your Digital Subscription />
+                            <div id=11635395 />
+                              <xpl-results-item />
+                                <div />
+                                  <div />
+                                    <div />
+                                      [389]<input type=checkbox aria-label=Select search result />
+                                    <div />
+                                      <h3 />
+                                        [390]<a href=/document/11635395/>A Portable EEG Acquisition System Based on Integrated High-Performance Hydrogel Electrode Design</a>
+                                      <xpl-authors-name-list />
+                                        <p />
+                                          <span />
+                                            [391]<a href=/author/37085667072 />
+                                              <span>Chao Chen</span>
+                                            <span>;</span>
+                                          <span />
+                                            [392]<a href=/author/37089258276 />
+                                              <span>Zhiqing Shi</span>
+                                            <span>;</span>
+                                          <span />
+                                            [393]<a href=/author/37085761737 />
+                                              <span>Dongyue Wu</span>
+                                            <span>;</span>
+                                          <span />
+                                            [394]<a href=/author/740436948620324 />
+                                              <span>Jinxian Shi</span>
+                                      <div />
+                                        [395]<a href=/xpl/conhome/11635061/proceeding>2026 IEEE 27th China Conference on System Simulation Technology and its Applications (CCSSTA)</a>
+                                        <div />
+                                          <span>Year: 2026</span>
+                                          <span />
+                                            <span>|</span>
+                                            <span>Conference Paper</span>
+                                          <span />
+                                            <span>|</span>
+                                            <xpl-publisher />
+                                              <span />
+                                                [396]<button />
+                                                  <span>Publisher:</span>
+                                                  <span>IEEE</span>
+                                    <div />
+                                      <span />
+                                        <span />
+                                          <xpl-access-type-icon />
+                                            [397]<span tabindex=0 role=img aria-label=Included in Your Digital Subscription />
+                                  <div />
+                                    <ul />
+                                      <li />
+                                        [398]<button aria-expanded=false />
+                                          <span>Abstract</span>
+                                      <li />
+                                        <xpl-view-html />
+                                          <div />
+                                            [399]<a href=/document/11635395/ />
+                                              <b>HTML</b>
+                                      <li />
+                                        <xpl-view-pdf />
+                                          <div />
+                                            <div />
+                                              [400]<a aria-label=PDF href=/stamp/stamp.jsp?tp=&arnumber=11635395 />
+                                      <li />
+                                        <xpl-copy-right />
+                                          <div />
+                                            [401]<a aria-label=Copyright request permission for reuse />
+                                    [403]<div />
+                                      <span />
+                                        To overcome the cumbersome preparation process and poor wearing comfort associated with conductive-gel-based electrodes …
+                                        <span>ADS1299</span>
+                                      [402]<a href=/document/11635395/>Show More</a>
+                                <div />
+                                  <div />
+                                    <h3 />
+                                      [404]<a href=/document/11635395/>A Portable EEG Acquisition System Based on Integrated High-Performance Hydrogel Electrode Design</a>
+                                    <xpl-authors-name-list />
+                                      <p />
+                                        <span />
+                                          [406]<a href=/author/37085667072 />
+                                            [405]<span>Chao Chen</span>
+                                          <span>;</span>
+                                        <span />
+                                          [408]<a href=/author/37089258276 />
+                                            [407]<span>Zhiqing Shi</span>
+                                          <span>;</span>
+                                        <span />
+                                          [410]<a href=/author/37085761737 />
+                                            [409]<span>Dongyue Wu</span>
+                                          <span>;</span>
+                                        <span />
+                                          [412]<a href=/author/740436948620324 />
+                                            [411]<span>Jinxian Shi</span>
+                                    <div />
+                                      <div />
+                                        [413]<a href=/xpl/conhome/11635061/proceeding>2026 IEEE 27th China Conference on System Simulation Technology and its Applications (CCSSTA)</a>
+                                      <div />
+                                        <span>Year: 2026</span>
+                                        <span />
+                                          <span>|</span>
+                                          <span>Conference Paper</span>
+                                        <span />
+                                          <span>|</span>
+                                          <xpl-publisher />
+                                            <span />
+                                              [416]<button />
+                                                [414]<span>Publisher:</span>
+                                                [415]<span>IEEE</span>
+                                  <div />
+                                    <div />
+                                      <span />
+                                        <xpl-access-type-icon />
+                                          [417]<span tabindex=0 role=img aria-label=Included in Your Digital Subscription />
+        <section id=xploreFooter />
+          <div />
+            <div />
+              <div />
+                <h3>IEEE Account</h3>
+                <ul />
+                  <li />
+                    [418]<a href=https://www.ieee.org/profile/changeusrpwd/showChangeUsrPwdPage.html?refSite=https://ieeexplore.ieee.…>Change Username/Password</a>
+                  <li />
+                    [419]<a href=https://www.ieee.org/profile/address/getAddrInfoPage.html?refSite=https://ieeexplore.ieee.org&refSiteName=IEEE Xplore>Update Address</a>
+              <div />
+                <h3>Purchase Details</h3>
+                <ul />
+                  <li />
+                    [420]<a href=https://www.ieee.org/profile/payment/showPaymentHome.html?refSite=https://ieeexplore.ieee.org&refSiteName=IEEE Xplore>Payment Options</a>
+                  <li />
+                    [421]<a href=https://www.ieee.org/profile/vieworder/showOrderHistory.html?refSite=https://ieeexplore.ieee.org&refSiteName=IEEE Xplore>Order History</a>
+                  <li />
+                    [422]<a href=/articleSale/purchaseHistory.jsp>View Purchased Documents</a>
+              <div />
+                <h3>Profile Information</h3>
+                <ul />
+                  <li />
+                    [423]<a href=https://www.ieee.org/ieee-privacyportal/app/ibp?refSite=https://ieeexplore.ieee.org&refSiteName=IEEE Xplore>Communications Preferences</a>
+                  <li />
+                    [424]<a href=https://www.ieee.org/profile/profedu/getProfEduInformation.html?refSite=https://ieeexplore.ieee.org&…>Profession and Education</a>
+                  <li />
+                    [425]<a href=https://www.ieee.org/profile/tips/getTipsInfo.html?refSite=https://ieeexplore.ieee.org&refSiteName=IEEE Xplore>Technical Interests</a>
+              <div />
+                <h3>Need Help?</h3>
+                <ul />
+                  <li />
+                    +1 800 678 4333
+                    <strong>US & Canada:</strong>
+                  <li />
+                    +1 732 981 0060
+                    <strong>Worldwide:</strong>
+                  <li />
+                    [426]<a href=/xpl/contact>Contact & Support</a>
+            <div />
+              <div />
+                <div />
+                  <div />
+                    <ul />
+                      <li />
+                        [428]<a href=/Xplorehelp/overview-of-ieee-xplore/about-ieee-xplore />
+                          About IEEE
+                          [427]<em>Xplore</em>
+                      <li />
+                        [429]<a href=/xpl/contact>Contact Us</a>
+                      <li />
+                        [430]<a href=/Xplorehelp>Help</a>
+                      <li />
+                        [431]<a href=/Xplorehelp/overview-of-ieee-xplore/accessibility-statement>Accessibility</a>
+                      <li />
+                        [432]<a href=/Xplorehelp/overview-of-ieee-xplore/terms-of-use>Terms of Use</a>
+                      <li />
+                        [433]<a href=http://www.ieee.org/web/aboutus/whatis/policies/p9-26.html>Nondiscrimination Policy</a>
+                      <li />
+                        [434]<a href=/xpl/sitemap.jsp>Sitemap</a>
+                      <li />
+                        [435]<a href=http://www.ieee.org/about/help/security_privacy.html>Privacy & Opting Out of Cookies</a>
+                    <p>A not-for-profit organization, IEEE is the world's largest technical professional organization dedicated to advancing te…</p>
+  |iframe|[F0]<iframe id=ps_pkekhml src=https://service.seamlessaccess.org/ps/ /> (cross-origin, use: opencli browser frames + browser eval --frame <index>)
+  [437]<div id=usabilla_live_button_container_282373383 role=button tabindex=0 aria-label=Feedback />
+    |iframe|<iframe tabindex=-1 id=usabilla_live_button_container_iframe852888964 />
+      [436]<img src=https://d6tizftlrpuof.cloudfront.net/themes/production/ieee-button-d3362a8e4e0adc7856296ae58eb0f033.png alt=Feedback button />
+---
+compounds (2):
+  [37] {"control":"select","multiple":false,"current":"All","options":[{"label":"All","value":"0: all","selected":true},{"label":"Books","value":"1: books","selected":false},{"label":"Conferences","value":"2: conferences","selected":false},{"label":"Courses","value":"3: courses","selected":false},{"label":"Journals & Magazines","value":"4: periodicals","selected":false},{"label":"Standards","value":"5: standards","selected":false},{"label":"Authors","value":"6: authors","selected":false},{"label":"Citations","value":"7: citations","selected":false},{"label":"Images (Beta)","value":"8: images","selected":false}],"options_total":9}
+  [52] {"control":"select","multiple":false,"current":"All","options":[{"label":"All","value":"0: all","selected":true},{"label":"Books","value":"1: books","selected":false},{"label":"Conferences","value":"2: conferences","selected":false},{"label":"Courses","value":"3: courses","selected":false},{"label":"Journals & Magazines","value":"4: periodicals","selected":false},{"label":"Standards","value":"5: standards","selected":false},{"label":"Authors","value":"6: authors","selected":false},{"label":"Citations","value":"7: citations","selected":false},{"label":"Images (Beta)","value":"8: images","selected":false}],"options_total":9}
+---
+interactive: 437 | iframes: 3

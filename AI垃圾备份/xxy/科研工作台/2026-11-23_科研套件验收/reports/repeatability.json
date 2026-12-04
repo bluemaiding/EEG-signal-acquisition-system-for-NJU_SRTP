@@ -1,0 +1,17 @@
+{
+  "frequency_peaks.csv": {
+    "first_sha256": "2e760a02a2ccedde5b3d441971c24566da768ba3ba22c1cfd6108562eaf64afc",
+    "repeat_sha256": "2e760a02a2ccedde5b3d441971c24566da768ba3ba22c1cfd6108562eaf64afc",
+    "equal": true
+  },
+  "parsed_damaged.csv": {
+    "first_sha256": "9ea773d5039b800e3f0be170d578328829845c27966598a948662cb3ca60c23c",
+    "repeat_sha256": "9ea773d5039b800e3f0be170d578328829845c27966598a948662cb3ca60c23c",
+    "equal": true
+  },
+  "signals.csv": {
+    "first_sha256": "a79ba79338258773c05a639d44813f78de37719bda6d05583277e2c2d0e3a1a0",
+    "repeat_sha256": "a79ba79338258773c05a639d44813f78de37719bda6d05583277e2c2d0e3a1a0",
+    "equal": true
+  }
+}

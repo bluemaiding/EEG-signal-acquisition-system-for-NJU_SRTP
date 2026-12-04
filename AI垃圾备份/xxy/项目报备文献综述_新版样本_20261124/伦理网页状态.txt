@@ -1,0 +1,228 @@
+URL: https://www.most.gov.cn/kjbgz/202402/t20240202_189582.html
+
+url: https://www.most.gov.cn/kjbgz/202402/t20240202_189582.html
+title: 《脑机接口研究伦理指引》和《人—非人动物嵌合体研究伦理指引》发布-中华人民共和国科学技术部
+viewport: 1266x716
+page_scroll: 0.6↑ 0.2↓
+---
+|scroll|<body /> (0↑ 0.8↓)
+  <svg />
+  <div />
+    <div />
+      [1]<a href=/>中华人民共和国科学技术部 www.most.gov.cn</a>
+    <div />
+      [3]<a id=toolbarSwitch />
+        无障碍浏览
+        [2]<span />
+    <div />
+      [4]<a href=https://en.most.gov.cn>English</a>
+    <div />
+      [5]<a href=https://mail.most.cn/>公务邮箱</a>
+    <div />
+      [6]<a href=https://weibo.com/MOST>官方微博</a>
+    <div />
+      [7]<a>微信公众号</a>
+  <div />
+    <div />
+      [9]<a href=/ />
+        [8]<span />
+    <div />
+      [11]<a href=/search />
+        [10]<span />
+    <div />
+      [13]<a id=m-toolbarSwitch-ID />
+        [12]<span />
+    <div />
+      [15]<a href=https://en.most.gov.cn/ />
+        [14]<span />
+    <div />
+      [17]<a href=https://mail.most.cn/ />
+        [16]<span />
+    <div />
+      [19]<a href=https://weibo.com/MOST />
+        [18]<span />
+    <div />
+      [21]<a href=/assets/images/wx_most.png?t=20264418014416 id=m-wx-code-ID />
+        [20]<span />
+  <div />
+    [31]<div />
+      <div />
+        [22]<div id=list-ser-type-ID>全站</div>
+        <ul id=list-ser-type-box-ID />
+          [23]<li>全站</li>
+          [24]<li>政策</li>
+          [25]<li>新闻</li>
+          [26]<li>数据</li>
+          [27]<li>互动</li>
+          [28]<li>专题</li>
+      <div id=header-title-search />
+        <div id=header-title-search-text />
+          [29]<input name=searchword id=searchword type=text placeholder=请输入关键字 />
+        <div id=header-title-search-btn />
+          [30]<a />
+  <nav role=navigation />
+    <div id=navbar-collapse />
+      <ul />
+        <li />
+          [32]<a href=/>首页</a>
+        <li />
+          [34]<a href=/zzjg/ />
+            <span>组织机构</span>
+            [33]<span>机构</span>
+          <ul />
+            <li />
+              [36]<a href=/zzjg/bld/ />
+                部领导
+                [35]<span />
+            <li />
+              [38]<a href=/zzjg/zbjjz/ />
+                驻部纪检监察组
+                [37]<span />
+            <li />
+              [40]<a href=/zzjg/jgsz/ />
+                内设机构
+                [39]<span />
+            <li />
+              [42]<a href=/zzjg/sydw/ />
+                事业单位
+                [41]<span />
+            <li />
+              [44]<a href=/zzjg/zgshzz/ />
+                主管社会组织
+                [43]<span />
+        <li />
+          [46]<a />
+            <span>信息公开</span>
+            [45]<span>公开</span>
+          <ul />
+            <li />
+              [48]<a href=/xxgk/xinxifenlei/zfxxgkzn/ />
+                公开指南
+                [47]<span />
+            <li />
+              [50]<a href=/xxgk/xinxifenlei/fdzdgknr/ />
+                法定公开内容
+                [49]<span />
+            <li />
+              [52]<a href=/xxgk/xinxifenlei/ysqgk/ />
+                依申请公开
+                [51]<span />
+            <li />
+              [54]<a href=/xxgk/xinxifenlei/xxgknb/ />
+                公开年报
+                [53]<span />
+        <li />
+          [56]<a href=/satp/ />
+            <span>科技政策</span>
+            [55]<span>政策</span>
+        <li />
+          [58]<a />
+            <span>政务服务</span>
+            [57]<span>服务</span>
+          <ul />
+            <li />
+              [60]<a href=https://fuwu.most.gov.cn/ />
+                政务服务平台
+                [59]<span />
+            <li />
+              [62]<a href=/cxfw/ />
+                查询服务
+                [61]<span />
+        <li />
+          [64]<a />
+            <span>党建工作</span>
+            [63]<span>党建</span>
+          <ul />
+            <li />
+              [66]<a href=/zxgz/jgdj/ />
+                机关党建
+                [65]<span />
+            <li />
+              [68]<a href=/zxgz/jgdj/dflz/ />
+                党风廉政
+                [67]<span />
+        <li />
+          [70]<a />
+            <span>公众参与</span>
+            [69]<span>互动</span>
+          <ul />
+            <li />
+              [72]<a href=https://app.most.gov.cn/ac_gzcy_app/bzxx />
+                部长信箱
+                [71]<span />
+            <li />
+              [74]<a href=https://app.most.gov.cn/ac_gzcy_app/gzwd />
+                公众问答
+                [73]<span />
+            <li />
+              [76]<a href=/jdts/ />
+                监督投诉
+                [75]<span />
+            <li />
+              [78]<a href=/wsdc/ />
+                网上调查
+                [77]<span />
+        <li />
+          [80]<a />
+            <span>专题</span>
+            [79]<span>专题</span>
+          <ul />
+            <li />
+              [82]<a href=/ztzl_all/rdzl/ />
+                热点专栏
+                [81]<span />
+            <li />
+              [84]<a href=/ztzl_all/zxgz_all/ />
+                专题专栏
+                [83]<span />
+            <li />
+              [86]<a href=/ztzl_all/wqzl/ />
+                往期专栏
+                [85]<span />
+  <div />
+    当前位置：
+    [87]<a href=/ title=hide>hide</a>
+    <span>></span>
+    [88]<a href=/ title=科技部工作>科技部工作</a>
+  <div />
+    <span>www.most.gov.cn</span>
+  <div />
+    <div />
+      <span>www.most.gov.cn</span>
+    <div />
+      <div>《脑机接口研究伦理指引》和《人—非人动物嵌合体研究伦理指引》发布</div>
+      <div>日期： 2024年02月02日 22:23 来源：科技部</div>
+      <div />
+        <div />
+          <div />
+            <p>为促进脑机接口、人—非人动物嵌合体等领域的规范研究，国家科技伦理委员会人工智能伦理分委员会研究编制了《脑机接口研究伦理指引》，生命科学伦理分委员会研究编制了《人—非人动物嵌合体研究伦理指引》，供相关科研机构和科研人员参考使用。</p>
+            <p />
+              附件：1. 2.
+              [89]<a href=/P020250729548085721952.pdf title=附件1 脑机接口研究伦理指引>脑机接口研究伦理指引</a>
+              [90]<a href=/P020250729548085748500.pdf title=附件2 人—非人嵌合体研究伦理指引>人—非人嵌合体研究伦理指引</a>
+      <div />
+        <div>扫一扫在手机打开当前页</div>
+      <div />
+        [91]<a>打印本页</a>
+    <section>相关文档</section>
+    <section>相关附件</section>
+  <div />
+    <div />
+      <span id=_span_jiucuo />
+        [92]<img src=/exposure/images/jiucuo.png?v=bm06000001 />
+      <span />
+        [94]<a href=https://bszs.conac.cn/sitename?method=show&id=1BE60180D29A5EEBE053022819AC5626 />
+          [93]<img src=//dcs.conac.cn/image/red.png?t=20264218014249 />
+      <div />
+        <div>版权所有：中华人民共和国科学技术部</div>
+        <div />
+          地址：北京市海淀区复兴路乙15号 邮政编码：100862
+          [95]<a href=/lxwm/>联系我们</a>
+        <div />
+          网站标识码：bm06000001
+          [96]<a href=https://beian.miit.gov.cn/#/Integrated/index>京ICP备05022684号-1</a>
+          <div />
+            [97]<a href=https://beian.mps.gov.cn/#/query/webSearch?code=11040102700212>京公网安备11040102700212号</a>
+  [98]<a aria-label=按回车键在新窗口打开无障碍说明页面,按Alt加波浪键打开导盲模式。 tabindex=7 id=esdTipLink1>按回车键在新窗口打开无障碍说明页面,按Alt+~键打开导盲模式。</a>
+---
+interactive: 98 | iframes: 0

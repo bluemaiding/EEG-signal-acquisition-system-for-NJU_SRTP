@@ -1,0 +1,18 @@
+{
+  "pages": 8,
+  "references": 20,
+  "attachments": 7,
+  "zip_ok": true,
+  "xml_parts": 22,
+  "tables": 2,
+  "attachment_existence": {
+    "6": true,
+    "7": true,
+    "8": true,
+    "9": true,
+    "14": true,
+    "15": true,
+    "19": true
+  },
+  "scope": "document structure and WPS rendering; no hardware reproduction"
+}

@@ -1,0 +1,47 @@
+[
+  {
+    "file": "脑电采集系统政策与ADS1299成熟案例文献综述.docx",
+    "bytes": 24461,
+    "sha256": "90e4c8cc4e05d44abb54e01270bca3099bfbe55340a6c30b203276041bb04a10"
+  },
+  {
+    "file": "资料索引.html",
+    "bytes": 9162,
+    "sha256": "513a93cabf1dee042639b5df8f4820f4d873026c4a40c44fe408103f572a07d8"
+  },
+  {
+    "file": "参考资料\\BEATS论文_2022_开放获取预印本.pdf",
+    "bytes": 7228278,
+    "sha256": "bd6df0ac0b4a3cf32a2ab230f05bffbb353a967228a100b406ed537015361fd9"
+  },
+  {
+    "file": "参考资料\\Frey_OpenBCI与医疗级设备对比_2016.pdf",
+    "bytes": 648766,
+    "sha256": "1726245ed65bab08a43e7dcaeeacafebcd07cbde0ac4599c5a7c2839ae3fa5f5"
+  },
+  {
+    "file": "参考资料\\HackEEG原理图.pdf",
+    "bytes": 368872,
+    "sha256": "59b063a9b6315ab3632327bf0af8520241ca35aae5de9df190b5986bdc4f2b87"
+  },
+  {
+    "file": "参考资料\\TI_ADS1299EEG_FE用户指南_SLAU443B.pdf",
+    "bytes": 3119485,
+    "sha256": "6fd26141fe2d0f740c82a4de860d9c14e893a3297ce8c9860b55a044f4a666fa"
+  },
+  {
+    "file": "参考资料\\TI_ADS1299数据手册_SBAS499C.pdf",
+    "bytes": 1842419,
+    "sha256": "9ef667389897f02dae8d94e8c3daecbe8cbd2ab45f4d62e1db1c474544180075"
+  },
+  {
+    "file": "参考资料\\涉及人的神经技术医学研究伦理指引_2025.pdf",
+    "bytes": 258166,
+    "sha256": "549fa2226afa247fa5a30c8c3a883c45bcbffc55bbbf05d9dee66b2705788306"
+  },
+  {
+    "file": "参考资料\\脑机接口研究伦理指引_2024.pdf",
+    "bytes": 242900,
+    "sha256": "0056650f45fa51514ed429e966be10edc4f0a0189bb8b21da966db9a44783754"
+  }
+]

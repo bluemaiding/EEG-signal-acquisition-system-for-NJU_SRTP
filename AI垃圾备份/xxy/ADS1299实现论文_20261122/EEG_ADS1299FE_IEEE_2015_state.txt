@@ -1,0 +1,663 @@
+URL: https://ieeexplore.ieee.org/document/7359346
+
+url: https://ieeexplore.ieee.org/document/7359346
+title: EEG data acquisition circuit system Based on ADS1299EEG FE | IEEE Conference Publication | IEEE Xplore
+viewport: 1707x842
+page_scroll: 0↑ 9.6↓
+---
+<body />
+  <div />
+    [1]<button>Skip to main content</button>
+  <div id=MathJax_Message>Processing math: 0%</div>
+  <div id=lightningjs-usabilla_live />
+    <div />
+      |iframe|<iframe id=lightningjs-frame-usabilla_live />
+  |iframe|<iframe name=__uspapiLocator />
+  <div id=global-notification />
+    <div />
+      [3]<a aria-label=close message button />
+        [2]<i />
+  <div id=LayoutWrapper />
+    <div />
+      <div />
+        <div />
+          [4]<a href=/rest/api/hpdata tabindex=-1 />
+        <div />
+          <div />
+            <xpl-root />
+              <div />
+                [5]<button>Skip to Main Content</button>
+              <header />
+                <xpl-meta-nav />
+                  <div />
+                    <div />
+                      <div />
+                        <div />
+                          <ul />
+                            <li />
+                              [6]<a href=https://www.ieee.org/ id=u-home>IEEE.org</a>
+                            <li />
+                              [7]<a href=/Xplore/home.jsp />
+                                IEEE
+                                <em>Xplore</em>
+                            <li />
+                              [8]<a href=https://standards.ieee.org/ id=u-standards>IEEE SA</a>
+                            <li />
+                              [9]<a href=https://spectrum.ieee.org/ id=u-spectrum>IEEE Spectrum</a>
+                            <li />
+                              [10]<a href=https://www.ieee.org/sitemap.html id=u-more>More Sites</a>
+                        <div />
+                          <div />
+                            <ul />
+                              <li />
+                                [11]<a href=https://www.ieee.org/give>Donate</a>
+                              <li id=global-header-cart-count />
+                                [13]<a title=View Cart tabindex=0 href=https://www.ieee.org/cart/public/myCart/page.html?refSite=https://ieeexplore.ieee.org&refSiteName=IEEE%20Xplore />
+                                  [12]<span id=cartCount>Cart</span>
+                                <div id=mc_ieee-mini-cart-include_wrapper />
+                                  [14]<a tabindex=0 />
+                              <li />
+                                [16]<a title=Create Account />
+                                  [15]<i />
+                              <li />
+                                [18]<a title=Sign In />
+                                  [17]<i />
+                              <li />
+                                [19]<a title=Create Account>Create Account</a>
+                              <li />
+                                [20]<a title=Sign In>Personal Sign In</a>
+                <xpl-header />
+                  <div />
+                    <xpl-navbar />
+                      <div />
+                        <div />
+                          <div />
+                            [22]<a />
+                              [21]<i />
+                          <div />
+                            <div />
+                              <div />
+                                <xpl-xplore-logo />
+                                  <div />
+                                    [23]<a title=Delivering full text access to the world's highest quality technical literature in engineering and technology alt=IEEE Advancing Technology for Humanity href=/Xplore/home.jsp />
+                              <div />
+                                <nav />
+                                  <ul />
+                                    <li />
+                                      <div />
+                                        [24]<button id=mainMenu1 aria-expanded=false>Browse</button>
+                                    <li />
+                                      <div />
+                                        [25]<button id=mainMenu2 aria-expanded=false>My Settings</button>
+                                    <li />
+                                      <div />
+                                        [26]<button id=mainMenu3 aria-expanded=false>Help</button>
+                          <div />
+                            <div />
+                              <xpl-institution-details />
+                                <div />
+                                  <div />
+                                    <div />
+                                      <div />
+                                        <span />
+                                          <span>Access provided by:</span>
+                                          <div title=Nanjing University>Nanjing University</div>
+                                      <div />
+                                        [27]<a title=Sign Out href=/servlet/Login?logout=/document/7359346>Sign Out</a>
+                        <div />
+                          <div />
+                            <xpl-institution-details />
+                              <div />
+                                <div />
+                                  <div />
+                                    <div />
+                                      <span />
+                                        <span>Access provided by:</span>
+                                        <div>Nanjing University</div>
+                                    <div />
+                                      [28]<a title=Sign Out href=/servlet/Login?logout=/Xplore/guesthome.jsp>Sign Out</a>
+                    <div />
+                      <div id=global-search-comp />
+                        <xpl-search-bar-migr />
+                          <div />
+                            <form role=search />
+                              <div />
+                                <label />
+                                  [38]<select name=searchType value=All options=[All|Books|Conferences|Courses|Journals & Magazines|Standards|…3 more] />
+                                    [29]<option value=0: all aria-label=Search by All>All</option>
+                                    [30]<option value=1: books aria-label=Search by Books>Books</option>
+                                    [31]<option value=2: conferences aria-label=Search by Conferences>Conferences</option>
+                                    [32]<option value=3: courses aria-label=Search by Courses>Courses</option>
+                                    [33]<option value=4: periodicals aria-label=Search by Journals & Magazines>Journals & Magazines</option>
+                                    [34]<option value=5: standards aria-label=Search by Standards>Standards</option>
+                                    [35]<option value=6: authors aria-label=Search by Authors>Authors</option>
+                                    [36]<option value=7: citations aria-label=Search by Citations>Citations</option>
+                                    [37]<option value=8: images aria-label=Search by Images (Beta)>Images (Beta)</option>
+                              <div />
+                                <div />
+                                  <div />
+                                    <xpl-typeahead-migr name=search-term />
+                                      <div />
+                                        [39]<input type=search autocomplete=off aria-label=main />
+                                  [41]<div />
+                                    [40]<button type=submit aria-label=Search />
+                            <div />
+                              <div />
+                                <div />
+                                  [43]<a href=/search/advanced />
+                                    <span>ADVANCED SEARCH</span>
+                                    [42]<i />
+                    <div />
+                      <div id=global-search-comp />
+                        <xpl-search-bar-migr />
+                          <div />
+                            <form role=search />
+                              <label id=content-type-search>Search by Content Type</label>
+                              <div />
+                                <label />
+                                  [53]<select name=searchType value=All options=[All|Books|Conferences|Courses|Journals & Magazines|Standards|…3 more] />
+                                    [44]<option value=0: all aria-label=Search by All>All</option>
+                                    [45]<option value=1: books aria-label=Search by Books>Books</option>
+                                    [46]<option value=2: conferences aria-label=Search by Conferences>Conferences</option>
+                                    [47]<option value=3: courses aria-label=Search by Courses>Courses</option>
+                                    [48]<option value=4: periodicals aria-label=Search by Journals & Magazines>Journals & Magazines</option>
+                                    [49]<option value=5: standards aria-label=Search by Standards>Standards</option>
+                                    [50]<option value=6: authors aria-label=Search by Authors>Authors</option>
+                                    [51]<option value=7: citations aria-label=Search by Citations>Citations</option>
+                                    [52]<option value=8: images aria-label=Search by Images (Beta)>Images (Beta)</option>
+                              <div />
+                                <div />
+                                  <div />
+                                    <xpl-typeahead-migr name=search-term />
+                                      <div />
+                                        [54]<input type=search autocomplete=off aria-label=main />
+                                  [56]<div />
+                                    [55]<button type=submit aria-label=Search />
+                            <div />
+                              <div />
+                                <div />
+                                  [59]<a href=/search/advanced />
+                                    [57]<span>ADVANCED SEARCH</span>
+                                    [58]<i />
+              <main id=xplMainContentLandmark />
+                <div />
+                  <xpl-document-details />
+                    <div />
+                      <div />
+                        <section />
+                        <section />
+                          <div />
+                            <xpl-document-header />
+                              <section />
+                                <div />
+                                  <div />
+                                    <span />
+                                      [60]<a href=/browse/conferences/title/>Conferences</a>
+                                      <span>></span>
+                                    <span />
+                                      [61]<a href=/xpl/conhome/7321997/proceeding>2015 4th International Confer...</a>
+                                    <xpl-help-link id=help />
+                                      [62]<a href=/Xplorehelp/ieee-xplore-training/working-with-documents#interactive-html aria-label=Help using Conference documents />
+                                <div />
+                                  <div />
+                                    <div />
+                                      <div />
+                                        <div />
+                                          <div />
+                                            <h1 />
+                                              <span>EEG data acquisition circuit system Based on ADS1299EEG FE</span>
+                                            <div />
+                                              <div />
+                                                <xpl-publisher />
+                                                  <span />
+                                                    [63]<button />
+                                                      <span>Publisher:</span>
+                                                      <span>IEEE</span>
+                                              <div />
+                                                <xpl-cite-this-modal />
+                                                  <div />
+                                                    [64]<button>Cite This</button>
+                                              <div />
+                                                <div />
+                                                  <xpl-view-pdf />
+                                                    <div />
+                                                      <div />
+                                                        [65]<a href=/stamp/stamp.jsp?tp=&arnumber=7359346 />
+                                                          <span>PDF</span>
+                                      <div />
+                                        <span />
+                                          [66]<a href=/search/searchresult.jsp?contentType=all&sortType=&filter=-ContentType%20EQ%20%22Newsletters%22&queryText=ADS1299><< Results</a>
+                                        <span>|</span>
+                                        <span />
+                                          [67]<a href=/document/8513457/?contentType=all&sortType=&filter=-ContentType%20EQ%20%22Newsletters%22&queryText=ADS1299>< Previous</a>
+                                        <span>|</span>
+                                        <span />
+                                          [68]<a href=/document/7002828/?contentType=all&sortType=&filter=-ContentType%20EQ%20%22Newsletters%22&queryText=ADS1299>Next ></a>
+                                      <div />
+                                        <div />
+                                          <div />
+                                            <div />
+                                              <xpl-author-banner />
+                                                <div />
+                                                  <div />
+                                                    <div />
+                                                      <div />
+                                                        <div id=indexTerms-container-1795347788221-0 />
+                                                          <span />
+                                                            <span />
+                                                              [69]<a href=/author/37085628178 />
+                                                                <span>Deepshikha Acharya</span>
+                                                            <span>;</span>
+                                                          <span />
+                                                            <span />
+                                                              [70]<a href=/author/38191222100 />
+                                                                <span>Asha Rani</span>
+                                                            <span>;</span>
+                                                          <span />
+                                                            <span />
+                                                              [71]<a href=/author/37085622554 />
+                                                                <span>Shivangi Agarwal</span>
+                                              <div />
+                                                <div />
+                                                  [72]<a>All Authors</a>
+                                                <div />
+                                                  [74]<a />
+                                                    [73]<i />
+                                        <div />
+                                          <div />
+                                            <div />
+                                              [75]<button>View Document</button>
+                                            <div />
+                                              [76]<button />
+                                                <div>13</div>
+                                                <div>Cites in</div>
+                                                <div>Papers</div>
+                                              [77]<button />
+                                                <div>1735</div>
+                                                <div />
+                                                  <div>Full</div>
+                                                  <div>Text Views</div>
+                                          <div />
+                                            <xpl-document-toolbar />
+                                              <div />
+                                                <div />
+                                                  <ul />
+                                                    <li />
+                                                      [79]<a aria-label=Download References />
+                                                        [78]<i />
+                                                    <li />
+                                                      <xpl-document-social-media />
+                                                        [80]<button aria-label=Share aria-expanded=false />
+                                                        <xpl-email-article />
+                                                          [82]<a aria-label=Email />
+                                                            [81]<span />
+                                                    <li />
+                                                      [84]<a aria-label=Copyright request permission for reuse />
+                                                        [83]<i />
+                                                    <li />
+                                                      [85]<a aria-label=Sign In with personal account required for save to project />
+                                                    <li />
+                                                      <xpl-manage-alerts />
+                                                        [88]<a aria-label=Set Search Alert />
+                                                          [86]<i />
+                                                          [87]<span>Alerts</span>
+                                                        <div />
+                                                          <h1>Alerts</h1>
+                                                          <div />
+                                                            [90]<a href=/alerts/citation aria-label=Manage Content Alerts />
+                                                              Manage Content Alerts
+                                                              [89]<i />
+                                                          <div />
+                                                            [92]<a aria-label=Add to Citation Alerts />
+                                                              Add to Citation Alerts
+                                                              [91]<i />
+                        <div />
+                          <div />
+                            <div />
+                              <div />
+                                <nav />
+                                  <div id=document-tabs />
+                                    <div />
+                                      [93]<a href=/document/7359346>Abstract</a>
+                                    <xpl-full-text-toc />
+                                      <div />
+                                        <h2>Document Sections</h2>
+                                        <ul />
+                                          <li />
+                                            [95]<a tabindex=0 />
+                                              <div>I.</div>
+                                              [94]<div />
+                                              <div>Introduction</div>
+                                          <li />
+                                            [97]<a tabindex=0 />
+                                              <div>II.</div>
+                                              [96]<div />
+                                              <div>Existing EEG AFE Models</div>
+                                          <li />
+                                            [99]<a tabindex=0 />
+                                              [98]<div />
+                                              <div>System Structure and Scheme of ADS1299EEG FE</div>
+                                          <li />
+                                            [101]<a tabindex=0 />
+                                              <div>IV.</div>
+                                              [100]<div />
+                                              <div>Hardware Design and Components</div>
+                                          <li />
+                                            [103]<a tabindex=0 />
+                                              <div>V.</div>
+                                              [102]<div />
+                                              <div>Software Package GUI and Channel Registers</div>
+                                        [104]<button />
+                                          <span>Show Full Outline</span>
+                                    <div />
+                                      [105]<a href=/document/7359346/authors>Authors</a>
+                                    <div />
+                                      [106]<a href=/document/7359346/figures>Figures</a>
+                                    <div />
+                                      [107]<a href=/document/7359346/references>References</a>
+                                    <div />
+                                      [108]<a href=/document/7359346/citations>Citations</a>
+                                    <div />
+                                      [109]<a href=/document/7359346/keywords>Keywords</a>
+                                    <div />
+                                      [110]<a href=/document/7359346/metrics>Metrics</a>
+                                    <div />
+                                      [111]<a href=/document/7359346/similar>More Like This</a>
+                          <div />
+                            <xpl-left-side-bar />
+                              <div />
+                                <div id=left-rail-container />
+                                  <ul />
+                                    <li />
+                                      <xpl-view-pdf />
+                                        <div />
+                                          <div />
+                                            [113]<a href=/stamp/stamp.jsp?tp=&arnumber=7359346 />
+                                              Download PDF
+                                              [112]<i />
+                                    <li />
+                                      [115]<a />
+                                        Download References
+                                        [114]<i />
+                                    <li />
+                                      [122]<a />
+                                        [121]<xpl-document-social-media />
+                                          [117]<button aria-label=Share aria-expanded=false />
+                                            [116]<i />
+                                          [120]<xpl-email-article />
+                                            [119]<a aria-label=Email />
+                                              [118]<span />
+                                    <li />
+                                      [124]<a title=Request permission for reuse. aria-label=Copyright request permission for reuse />
+                                        Request Permissions
+                                        [123]<i />
+                                    <li />
+                                      [126]<a />
+                                        Save to
+                                        [125]<i />
+                                    <li />
+                                      [128]<a />
+                                        Alerts
+                                        [127]<i />
+                            <section />
+                              <div />
+                                <div />
+                                  <xpl-document-abstract />
+                                    <section />
+                                      <div />
+                                        <div />
+                                          <div />
+                                            <div />
+                                              <h2>Abstract:</h2>
+                                              <span>The EEG analog front end evaluation module based on ADS1299 is presented in this paper. ADS1299EEG-FE is a recently intr…</span>
+                                              <span />
+                                                [129]<a>Show More</a>
+                                        [132]<div tabindex=0 role=button />
+                                          [131]<h2 />
+                                            Metadata
+                                            [130]<i />
+                                      <div />
+                                        <div />
+                                          <div />
+                                            <div />
+                                              <h2>Abstract:</h2>
+                                              <div>The EEG analog front end evaluation module based on ADS1299 is presented in this paper. ADS1299EEG-FE is a recently intr…</div>
+                                        <div />
+                                          <strong>Published in:</strong>
+                                          [133]<a href=/xpl/conhome/7321997/proceeding>2015 4th International Conference on Reliability, Infocom Technologies and Optimization (ICRITO) (Trends and Future Dire…</a>
+                                        <div />
+                                          <div />
+                                            <div />
+                                              02-04 September 2015
+                                              <strong>Date of Conference:</strong>
+                                            <div />
+                                              17 December 2015
+                                              <strong />
+                                                Date Added to IEEE :
+                                                <i>Xplore</i>
+                                            <div />
+                                              [134]<button aria-expanded=false>ISBN Information:</button>
+                                          <div />
+                                            <div />
+                                              <strong>DOI:</strong>
+                                              [135]<a href=https://doi.org/10.1109/ICRITO.2015.7359346>10.1109/ICRITO.2015.7359346</a>
+                                            <div />
+                                              <xpl-publisher />
+                                                <span />
+                                                  [136]<button />
+                                                    <span>Publisher:</span>
+                                                    <span>IEEE</span>
+                                            <div />
+                                              Noida, India
+                                              <strong>Conference Location:</strong>
+                                <xpl-document-full-text />
+                                  <section />
+                                    <div id=toc-wrapper />
+                                      <div />
+                                        <div />
+                                          [138]<a />
+                                            Contents
+                                            [137]<img src=/assets/img/document/toc-icon.png />
+                                    <div />
+                                      <div id=full-text-section />
+                                        <div />
+                                          <div />
+                                            <div id=BodyWrapper />
+                                              <div id=article />
+                                                <div id=sec1 />
+                                                  <div />
+                                                    <div>SECTION I.</div>
+                                                    <h2>Introduction</h2>
+                                                  <p>Electroencephalography is one of the chief methods of detecting epileptic seizures, psychogenic non-epileptic seizures, …</p>
+                                                  <p>The core is ADS1299 analog front end device for biopotential measurements and ADS1299EEG FE gives the EEG specific data …</p>
+                                                <div id=sec2 />
+                                                  <div />
+                                                    <div>SECTION II.</div>
+                                                    <h2>Existing EEG AFE Models</h2>
+                                                  <p />
+                                                    One of the existing models as suggested by in 2014 is a CMOS based bio-potential acquisition system. This device include…
+                                                    <i>Wenhui Quin et al.</i>
+                                                    [139]<a id=context_ref_1_2>[1]</a>
+                                                    <inline-formula />
+                                                      <tex-math />
+                                                        <span>0.35\mu \mathrm{m}</span>
+                                                    <inline-formula />
+                                                      <tex-math />
+                                                        <span>0.85\mu</span>
+                                                    <i>Daibashish Gangopadhyay, et al.</i>
+                                                    [140]<a id=context_ref_2_2>[2]</a>
+                                                    <inline-formula />
+                                                      <tex-math />
+                                                        <span>0.13\mu \mathrm{m}</span>
+                                                  <p />
+                                                    proposed a fully integrated 16 channel AFE circuitry comprising of differential difference amplifiers and DC offset reje…
+                                                    <i>Shang-Lin Wu et al.</i>
+                                                    [141]<a id=context_ref_3_2>[3]</a>
+                                                    <inline-formula />
+                                                      <tex-math />
+                                                        <span>0.826\mu</span>
+                                                  <p />
+                                                    suggested the use of AC coupled stabilised instrumentation amplifier for low noise and a capacitive impedance boosting l…
+                                                    <i>Seunghyun Lim et al.</i>
+                                                    [142]<a id=context_ref_4_2>[4]</a>
+                                                    <inline-formula />
+                                                      <tex-math />
+                                                        <span>3.5\mathrm{G}\Omega</span>
+                                                    <inline-formula />
+                                                      <tex-math />
+                                                        <span>0.18\mu \mathrm{m}</span>
+                                                    <inline-formula />
+                                                      <tex-math />
+                                                        <span>0.205\mu</span>
+                                                  <p />
+                                                    A biopotential acquisition AFE suggested by provides effective DC offset and ripple rejection. This uses a capacitively …
+                                                    <i>Seunghyun Im et al.</i>
+                                                    [143]<a id=context_ref_5_2>[5]</a>
+                                                    <inline-formula />
+                                                      <tex-math />
+                                                        <span>1.6 \mu</span>
+                                                  <p />
+                                                    FPGA is used for devising the wireless healthcare monitor system as proposed by . This highly integrated hardware design…
+                                                    <i>Kuen-Chih Lin and Wai-Chi Fang</i>
+                                                    [144]<a id=context_ref_6_2>[6]</a>
+                                                  <p />
+                                                    designed a 262nW AFE for batteryless EEG acquisition. This ‘deploy and forget’ EEG system is capable of batteryless wire…
+                                                    <i>Pavan Bhargava et al</i>
+                                                    [145]<a id=context_ref_7_2>[7]</a>
+                                                    <i>Seung Bae Lee et al</i>
+                                                    [146]<a id=context_ref_8_2>[8]</a>
+                                                    <inline-formula />
+                                                      <tex-math />
+                                                        <span>0.35\mu \mathrm{m}</span>
+                                                    <inline-formula />
+                                                      <tex-math />
+                                                        <span>255\mu \mathrm{W}</span>
+                                                    <inline-formula />
+                                                      <tex-math />
+                                                        <span>6.50\mu</span>
+                                                <div id=sec3 />
+                                                  <div />
+                                                    <div>SECTION III.</div>
+                                                    <h2>System Structure and Scheme of ADS1299EEG FE</h2>
+                                                  <p>ADS1299 (for EEG application) hardware consists of the MMBO Modular EVM motherboard (as the digital control interface) c…</p>
+                                      <div />
+                                        <div id=scroll-snap-buttons-container />
+                                          <xpl-back-to-top-button />
+                                            <ul />
+                                              <li />
+                                                [148]<a />
+                                                  [147]<i />
+                      <div />
+                        <div />
+                          <div />
+                            <span />
+                              [149]<a href=/document/8513457/?contentType=all&sortType=&filter=-ContentType%20EQ%20%22Newsletters%22&queryText=ADS1299>< Previous</a>
+                            <span>|</span>
+                            <span />
+                              [150]<a href=/search/searchresult.jsp?contentType=all&sortType=&filter=-ContentType%20EQ%20%22Newsletters%22&queryText=ADS1299>Back to Results</a>
+                            <span>|</span>
+                            <span />
+                              [151]<a href=/document/7002828/?contentType=all&sortType=&filter=-ContentType%20EQ%20%22Newsletters%22&queryText=ADS1299>Next ></a>
+                          <div />
+                            <xpl-related-article-list />
+                              <div />
+                                <div />
+                                  <h2>More Like This</h2>
+                                  <div />
+                                    <div />
+                                      <div />
+                                        [152]<a href=/document/8740844/ />
+                                          <span>Improving on State Register Identification in Sequential Hardware Reverse Engineering</span>
+                                      <p>2019 IEEE International Symposium on Hardware Oriented Security and Trust (HOST)</p>
+                                      <p>Published: 2019</p>
+                                    <div />
+                                      <div />
+                                        [153]<a href=/document/6695862/ />
+                                          <span>Power optimization of NeuroMonitor EEG device: Hardware/software co-designed interrupt driven clocking approach</span>
+                                      <p>2013 6th International IEEE/EMBS Conference on Neural Engineering (NER)</p>
+                                      <p>Published: 2013</p>
+                                  <div />
+                                    [154]<a>Show More</a>
+                      <xpl-reference-panel />
+                        <section id=references-anchor />
+                          <div />
+                            <div />
+                              <h1>References</h1>
+                            <div />
+                              [155]<button aria-label=close dialogue />
+                          <div id=references-section-container />
+                            <div />
+                              <b>References is not available for this document.</b>
+        <section id=xploreFooter />
+          <div />
+            <div />
+              <div />
+                <h3>IEEE Account</h3>
+                <ul />
+                  <li />
+                    [156]<a href=https://www.ieee.org/profile/changeusrpwd/showChangeUsrPwdPage.html?refSite=https://ieeexplore.ieee.…>Change Username/Password</a>
+                  <li />
+                    [157]<a href=https://www.ieee.org/profile/address/getAddrInfoPage.html?refSite=https://ieeexplore.ieee.org&refSiteName=IEEE Xplore>Update Address</a>
+              <div />
+                <h3>Purchase Details</h3>
+                <ul />
+                  <li />
+                    [158]<a href=https://www.ieee.org/profile/payment/showPaymentHome.html?refSite=https://ieeexplore.ieee.org&refSiteName=IEEE Xplore>Payment Options</a>
+                  <li />
+                    [159]<a href=https://www.ieee.org/profile/vieworder/showOrderHistory.html?refSite=https://ieeexplore.ieee.org&refSiteName=IEEE Xplore>Order History</a>
+                  <li />
+                    [160]<a href=/articleSale/purchaseHistory.jsp>View Purchased Documents</a>
+              <div />
+                <h3>Profile Information</h3>
+                <ul />
+                  <li />
+                    [161]<a href=https://www.ieee.org/ieee-privacyportal/app/ibp?refSite=https://ieeexplore.ieee.org&refSiteName=IEEE Xplore>Communications Preferences</a>
+                  <li />
+                    [162]<a href=https://www.ieee.org/profile/profedu/getProfEduInformation.html?refSite=https://ieeexplore.ieee.org&…>Profession and Education</a>
+                  <li />
+                    [163]<a href=https://www.ieee.org/profile/tips/getTipsInfo.html?refSite=https://ieeexplore.ieee.org&refSiteName=IEEE Xplore>Technical Interests</a>
+              <div />
+                <h3>Need Help?</h3>
+                <ul />
+                  <li />
+                    +1 800 678 4333
+                    <strong>US & Canada:</strong>
+                  <li />
+                    +1 732 981 0060
+                    <strong>Worldwide:</strong>
+                  <li />
+                    [164]<a href=/xpl/contact>Contact & Support</a>
+            <div />
+              <div />
+                <div />
+                  <div />
+                    <ul />
+                      <li />
+                        [166]<a href=/Xplorehelp/overview-of-ieee-xplore/about-ieee-xplore />
+                          About IEEE
+                          [165]<em>Xplore</em>
+                      <li />
+                        [167]<a href=/xpl/contact>Contact Us</a>
+                      <li />
+                        [168]<a href=/Xplorehelp>Help</a>
+                      <li />
+                        [169]<a href=/Xplorehelp/overview-of-ieee-xplore/accessibility-statement>Accessibility</a>
+                      <li />
+                        [170]<a href=/Xplorehelp/overview-of-ieee-xplore/terms-of-use>Terms of Use</a>
+                      <li />
+                        [171]<a href=http://www.ieee.org/web/aboutus/whatis/policies/p9-26.html>Nondiscrimination Policy</a>
+                      <li />
+                        [172]<a href=/xpl/sitemap.jsp>Sitemap</a>
+                      <li />
+                        [173]<a href=http://www.ieee.org/about/help/security_privacy.html>Privacy & Opting Out of Cookies</a>
+                    <p>A not-for-profit organization, IEEE is the world's largest technical professional organization dedicated to advancing te…</p>
+  |iframe|[F0]<iframe id=ps_yfchpc src=https://service.seamlessaccess.org/ps/ /> (cross-origin, use: opencli browser frames + browser eval --frame <index>)
+  [175]<div id=usabilla_live_button_container_731090565 role=button tabindex=0 aria-label=Feedback />
+    |iframe|<iframe tabindex=-1 id=usabilla_live_button_container_iframe884942255 />
+      [174]<img src=https://d6tizftlrpuof.cloudfront.net/themes/production/ieee-button-d3362a8e4e0adc7856296ae58eb0f033.png alt=Feedback button />
+---
+compounds (2):
+  [38] {"control":"select","multiple":false,"current":"All","options":[{"label":"All","value":"0: all","selected":true},{"label":"Books","value":"1: books","selected":false},{"label":"Conferences","value":"2: conferences","selected":false},{"label":"Courses","value":"3: courses","selected":false},{"label":"Journals & Magazines","value":"4: periodicals","selected":false},{"label":"Standards","value":"5: standards","selected":false},{"label":"Authors","value":"6: authors","selected":false},{"label":"Citations","value":"7: citations","selected":false},{"label":"Images (Beta)","value":"8: images","selected":false}],"options_total":9}
+  [53] {"control":"select","multiple":false,"current":"All","options":[{"label":"All","value":"0: all","selected":true},{"label":"Books","value":"1: books","selected":false},{"label":"Conferences","value":"2: conferences","selected":false},{"label":"Courses","value":"3: courses","selected":false},{"label":"Journals & Magazines","value":"4: periodicals","selected":false},{"label":"Standards","value":"5: standards","selected":false},{"label":"Authors","value":"6: authors","selected":false},{"label":"Citations","value":"7: citations","selected":false},{"label":"Images (Beta)","value":"8: images","selected":false}],"options_total":9}
+---
+interactive: 175 | iframes: 3

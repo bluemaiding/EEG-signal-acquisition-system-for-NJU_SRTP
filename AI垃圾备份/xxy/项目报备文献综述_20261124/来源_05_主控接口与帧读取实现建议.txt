@@ -1,0 +1,172 @@
+# 主控接口、寄存器配置、帧读取与缓存实现建议
+
+> 本文件以 TI ADS1299 为可验证模板；LHE7909 的寄存器名称/命令风格在现有手册中相似，但项目芯片写的是 EH7908/EH7909，不能在没有最终版手册和实物确认时直接照搬。
+
+## 1. 硬件接口清单
+
+| AFE 信号 | MCU 连接 | 用途/注意 |
+|---|---|---|
+| `SCLK` | SPI 时钟 | 由 MCU 输出；Daisy 链越长越要检查边沿和走线 |
+| `DIN` | SPI MOSI | 写寄存器/发送命令 |
+| `DOUT` | SPI MISO | 读寄存器/读数据帧 |
+| `CS` | 普通 GPIO/硬件 CS | 低有效；多片时每片独立 CS 或按手册 Daisy 连接 |
+| `DRDY` | 外部中断输入 | 低有效；一帧转换完成后下降沿，作为 DMA 触发源 |
+| `RESET` | GPIO | 上电后按手册等待 `tPOR` 再复位 |
+| `START` | GPIO 或发送命令 | 启动/停止转换；多片同步时共用 START |
+| `CLK/CLKSEL` | 外部时钟或片内时钟 | 多片同步通常共用 2.048 MHz 外部时钟，最终按手册配置 |
+| `BIASOUT/BIASIN/BIASREF` | 模拟网络 + BIAS 电极 | 共模反馈闭环；BIASOUT 接人体必须限流 |
+| `SRB1/SRB2` | 参考电极网络 | 选择公共参考/患者刺激路径，寄存器与原理图必须一致 |
+
+ADS1299 数据手册引脚表（项目 OCR 第 9 页附近）明确 `DIN/DOUT/SCLK/CS/DRDY` 的方向和 `DRDY` 低有效。LHE7909 手册第 9.4/9.5 节也列出同名接口，但封装、保留脚和复位默认值必须按具体版本核对。
+
+## 2. 上电与寄存器配置顺序
+
+### 2.1 建议的状态机
+
+```text
+POWER_OFF
+  ↓ 电源稳定，输入/数字控制保持低
+RESET_WAIT
+  ↓ 等待 tPOR；RESET 低电平满足 tRST
+ID_READ
+  ↓ 读 ID，确认芯片/通道数
+SDATAC
+  ↓ 停止连续读数（ADS1299 默认 RDATAC）
+CONFIG_WRITE
+  ↓ CONFIG1/2/3/4、LOFF、CHnSET、BIAS、SRB
+CONFIG_READBACK
+  ↓ 每个关键寄存器回读并比对
+SELF_TEST
+  ↓ 输入短路/内部测试信号/外部正弦
+START_CONVERSION
+  ↓ START 命令或 START 引脚高
+DRDY_ISR + SPI_DMA
+  ↓ 固定帧进入环形缓冲
+PACKETIZE / USB-BLE-WiFi-SD
+```
+
+### 2.2 寄存器用途（ADS1299）
+
+| 寄存器 | 主要用途 | 首版需验证 |
+|---|---|---|
+| `CONFIG1` | 数据率 `DR[2:0]`、Daisy、时钟输出 | 250 SPS 起步；确认实际 `fCLK` |
+| `CONFIG2` | 内部校准/测试信号 | 用于内部方波自检；人体采集时关闭 |
+| `CONFIG3` | 内部参考、BIAS 参考、BIAS 使能/测量 | 参考电压与 BIASREF 连接一致 |
+| `LOFF` | 导联脱落比较器阈值、电流、频率 | 记录激励对 EEG 频带的影响 |
+| `CHnSET` | 通道掉电、PGA 增益、SRB2、MUX | 通道短路/正常输入/测试信号三种配置 |
+| `BIAS_SENSP/N` | 选择参与 BIAS 驱动的 P/N 输入 | 避免把参考/保护网络误接进反馈 |
+| `LOFF_SENSP/N` | 选择每个通道 P/N 是否参与导联检测 | 只在对应状态寄存器有效时读取 |
+| `LOFF_STATP/N` | P/N 导联脱落状态 | 传给上位机并记录变化时间 |
+| `MISC1` | SRB1 公共参考开关 | 与原理图公共参考路径一致 |
+| `CONFIG4` | 单次转换、导联比较器等 | 连续采样时避免误开单次模式 |
+
+寄存器章节：ADS1299 OCR §9.6.1（`CONFIG1`–`CONFIG4`、`LOFF_*`、`CHnSET`、`BIAS_*`、`MISC1`）；LHE7909 OCR §9.6.1 及扩展 `LOFF_CFG/LOFF_FREQ`。后者有额外寄存器，不能默认 ADS1299 的地址表完全相同。
+
+## 3. SPI 读一帧
+
+### 3.1 RDATAC 与 RDATA
+
+- ADS1299 上电默认进入 `RDATAC`。每个 `DRDY` 下降沿后，输出移位寄存器可以直接移出转换数据。
+- 在 `RDATAC` 下发送 `RREG/WREG` 前必须先发 `SDATAC`；`DRDY` 附近有手册规定的 4 个 `tCLK` 保留时间。
+- `RDATA` 模式在 `DRDY` 后发送一次读数命令，适合频繁改寄存器/调试；稳定数据记录可切回 `RDATAC`。
+
+**首版固件建议**：先用 `RDATA` 完成寄存器、帧长和符号扩展验证，再用 `RDATAC + DMA` 做长期采样。
+
+### 3.2 固定帧解析
+
+ADS1299 八通道帧：
+
+```text
+byte[0..2]   status（24 bit）
+byte[3..5]   channel 1（24 bit, two's complement）
+byte[6..8]   channel 2
+...
+byte[24..26] channel 8
+```
+
+24 位符号扩展可按以下逻辑实现（不要把 `0x800000` 当作无符号正数）：
+
+```text
+raw24 = (b0 << 16) | (b1 << 8) | b2
+if raw24 & 0x800000:
+    signed = raw24 | 0xFF000000
+else:
+    signed = raw24
+```
+
+ADS1299 输入电压换算（仅适用于确认过参考和增益的 ADS1299）：
+
+```text
+voltage = signed_code × VREF / (GAIN × 2^23)
+```
+
+若改用 LHE7909/EH7909，必须使用其手册的满量程和参考定义；南大 EITCE 论文也提醒上位机需按参考电压计算真实值。
+
+### 3.3 帧级校验
+
+每次 `DRDY` 到 DMA 完成后至少检查：
+
+1. DMA 收到的字节数是否正好为 27（Daisy 时为每颗帧长之和）；
+2. `DRDY` 时间戳间隔是否接近 `1 / sample_rate`；
+3. 状态字的固定/导联脱落位是否符合当前配置；
+4. 通道代码是否出现连续全 `0x7FFFFF/0x800000`（疑似饱和或符号错误）；
+5. 外部包的 `seq`、CRC 和 `overflow_count` 是否连续。
+
+## 4. 导联脱落检测
+
+ADS1299 使用内部电流源/汇或电阻激励，通过比较器判断电极是否脱落；电流和频率由 `LOFF`/相关寄存器设置，P/N 通道选择由 `LOFF_SENSP/N` 控制，状态存于 `LOFF_STATP/N`，同时可从数据状态流监测。导联检测会改变输入阻抗并可能向 EEG 频带注入激励：
+
+- 先在电阻网络上验证脱落阈值，再接人体；
+- 把“脱落/接回”事件与波形、采样率一起记录；
+- 不要把导联状态位直接当作经过校准的电极阻抗数值；
+- LHE7909 手册还列出扩展 `LOFF_CFG`、`LOFF_FREQ`，应按最终版本选择 DC/AC 方式。
+
+## 5. 环形缓冲与任务划分
+
+```text
+DRDY ISR
+  └─ 启动 SPI DMA；写入 frame_ring；递增 write_index
+
+采集任务
+  └─ 检查 DMA 完成；帧解析；递增 seq；更新 overflow_count
+
+传输任务
+  ├─ USB/BLE/Wi-Fi 组包（带 seq/timestamp/CRC）
+  └─ SD 批量写入（可选）
+```
+
+- ISR 不调用网络栈、文件系统和复杂浮点函数。
+- `write_index == read_index` 的语义要在设计文档中固定；满时保留丢帧计数，禁止静默覆盖。
+- 缓冲深度按最坏情况计算：`depth ≥ 采样率 × 单帧字节数 × 最大调度阻塞时间 × 安全系数`。
+- 采用 Wi-Fi/SD 同时运行时，把“采集缓冲”和“传输缓冲”分开，避免 SD 写入长尾阻塞 SPI 读数。
+
+## 6. 从 250 SPS 到高速的验收顺序
+
+| 步骤 | 输入 | 目标 |
+|---|---|---|
+| 1 | 所有通道 MUX=输入短路 | 验证噪声、帧长、符号扩展 |
+| 2 | `CONFIG2` 内部测试信号 | 验证 PGA/ADC、通道顺序、采样率 |
+| 3 | 10 Hz、50 µV 差分信号 | 验证电极输入网络和幅值换算 |
+| 4 | 插拔单根电极 | 验证 P/N `LOFF_STAT` 和上位机告警 |
+| 5 | 250 SPS USB | 建立无丢帧基线 |
+| 6 | 250 SPS BLE/Wi-Fi/SD | 比较链路延迟、序号缺口、RF 噪声 |
+| 7 | 1/4/16 kSPS | 按带宽表逐级提高，记录 DMA、环形缓冲和传输溢出 |
+
+## 7. LHE7909 系统论文的可复用证据
+
+南大 EITCE 2024 论文（DOI `10.1145/3711129.3711206`，本地 OCR）给出一条最贴近本项目的整机链路：
+
+```text
+LH7909 → SPI → ESP32-S3（DRDY 低电平中断）
+                    ├─ Wi-Fi 自定义协议 → FreeBCI
+                    ├─ 第二路 SPI → SDXC（exFAT，BDF）
+                    └─ I2C → LIS3DH 加速度计
+```
+
+论文实测 13 Hz/50 µV @250 SPS 波形完整；32 kSPS 时环形缓冲溢出；最终 4 kSPS 达到 0% 丢包。论文摘要称替换 ADS1299 时“不改变原有通信协议”，这只能支持**通信协议层面**的可借鉴性，不是引脚兼容声明。论文正文写 PGA 为 6 档，而当前 LHE7909 手册列出 8 档，汇报时应以最终手册和实测为准。
+
+## 8. 原始资料
+
+1. Texas Instruments, *ADS1299 datasheet*，§9.5（数据格式/SPI/命令）、§9.6（寄存器）、§10.1（基本数据采集、BIAS、Daisy）。原厂：[ADS1299](https://www.ti.com/product/ADS1299)；OCR：`../2/TI ADS1299 数据手册.pdf_by_PaddleOCR-VL-1.6.md`。
+2. Legendsemi, *LHE7909 数据手册*，§9.4–§9.6。项目内 OCR：`../2/LHE7909 数据手册.pdf_by_PaddleOCR-VL-1.6.md`。当前公开文件含 PreC/Rev.B 等版本，寄存器默认值和脚位以供货版本为准。
+3. Meng X, Zhu Y, Huang S, He A. *A Solution for EEG Acquisition Device Based on ESP32-S3 and LH7909*. EITCE 2024. [DOI](https://doi.org/10.1145/3711129.3711206)；OCR：`../论文汇总/A Solution for EEG Acquisition Device Based on ESP32-S3 and LH7909_translated.pdf_by_PaddleOCR-VL-1.6.md`。

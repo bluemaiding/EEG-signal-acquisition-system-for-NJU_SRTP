@@ -1,0 +1,20 @@
+[
+  {
+    "name": "PiEEG_IEEE_2022",
+    "id": "9707969",
+    "pages": 4,
+    "bytes": 501829,
+    "sha256": "2fad08e01c2f2f5f89c82c706d3e0764911dc6ddc0314838745a496227e89490",
+    "status": "ok",
+    "source": "IEEE browser Nanjing University institutional access"
+  },
+  {
+    "name": "8Channel_Mobile_EEG_IEEE_2018",
+    "id": "8596959",
+    "pages": 4,
+    "bytes": 798609,
+    "sha256": "7428cdd9697a6ff1a5ffe1b783d70aca0978adb3aa9d5e26108668fbabd2006f",
+    "status": "ok",
+    "source": "IEEE browser Nanjing University institutional access"
+  }
+]

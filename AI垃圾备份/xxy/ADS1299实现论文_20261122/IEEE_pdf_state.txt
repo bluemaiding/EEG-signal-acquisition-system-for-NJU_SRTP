@@ -1,0 +1,643 @@
+URL: https://ieeexplore.ieee.org/document/8492430
+
+url: https://ieeexplore.ieee.org/document/8492430
+title: Validation and Benchmarking of a Wearable EEG Acquisition Platform for Real-World Applications | IEEE Journals & Magazine | IEEE Xplore
+viewport: 1707x842
+page_scroll: 0↑ 20.7↓
+---
+<body />
+  <div />
+    [1]<button>Skip to main content</button>
+  <div id=lightningjs-usabilla_live />
+    <div />
+      |iframe|<iframe id=lightningjs-frame-usabilla_live />
+  |iframe|<iframe name=__uspapiLocator />
+  <div id=global-notification />
+    <div />
+      [3]<a aria-label=close message button />
+        [2]<i />
+  <div id=LayoutWrapper />
+    <div />
+      <div />
+        <div />
+          [4]<a href=/rest/api/hpdata tabindex=-1 />
+        <div />
+          <div />
+            <xpl-root />
+              <div />
+                [5]<button>Skip to Main Content</button>
+              <header />
+                <xpl-meta-nav />
+                  <div />
+                    <div />
+                      <div />
+                        <div />
+                          <ul />
+                            <li />
+                              [6]<a href=https://www.ieee.org/ id=u-home>IEEE.org</a>
+                            <li />
+                              [7]<a href=/Xplore/home.jsp />
+                                IEEE
+                                <em>Xplore</em>
+                            <li />
+                              [8]<a href=https://standards.ieee.org/ id=u-standards>IEEE SA</a>
+                            <li />
+                              [9]<a href=https://spectrum.ieee.org/ id=u-spectrum>IEEE Spectrum</a>
+                            <li />
+                              [10]<a href=https://www.ieee.org/sitemap.html id=u-more>More Sites</a>
+                        <div />
+                          <div />
+                            <ul />
+                              <li />
+                                [11]<a href=https://www.ieee.org/give>Donate</a>
+                              <li id=global-header-cart-count />
+                                [13]<a title=View Cart tabindex=0 href=https://www.ieee.org/cart/public/myCart/page.html?refSite=https://ieeexplore.ieee.org&refSiteName=IEEE%20Xplore />
+                                  [12]<span id=cartCount>Cart</span>
+                                <div id=mc_ieee-mini-cart-include_wrapper />
+                                  [14]<a tabindex=0 />
+                              <li />
+                                [16]<a title=Create Account />
+                                  [15]<i />
+                              <li />
+                                [18]<a title=Sign In />
+                                  [17]<i />
+                              <li />
+                                [19]<a title=Create Account>Create Account</a>
+                              <li />
+                                [20]<a title=Sign In>Personal Sign In</a>
+                <xpl-header />
+                  <div />
+                    <xpl-navbar />
+                      <div />
+                        <div />
+                          <div />
+                            [22]<a />
+                              [21]<i />
+                          <div />
+                            <div />
+                              <div />
+                                <xpl-xplore-logo />
+                                  <div />
+                                    [23]<a title=Delivering full text access to the world's highest quality technical literature in engineering and technology alt=IEEE Advancing Technology for Humanity href=/Xplore/home.jsp />
+                              <div />
+                                <nav />
+                                  <ul />
+                                    <li />
+                                      <div />
+                                        [24]<button id=mainMenu1 aria-expanded=false>Browse</button>
+                                    <li />
+                                      <div />
+                                        [25]<button id=mainMenu2 aria-expanded=false>My Settings</button>
+                                    <li />
+                                      <div />
+                                        [26]<button id=mainMenu3 aria-expanded=false>Help</button>
+                          <div />
+                            <div />
+                              <xpl-institution-details />
+                                <div />
+                                  <div />
+                                    <div />
+                                      <div />
+                                        <span />
+                                          <span>Access provided by:</span>
+                                          <div title=Nanjing University>Nanjing University</div>
+                                      <div />
+                                        [27]<a title=Sign Out href=/servlet/Login?logout=/document/8492430>Sign Out</a>
+                        <div />
+                          <div />
+                            <xpl-institution-details />
+                              <div />
+                                <div />
+                                  <div />
+                                    <div />
+                                      <span />
+                                        <span>Access provided by:</span>
+                                        <div>Nanjing University</div>
+                                    <div />
+                                      [28]<a title=Sign Out href=/servlet/Login?logout=/Xplore/guesthome.jsp>Sign Out</a>
+                    <div />
+                      <div id=global-search-comp />
+                        <xpl-search-bar-migr />
+                          <div />
+                            <form role=search />
+                              <div />
+                                <label />
+                                  [38]<select name=searchType value=All options=[All|Books|Conferences|Courses|Journals & Magazines|Standards|…3 more] />
+                                    [29]<option value=0: all aria-label=Search by All>All</option>
+                                    [30]<option value=1: books aria-label=Search by Books>Books</option>
+                                    [31]<option value=2: conferences aria-label=Search by Conferences>Conferences</option>
+                                    [32]<option value=3: courses aria-label=Search by Courses>Courses</option>
+                                    [33]<option value=4: periodicals aria-label=Search by Journals & Magazines>Journals & Magazines</option>
+                                    [34]<option value=5: standards aria-label=Search by Standards>Standards</option>
+                                    [35]<option value=6: authors aria-label=Search by Authors>Authors</option>
+                                    [36]<option value=7: citations aria-label=Search by Citations>Citations</option>
+                                    [37]<option value=8: images aria-label=Search by Images (Beta)>Images (Beta)</option>
+                              <div />
+                                <div />
+                                  <div />
+                                    <xpl-typeahead-migr name=search-term />
+                                      <div />
+                                        [39]<input type=search autocomplete=off aria-label=main />
+                                  [41]<div />
+                                    [40]<button type=submit aria-label=Search />
+                            <div />
+                              <div />
+                                <div />
+                                  [43]<a href=/search/advanced />
+                                    <span>ADVANCED SEARCH</span>
+                                    [42]<i />
+                    <div />
+                      <div id=global-search-comp />
+                        <xpl-search-bar-migr />
+                          <div />
+                            <form role=search />
+                              <label id=content-type-search>Search by Content Type</label>
+                              <div />
+                                <label />
+                                  [53]<select name=searchType value=All options=[All|Books|Conferences|Courses|Journals & Magazines|Standards|…3 more] />
+                                    [44]<option value=0: all aria-label=Search by All>All</option>
+                                    [45]<option value=1: books aria-label=Search by Books>Books</option>
+                                    [46]<option value=2: conferences aria-label=Search by Conferences>Conferences</option>
+                                    [47]<option value=3: courses aria-label=Search by Courses>Courses</option>
+                                    [48]<option value=4: periodicals aria-label=Search by Journals & Magazines>Journals & Magazines</option>
+                                    [49]<option value=5: standards aria-label=Search by Standards>Standards</option>
+                                    [50]<option value=6: authors aria-label=Search by Authors>Authors</option>
+                                    [51]<option value=7: citations aria-label=Search by Citations>Citations</option>
+                                    [52]<option value=8: images aria-label=Search by Images (Beta)>Images (Beta)</option>
+                              <div />
+                                <div />
+                                  <div />
+                                    <xpl-typeahead-migr name=search-term />
+                                      <div />
+                                        [54]<input type=search autocomplete=off aria-label=main />
+                                  [56]<div />
+                                    [55]<button type=submit aria-label=Search />
+                            <div />
+                              <div />
+                                <div />
+                                  [59]<a href=/search/advanced />
+                                    [57]<span>ADVANCED SEARCH</span>
+                                    [58]<i />
+              <main id=xplMainContentLandmark />
+                <div />
+                  <xpl-document-details />
+                    <div />
+                      <div />
+                        <section />
+                        <section />
+                          <div />
+                            <xpl-document-header />
+                              <section />
+                                <div />
+                                  <div />
+                                    <span />
+                                      [60]<a href=/browse/periodicals/title/>Journals & Magazines</a>
+                                      <span>></span>
+                                    <span />
+                                      [61]<a href=/xpl/RecentIssue.jsp?punumber=4156126>IEEE Transactions on Biomedic...</a>
+                                      <span>></span>
+                                    <span />
+                                      [62]<a href=/xpl/tocresult.jsp?isnumber=8626744&punumber=4156126>Volume: 13 Issue: 1</a>
+                                    <xpl-help-link id=help />
+                                      [63]<a href=/Xplorehelp/ieee-xplore-training/working-with-documents#interactive-html aria-label=Help using Journal & Magazine documents />
+                                <div />
+                                  <div />
+                                    <div />
+                                      <div />
+                                        <div />
+                                          <div />
+                                            <h1 />
+                                              <span>Validation and Benchmarking of a Wearable EEG Acquisition Platform for Real-World Applications</span>
+                                            <div />
+                                              <div />
+                                                <xpl-publisher />
+                                                  <span />
+                                                    [64]<button />
+                                                      <span>Publisher:</span>
+                                                      <span>IEEE</span>
+                                              <div />
+                                                <xpl-cite-this-modal />
+                                                  <div />
+                                                    [65]<button>Cite This</button>
+                                              <div />
+                                                <div />
+                                                  <xpl-view-pdf />
+                                                    <div />
+                                                      <div />
+                                                        [66]<a href=/stamp/stamp.jsp?tp=&arnumber=8492430 />
+                                                          <span>PDF</span>
+                                      <div />
+                                        <span />
+                                          [67]<a href=/search/searchresult.jsp?contentType=all&filter=-ContentType%20EQ%20%22Newsletters%22><< Results</a>
+                                      <div />
+                                        <div />
+                                          <div />
+                                            <div />
+                                              <xpl-author-banner />
+                                                <div />
+                                                  <div />
+                                                    <div />
+                                                      <div />
+                                                        <div id=indexTerms-container-1795347198208-0 />
+                                                          <span />
+                                                            <span />
+                                                              [68]<a href=/author/37086602737 />
+                                                                <span>Olivier Valentin</span>
+                                                            <span />
+                                                              <xpl-orcid />
+                                                                [69]<a aria-label=Open Researcher and Contributor Identifier (ORCID) href=https://orcid.org/0000-0003-4636-6211 />
+                                                            <span>;</span>
+                                                          <span />
+                                                            <span />
+                                                              [70]<a href=/author/37086605668 />
+                                                                <span>Mikaël Ducharme</span>
+                                                            <span>;</span>
+                                                          <span />
+                                                            <span />
+                                                              [71]<a href=/author/37086600177 />
+                                                                <span>Gabrielle Crétot-Richert</span>
+                                                            <span>;</span>
+                                                          <span />
+                                                            <span />
+                                                              [72]<a href=/author/37086602043 />
+                                                                <span>Hami Monsarrat-Chanon</span>
+                                                            <span>;</span>
+                                                          <span />
+                                                            <span />
+                                                              [73]<a href=/author/37086605277 />
+                                                                <span>Guilhem Viallet</span>
+                                                            <span>;</span>
+                                                          <span />
+                                                            <span />
+                                                              [74]<a href=/author/37427772100 />
+                                                                <span>Aidin Delnavaz</span>
+                                              <div />
+                                                <div />
+                                                  [75]<a>All Authors</a>
+                                                <div />
+                                                  [77]<a />
+                                                    [76]<i />
+                                        <div />
+                                          <div />
+                                            <div />
+                                              [78]<button>View Document</button>
+                                            <div />
+                                              [79]<button />
+                                                <div>17</div>
+                                                <div>Cites in</div>
+                                                <div>Papers</div>
+                                              [80]<button />
+                                                <div>2080</div>
+                                                <div />
+                                                  <div>Full</div>
+                                                  <div>Text Views</div>
+                                          <div />
+                                            <xpl-document-toolbar />
+                                              <div />
+                                                <div />
+                                                  <ul />
+                                                    <li />
+                                                      [82]<a aria-label=Download References />
+                                                        [81]<i />
+                                                    <li />
+                                                      <xpl-document-social-media />
+                                                        [83]<button aria-label=Share aria-expanded=false />
+                                                        <xpl-email-article />
+                                                          [85]<a aria-label=Email />
+                                                            [84]<span />
+                                                    <li />
+                                                      [87]<a aria-label=Copyright request permission for reuse />
+                                                        [86]<i />
+                                                    <li />
+                                                      [88]<a aria-label=Sign In with personal account required for save to project />
+                                                    <li />
+                                                      <xpl-manage-alerts />
+                                                        [91]<a aria-label=Set Search Alert />
+                                                          [89]<i />
+                                                          [90]<span>Alerts</span>
+                                                        <div />
+                                                          <h1>Alerts</h1>
+                                                          <div />
+                                                            [93]<a href=/alerts/citation aria-label=Manage Content Alerts />
+                                                              Manage Content Alerts
+                                                              [92]<i />
+                                                          <div />
+                                                            [95]<a aria-label=Add to Citation Alerts />
+                                                              Add to Citation Alerts
+                                                              [94]<i />
+                        <div />
+                          <div />
+                            <div />
+                              <div />
+                                <nav />
+                                  <div id=document-tabs />
+                                    <div />
+                                      [96]<a href=/document/8492430>Abstract</a>
+                                    <xpl-full-text-toc />
+                                      <div />
+                                        <h2>Document Sections</h2>
+                                        <ul />
+                                          <li />
+                                            [98]<a tabindex=0 />
+                                              <div>I.</div>
+                                              [97]<div />
+                                              <div>Introduction</div>
+                                          <li />
+                                            [100]<a tabindex=0 />
+                                              <div>II.</div>
+                                              [99]<div />
+                                              <div>Methods</div>
+                                          <li />
+                                            [102]<a tabindex=0 />
+                                              <div>III.</div>
+                                              [101]<div />
+                                              <div>Results</div>
+                                          <li />
+                                            [104]<a tabindex=0 />
+                                              <div>IV.</div>
+                                              [103]<div />
+                                              <div>Discussion</div>
+                                          <li />
+                                            [106]<a tabindex=0 />
+                                              <div>V.</div>
+                                              [105]<div />
+                                              <div>Conclusion and Future Work</div>
+                                    <div />
+                                      [107]<a href=/document/8492430/authors>Authors</a>
+                                    <div />
+                                      [108]<a href=/document/8492430/figures>Figures</a>
+                                    <div />
+                                      [109]<a href=/document/8492430/references>References</a>
+                                    <div />
+                                      [110]<a href=/document/8492430/citations>Citations</a>
+                                    <div />
+                                      [111]<a href=/document/8492430/keywords>Keywords</a>
+                                    <div />
+                                      [112]<a href=/document/8492430/metrics>Metrics</a>
+                                    <div />
+                                      [113]<a href=/document/8492430/similar>More Like This</a>
+                                    <div />
+                                      [114]<a href=/document/8492430/footnotes>Footnotes</a>
+                          <div />
+                            <xpl-left-side-bar />
+                              <div />
+                                <div id=left-rail-container />
+                                  <ul />
+                                    <li />
+                                      <xpl-view-pdf />
+                                        <div />
+                                          <div />
+                                            [116]<a href=/stamp/stamp.jsp?tp=&arnumber=8492430 />
+                                              Download PDF
+                                              [115]<i />
+                                    <li />
+                                      [118]<a />
+                                        Download References
+                                        [117]<i />
+                                    <li />
+                                      [125]<a />
+                                        [124]<xpl-document-social-media />
+                                          [120]<button aria-label=Share aria-expanded=false />
+                                            [119]<i />
+                                          [123]<xpl-email-article />
+                                            [122]<a aria-label=Email />
+                                              [121]<span />
+                                    <li />
+                                      [127]<a title=Request permission for reuse. aria-label=Copyright request permission for reuse />
+                                        Request Permissions
+                                        [126]<i />
+                                    <li />
+                                      [129]<a />
+                                        Save to
+                                        [128]<i />
+                                    <li />
+                                      [131]<a />
+                                        Alerts
+                                        [130]<i />
+                            <section />
+                              <div />
+                                <div />
+                                  <xpl-document-abstract />
+                                    <section />
+                                      <div />
+                                        <div />
+                                          <div />
+                                            <div />
+                                              <h2>Abstract:</h2>
+                                              <span>This paper presents the experimental validation of a readout circuit for the acquisition, amplification, and transmissio…</span>
+                                              <span />
+                                                [132]<a>Show More</a>
+                                        [135]<div tabindex=0 role=button />
+                                          [134]<h2 />
+                                            Metadata
+                                            [133]<i />
+                                      <div />
+                                        <div />
+                                          <div />
+                                            <div />
+                                              <h2>Abstract:</h2>
+                                              <div>This paper presents the experimental validation of a readout circuit for the acquisition, amplification, and transmissio…</div>
+                                        <div />
+                                          <strong>Published in:</strong>
+                                          [136]<a href=/xpl/RecentIssue.jsp?punumber=4156126>IEEE Transactions on Biomedical Circuits and Systems</a>
+                                          <span />
+                                            ( )
+                                            <span>Volume: 13</span>
+                                            <span />
+                                              ,
+                                              [137]<a href=/xpl/tocresult.jsp?isnumber=8626744&punumber=4156126>Issue: 1</a>
+                                              <span>, February 2019</span>
+                                        <div />
+                                          <div />
+                                            <div />
+                                              103
+                                              <strong>Page(s):</strong>
+                                              <span>- 111</span>
+                                            <div />
+                                              15 October 2018
+                                              <strong>Date of Publication:</strong>
+                                              <xpl-help-link />
+                                                [138]<a href=http://ieeexplore.ieee.org/Xplorehelp/Help_Pubdates.html aria-label=Get help with using Publication Dates />
+                                            <div />
+                                              [139]<button aria-expanded=false>ISSN Information:</button>
+                                            <div />
+                                              <strong>PubMed ID:</strong>
+                                              [140]<a href=https://pubmed.ncbi.nlm.nih.gov/30334770>30334770</a>
+                                          <div />
+                                            <div />
+                                              <strong>DOI:</strong>
+                                              [141]<a href=https://doi.org/10.1109/TBCAS.2018.2876240>10.1109/TBCAS.2018.2876240</a>
+                                            <div />
+                                              <xpl-publisher />
+                                                <span />
+                                                  [142]<button />
+                                                    <span>Publisher:</span>
+                                                    <span>IEEE</span>
+                                          <div />
+                                            [143]<div tabindex=0 role=button aria-expanded=false />
+                                              <h2>Funding Agency:</h2>
+                                <xpl-hum-recommendation />
+                                  <div />
+                                    <div id=ieee-xpl-hum-recommendations-widget />
+                                      <div />
+                                        <section id=hum-recommendations-widget />
+                                          <div />
+                                            <h3>Recommended for You (Beta)</h3>
+                                          <div />
+                                            [144]<a href=/document/11018059 title=Verification of PCIe over Electronic and Photonic I/Fs />
+                                              <div />
+                                                <span>Verification of PCIe over Electronic and Photonic I/Fs</span>
+                                            [145]<a href=/document/10913298 title=A Low-cost 32-channel EEG Signal Acquisition System for Wearable Applications />
+                                              <div />
+                                                <span>A Low-cost 32-channel EEG Signal Acquisition System for Wearable Applications</span>
+                                            [146]<a href=/document/11096017 title=High-Precision and Low-Noise Readout Circuits for Wearable EEG-Signal Acquisition Devices />
+                                              <div />
+                                                <span>High-Precision and Low-Noise Readout Circuits for Wearable EEG-Signal Acquisition Devices</span>
+                                    <div />
+                                      [147]<a href=/Xplorehelp/ieee-xplore-training/working-with-documents#recommended>Learn More</a>
+                                <xpl-document-full-text />
+                                  <section />
+                                    <div id=toc-wrapper />
+                                      <div />
+                                        <div />
+                                          [149]<a />
+                                            Contents
+                                            [148]<img src=/assets/img/document/toc-icon.png />
+                                    <div />
+                                      <div id=full-text-section />
+                                        <div />
+                                          <div />
+                                            <div id=BodyWrapper />
+                                              <div id=article />
+                                                <div id=sec1 />
+                                                  <div />
+                                                    <div>SECTION I.</div>
+                                                    <h2>Introduction</h2>
+                                                  <p />
+                                                    Recent advances in the manufacturing of inconspicuous body sensors and miniaturized circuits as well as considerable dev…
+                                                    [150]<a id=context_ref_1_1>[1]</a>
+                                                  <p>Electroencephalography (EEG) sensors for measuring brain electrical activity are becoming a major category of body-worn …</p>
+                                                  <p />
+                                                    Aside from the commercialized products, some research groups have developed their own mobile EEG recording systems for m…
+                                                    [151]<a id=context_ref_2_1>[2]</a>
+                                                    [152]<a id=context_ref_3_1>[3]</a>
+                                                    <i>et al.</i>
+                                                    [153]<a id=context_ref_4_1>[4]</a>
+                                                  <p>However, most mobile EEG products on the market share common downsides. They are expensive, ranging from several hundred…</p>
+                                                  <p>While these more recent portable EEG recording devices, developed by research groups and companies alike, answer innovat…</p>
+                                                  <p>This paper presents a wearable electronic device dubbed CochlEEG intended for the acquisition, amplification and transmi…</p>
+                                      <div />
+                                        <div id=scroll-snap-buttons-container />
+                                          <xpl-back-to-top-button />
+                                            <ul />
+                                              <li />
+                                                [155]<a />
+                                                  [154]<i />
+                      <div />
+                        <div />
+                          <div />
+                            <span />
+                              [156]<a href=/search/searchresult.jsp?contentType=all&filter=-ContentType%20EQ%20%22Newsletters%22>Back to Results</a>
+                          <div />
+                            <xpl-related-article-list />
+                              <div />
+                                <div />
+                                  <h2>More Like This</h2>
+                                  <div />
+                                    <div />
+                                      <div />
+                                        [157]<a href=/document/6952924/ />
+                                          <span>Low-Latency Data Acquisition Hardware for Real-Time Wireless Sensor Applications</span>
+                                      <p>IEEE Sensors Journal</p>
+                                      <p>Published: 2015</p>
+                                    <div />
+                                      <div />
+                                        [158]<a href=/document/9709344/ />
+                                          <span>High-Sensitivity Electric Potential Sensors for Non-Contact Monitoring of Physiological Signals</span>
+                                      <p>IEEE Access</p>
+                                      <p>Published: 2022</p>
+                                  <div />
+                                    [159]<a>Show More</a>
+                      <xpl-reference-panel />
+                        <section id=references-anchor />
+                          <div />
+                            <div />
+                              <h1>References</h1>
+                            <div />
+                              [160]<button aria-label=close dialogue />
+                          <div id=references-section-container />
+                            <div />
+                              <b>References is not available for this document.</b>
+        <section id=xploreFooter />
+          <div />
+            <div />
+              <div />
+                <h3>IEEE Account</h3>
+                <ul />
+                  <li />
+                    [161]<a href=https://www.ieee.org/profile/changeusrpwd/showChangeUsrPwdPage.html?refSite=https://ieeexplore.ieee.…>Change Username/Password</a>
+                  <li />
+                    [162]<a href=https://www.ieee.org/profile/address/getAddrInfoPage.html?refSite=https://ieeexplore.ieee.org&refSiteName=IEEE Xplore>Update Address</a>
+              <div />
+                <h3>Purchase Details</h3>
+                <ul />
+                  <li />
+                    [163]<a href=https://www.ieee.org/profile/payment/showPaymentHome.html?refSite=https://ieeexplore.ieee.org&refSiteName=IEEE Xplore>Payment Options</a>
+                  <li />
+                    [164]<a href=https://www.ieee.org/profile/vieworder/showOrderHistory.html?refSite=https://ieeexplore.ieee.org&refSiteName=IEEE Xplore>Order History</a>
+                  <li />
+                    [165]<a href=/articleSale/purchaseHistory.jsp>View Purchased Documents</a>
+              <div />
+                <h3>Profile Information</h3>
+                <ul />
+                  <li />
+                    [166]<a href=https://www.ieee.org/ieee-privacyportal/app/ibp?refSite=https://ieeexplore.ieee.org&refSiteName=IEEE Xplore>Communications Preferences</a>
+                  <li />
+                    [167]<a href=https://www.ieee.org/profile/profedu/getProfEduInformation.html?refSite=https://ieeexplore.ieee.org&…>Profession and Education</a>
+                  <li />
+                    [168]<a href=https://www.ieee.org/profile/tips/getTipsInfo.html?refSite=https://ieeexplore.ieee.org&refSiteName=IEEE Xplore>Technical Interests</a>
+              <div />
+                <h3>Need Help?</h3>
+                <ul />
+                  <li />
+                    +1 800 678 4333
+                    <strong>US & Canada:</strong>
+                  <li />
+                    +1 732 981 0060
+                    <strong>Worldwide:</strong>
+                  <li />
+                    [169]<a href=/xpl/contact>Contact & Support</a>
+            <div />
+              <div />
+                <div />
+                  <div />
+                    <ul />
+                      <li />
+                        [171]<a href=/Xplorehelp/overview-of-ieee-xplore/about-ieee-xplore />
+                          About IEEE
+                          [170]<em>Xplore</em>
+                      <li />
+                        [172]<a href=/xpl/contact>Contact Us</a>
+                      <li />
+                        [173]<a href=/Xplorehelp>Help</a>
+                      <li />
+                        [174]<a href=/Xplorehelp/overview-of-ieee-xplore/accessibility-statement>Accessibility</a>
+                      <li />
+                        [175]<a href=/Xplorehelp/overview-of-ieee-xplore/terms-of-use>Terms of Use</a>
+                      <li />
+                        [176]<a href=http://www.ieee.org/web/aboutus/whatis/policies/p9-26.html>Nondiscrimination Policy</a>
+                      <li />
+                        [177]<a href=/xpl/sitemap.jsp>Sitemap</a>
+                      <li />
+                        [178]<a href=http://www.ieee.org/about/help/security_privacy.html>Privacy & Opting Out of Cookies</a>
+                    <p>A not-for-profit organization, IEEE is the world's largest technical professional organization dedicated to advancing te…</p>
+  |iframe|[F0]<iframe id=ps_uffye src=https://service.seamlessaccess.org/ps/ /> (cross-origin, use: opencli browser frames + browser eval --frame <index>)
+  [180]<div id=usabilla_live_button_container_412811221 role=button tabindex=0 aria-label=Feedback />
+    |iframe|<iframe tabindex=-1 id=usabilla_live_button_container_iframe359123068 />
+      [179]<img src=https://d6tizftlrpuof.cloudfront.net/themes/production/ieee-button-d3362a8e4e0adc7856296ae58eb0f033.png alt=Feedback button />
+---
+compounds (2):
+  [38] {"control":"select","multiple":false,"current":"All","options":[{"label":"All","value":"0: all","selected":true},{"label":"Books","value":"1: books","selected":false},{"label":"Conferences","value":"2: conferences","selected":false},{"label":"Courses","value":"3: courses","selected":false},{"label":"Journals & Magazines","value":"4: periodicals","selected":false},{"label":"Standards","value":"5: standards","selected":false},{"label":"Authors","value":"6: authors","selected":false},{"label":"Citations","value":"7: citations","selected":false},{"label":"Images (Beta)","value":"8: images","selected":false}],"options_total":9}
+  [53] {"control":"select","multiple":false,"current":"All","options":[{"label":"All","value":"0: all","selected":true},{"label":"Books","value":"1: books","selected":false},{"label":"Conferences","value":"2: conferences","selected":false},{"label":"Courses","value":"3: courses","selected":false},{"label":"Journals & Magazines","value":"4: periodicals","selected":false},{"label":"Standards","value":"5: standards","selected":false},{"label":"Authors","value":"6: authors","selected":false},{"label":"Citations","value":"7: citations","selected":false},{"label":"Images (Beta)","value":"8: images","selected":false}],"options_total":9}
+---
+interactive: 180 | iframes: 3

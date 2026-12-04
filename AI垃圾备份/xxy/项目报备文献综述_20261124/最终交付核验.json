@@ -1,0 +1,28 @@
+{
+  "date": "2026-11-24",
+  "files": [
+    {
+      "path": "D:\\Desktop\\知识库\\03 项目\\姜乃卓大创\\文献调研\\基于国产LHE7909-8的8通道脑电信号采集系统设计_文献综述.docx",
+      "bytes": 43652,
+      "sha256": "85956e7e3f9d00cac4213247b58b87c17d2c3e96965a3a98d542e1326b8bf591"
+    },
+    {
+      "path": "D:\\Desktop\\知识库\\03 项目\\姜乃卓大创\\文献调研\\基于国产LHE7909-8的8通道脑电信号采集系统设计_文献综述.pdf",
+      "bytes": 270038,
+      "sha256": "d79e2857e9d402c03f8a04c271c97e05c0dd663ff0c8074d6704de0aa448a257"
+    }
+  ],
+  "pages": 4,
+  "references": 14,
+  "every_reference_cited": true,
+  "all_local_sources_exist": true,
+  "visual_review": "all four pages, final contact sheet reviewed; page 3 prose revised and re-rendered",
+  "counts": {
+    "body_characters_excluding_citations_and_whitespace": 2311,
+    "body_chinese_characters": 1865,
+    "approx_word_count_cjk_plus_latin_words": 1934,
+    "references": 14,
+    "sections": 7
+  },
+  "boundaries": "literature synthesis; no newly measured hardware results; publisher online access limits logged separately"
+}

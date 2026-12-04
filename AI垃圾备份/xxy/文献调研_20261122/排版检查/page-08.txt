@@ -1,0 +1,36 @@
+脑电采集系统 政策与 ADS1299 实现案例
+第 8 页
+参考文献
+在线资料统一访问日期为 2026-11-22。文献 [18] 为正式期刊记录，[19] 为本次技术细读使用的开放
+获取预印本；两者分别列出，避免混淆版本。本文未进行参考设备的硬件复现。
+[1] 工业和信息化部等七部门. 关于推动未来产业创新发展的实施意见：工信部联科〔2024〕12 号
+[Z/OL]. 成文 2024-01-18，发布 2024-01-29. 原始来源
+[2] 工业和信息化部等七部门. 关于推动脑机接口产业创新发展的实施意见：工信部联科〔2025〕
+164 号[Z/OL]. 成文 2025-07-23，发布 2025-07-30. 原始来源
+[3] 中华人民共和国国民经济和社会发展第十五个五年规划纲要[Z/OL]. 2026-03-14，教育部网站转
+载. 原始来源
+[4] 江苏省工业和信息化厅等九部门. 江苏省脑机接口产业创新发展行动方案：苏工信数据〔2026〕
+69 号[Z/OL]. 2026-03-09. 苏州市政府苏商通政策库转载，2026-03-19. 原始来源
+[5] 南京市科学技术局等六部门. 关于印发《南京市推进脑机接口产业创新突破行动方案（2026—
+2030 年）》的通知：宁科〔2025〕148 号[Z/OL]. 成文 2025-12-22，官网生成日期 2025-12-22. 原始来源
+[6] 国家科技伦理委员会人工智能伦理分委员会研究编制，科技部公开. 脑机接口研究伦理指引
+[Z/OL]. 2024-02-02. 原始来源
+[7] 国家科技伦理委员会医学伦理分委员会研究编制，科技部公开. 涉及人的神经技术医学研究伦理
+指引[Z/OL]. 2025-07-23. 原始来源
+[8] TEXAS INSTRUMENTS. ADS1299, ADS1299-4, ADS1299-6: Low-Noise, 4-, 6-, 8-Channel, 24-Bit, Analog-to-Digital Converter for EEG and Biopotential Measurements[DS/OL]. SBAS499C, 2017-01. 原始来源
+[9] TEXAS INSTRUMENTS. EEG Front-End Performance Demonstration Kit: User’s Guide[R/OL]. SLAU443B, 2016-01. 原始来源
+[10] OPENBCI. Cyton Board Specs[EB/OL]. 在线硬件文档. 原始来源
+[11] OPENBCI. V3 Hardware Design Files[CP/OL]. 官方硬件仓库. 原始来源
+[12] OPENBCI. Cyton Data Format[EB/OL]. 在线协议文档. 原始来源
+[13] OPENBCI. OpenBCI GUI[CP/OL]. 官方上位机仓库. 原始来源
+[14] FREY J. Comparison of an open-hardware electroencephalography amplifier with medical grade
+device in brain-computer interface applications[C/OL]. PhyCS, 2016. arXiv:1606.02438. DOI:10.48550/arXiv.1606.02438. 原始来源
+[15] STARCAT. HackEEG Shield[CP/OL]. 官方硬件仓库. 原始来源
+[16] STARCAT. HackEEG Driver for Arduino[CP/OL]. 官方固件仓库. 原始来源
+[17] STARCAT. HackEEG Python Client[CP/OL]. 官方主机端仓库. 原始来源
+[18] ZOU B, ZHENG Y, SHEN M, et al. BEATS: An Open-Source, High-Precision, Multi-Channel EEG
+Acquisition Tool System[J]. IEEE Transactions on Biomedical Circuits and Systems, 2022, 16(6):
+1287–1298. DOI:10.1109/TBCAS.2022.3230500. Epub 2023-02-14. 原始来源
+[19] ZOU B, ZHENG Y, SHEN M, et al. BEATS: An Open-Source, High-Precision, Multi-Channel EEG
+Acquisition Tool System[EB/OL]. arXiv:2203.02102v2, 2022-07-20. DOI:10.48550/arXiv.2203.02102. 原始来源
+[20] BUPTANTEEG. BEATS[CP/OL]. 作者工程仓库. 原始来源

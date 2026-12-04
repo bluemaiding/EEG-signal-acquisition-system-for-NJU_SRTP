@@ -1,0 +1,54 @@
+# 原始资料索引：厂商手册、论文与开源项目
+
+## 1. 项目本地文件
+
+| 本地文件（均为 OCR md文件）                                                                                                  | 适用内容                                                   |
+| ------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------ |
+| `../2/TI ADS1299 数据手册.pdf_by_PaddleOCR-VL-1.6.md`                                                                  | ADS1299 SPI、DRDY、数据帧、寄存器、输入阻抗、ESD、供电、去耦、布局             |
+| `../1/TI ADS1299 EEG应用.pdf_by_PaddleOCR-VL-1.6.md`                                                                 | ADS1299 EEG-FE 用户指南：电极/参考/BIAS、噪声测试、电源和电池供电建议          |
+| `../2/LHE7909 数据手册.pdf_by_PaddleOCR-VL-1.6.md`                                                                     | LHE7909 接口/数据帧/寄存器/导联脱落检测；版本注意事项                       |
+| `../论文汇总/A Solution for EEG Acquisition Device Based on ESP32-S3 and LH7909_translated.pdf_by_PaddleOCR-VL-1.6.md` | 南大 EITCE 2024 整机：SPI+DRDY、ESP32-S3、Wi-Fi、环形缓冲、SDXC/BDF |
+| `../无创脑电采集电极资料与选型结论.md`                                                                                            | 现有电极比较结论、EMBC 2018 OCR 路径和实验条件                         |
+| `../国外芯片对比与系统嵌入分析.md`                                                                                              | OpenBCI、HackEEG、Meower、PiEEG、Rashid/Barras 案例汇总        |
+
+## 2. 厂商一手资料
+
+| 来源 | 用途 | 本目录引用位置 |
+|---|---|---|
+| Texas Instruments, [ADS1299 产品与数据手册入口](https://www.ti.com/product/ADS1299) | 正式芯片规格、输入/BIAS/SPI/ESD/供电/布局 | `01`、`02`、`03`、`05` |
+| Texas Instruments, [EEG Front-End Performance Demonstration Kit User's Guide, SLAU443B](https://www.ti.com/lit/ug/slau443b/slau443b.pdf) | EEG-FE 电极参考、BIAS 环路、导联脱落、输入短路噪声、电池供电 | `01`、`02` |
+| OpenBCI, [Cyton Specifications](https://docs.openbci.com/Cyton/CytonSpecs/) | Cyton 的 ADS1299/MCU/无线架构、采样与数据链 | `03`、`04` |
+| OpenBCI, [Cyton Data Format](https://docs.openbci.com/Cyton/CytonDataFormat/) | 包格式和传输解析参考 | `03`、`04` |
+| OpenBCI, [EEG Setup](https://docs.openbci.com/GettingStarted/Biosensing-Setups/EEGSetup/) | EEG 参考、BIAS 和电极位置示例 | `01`、`04` |
+| Starcat, [HackEEG Shield](https://www.starcat.io/products/hackeeg-shield/)｜[技术文档](https://docs.starcat.io/hackeeg-crowdsupply/user/hackeeg.html) | ADS1299→Arduino Due→USB 2.0 HS；DMA 读出 8ch×24bit@最高16 kSPS；厂商明确仅电池供电的人体使用 | `03`、`04` |
+
+## 3. 同行评议论文与原始研究
+
+| 资料 | 主要可引用信息 | 链接 |
+|---|---|---|
+| Tallgren P, Vanhatalo S, Kaila K, Voipio J. “Evaluation of commercially available electrodes and gels for recording of slow EEG potentials.” *Clinical Neurophysiology*, 2005. | 可重复使用电极/凝胶对慢 EEG 的比较；包括烧结 Ag/AgCl 类型 | [DOI 10.1016/j.clinph.2004.10.001](https://doi.org/10.1016/j.clinph.2004.10.001)｜[PubMed](https://pubmed.ncbi.nlm.nih.gov/15792889/)｜[论文全文](https://aaltodoc.aalto.fi/bitstreams/c85e2bcb-bcf4-4edd-9329-c6e1487f04b0/download) |
+| Zhao Z, et al. “Signal Quality and Electrode-Skin Impedance Evaluation in the Context of Wearable Electroencephalographic Systems.” EMBC 2018. | 湿/干电极阻抗及 SSVEP 对比；125 Hz、受试者和信号质量指标 | [DOI 10.1109/EMBC.2018.8513457](https://doi.org/10.1109/EMBC.2018.8513457)｜[PubMed](https://pubmed.ncbi.nlm.nih.gov/30441456/) |
+| O'Sullivan M, et al. “Analysis of a Low-Cost EEG Monitoring System and Dry Electrodes toward Clinical Use in the Neonatal ICU.” *Sensors*, 2019, 19(11):2637. | 使用 ADS1299 的 1 GΩ 输入、阻抗失配对 CMRR/工频的影响 | [DOI 10.3390/s19112637](https://doi.org/10.3390/s19112637)｜[PMC6603568](https://pmc.ncbi.nlm.nih.gov/articles/PMC6603568/) |
+| Wang Y, et al. “Active Claw-Shaped Dry Electrodes for EEG Measurement in Hair Areas.” *Bioengineering*, 2024, 11(3):276. | 爪形主动干电极、局部缓冲、ADS1299、STM32 和 Wi-Fi 实测 | [PMC10968078](https://pmc.ncbi.nlm.nih.gov/articles/PMC10968078/) |
+| Rashid M, et al. “A comparison of the signal quality of EEG recordings from a novel low-cost device and a standard medical device.” *Sensors*, 2018, 18(11):3721. | OpenBCI/ADS1299 与 NuAmps 的头对头人体记录 | [PMC6263632](https://pmc.ncbi.nlm.nih.gov/articles/PMC6263632/) |
+| Barras L, et al. “A wearable, wireless, multi-channel EEG-fNIRS system for mobile applications.” *Sensors*, 2026, 26(4):1342. | 4×ADS1299、STM32H7 DMA-SPI、ESP32-S2 Wi-Fi、LSL 的移动系统架构 | [PMC12944262](https://pmc.ncbi.nlm.nih.gov/articles/PMC12944262/) |
+| Meng X, Zhu Y, Huang S, He A. “A Solution for EEG Acquisition Device Based on ESP32-S3 and LH7909.” EITCE 2024. | ESP32-S3、DRDY 中断、Wi-Fi、自定义协议、BDF/SDXC、缓冲溢出实测 | [DOI 10.1145/3711129.3711206](https://doi.org/10.1145/3711129.3711206) |
+| IFCN–ILAE, “Routine and sleep EEG: minimum recording standards.” | 临床常规 EEG 的流程、电极阻抗建议与适用边界 | [PMC10006292](https://pmc.ncbi.nlm.nih.gov/articles/PMC10006292/) |
+
+## 4. 开源硬件/软件原始仓库
+
+| 项目 | 链接 | 可核查内容 |
+|---|---|---|
+| Meower | [GitHub](https://github.com/nikki-uwu/Meower) | 2×ADS1299、ESP32-C3、Wi-Fi UDP、数据缓存和固件 |
+| PiEEG | [GitHub](https://github.com/pieeg-club/PiEEG)｜[产品页](https://pieeg.com/) | ADS1299 HAT、Raspberry Pi SPI、WebSocket/LSL 软件 |
+| IronBCI | [GitHub](https://github.com/pieeg-club/ironbci) | ADS1299、STM32、BLE、Android/Python 代码 |
+| Cerelog ESP-EEG | [GitHub](https://github.com/Cerelog-ESP-EEG/ESP-EEG)｜[厂商页](https://www.cerelog.com/eeg_researchers.html) | ADS1299、ESP32、BIAS/DRL、BLE/Wi-Fi 软件架构 |
+| OpenBCI | [Cyton Specs](https://docs.openbci.com/Cyton/CytonSpecs/)｜[软件文档](https://docs.openbci.com/Software/OpenBCISoftware/GUIDocs/) | 真实量产板说明、GUI、数据格式与上位机生态 |
+
+## 5. 引用和版本注意事项
+
+- 对项目芯片型号，项目申请书写 `EH7908/EH7909`，而现有数据手册与南大整机论文为 `LHE7909`。资料不能自动证明这些名称指同一颗芯片。
+- 南大 EITCE 论文与 LHE7909 手册存在 PGA 档数描述差异；引用寄存器/电气参数应优先按最终手册和实测。
+- TI ADS1299 的 HBM/CDM ESD 额定值不是患者接触安全认证；TI EVM 用户指南也明确 EVM 的用途是性能评估/系统开发，不是 EEG 参考设计。
+- 所有论文的阻抗、噪声、SNR、功耗和吞吐数字均依赖其电极、频率、增益、采样率、固件和电源条件；不要脱离方法段摘录为通用规格。
+- 报告时写清“原始资料参数”“本项目实测参数”“方案建议”三类，避免把设计建议包装成已经验证的结论。

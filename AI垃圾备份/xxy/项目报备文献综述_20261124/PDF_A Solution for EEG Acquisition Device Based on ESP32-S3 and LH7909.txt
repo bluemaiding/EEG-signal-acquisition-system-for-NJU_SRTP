@@ -1,0 +1,400 @@
+
+
+=== PDF PAGE 1 ===
+A Solution for EEG Acquisition Device Based on ESP32-S3 and
+LH7909
+Xingyu Meng
+School of Electronic Science and Engineering
+Nanjing University
+Nanjing, Jiangsu, China
+KrotoNJU@smail.nju.edu.cn
+Yuanxi Zhu
+School of Electronic Science and Engineering
+Nanjing University
+Nanjing, Jiangsu, China
+522022230178@smail.nju.edu.cn
+Shiqi Huang
+School of Electronic Science and Engineering
+Nanjing University
+Nanjing, Jiangsu, China
+522022230034@smail.nju.edu.cn
+Aijun He∗
+School of Electronic Science and Engineering
+Nanjing University
+Nanjing, Jiangsu, China
+haj@nju.edu.cn
+Abstract
+In recent years, the demand for portable devices for EEG signal
+acquisition has been increasing in various scenarios. These devices
+can be applied in clinical diagnostics or to monitor the health status
+of individuals in specific occupations. This paper presents the de￾sign of a portable EEG acquisition device that transmits its signals
+to a upper computer for waveform visualization, enabling diagnosis
+and research. The highlights of this work include, firstly, the use
+of the ESP32-S3 as the main control chip, which integrates a WiFi
+module. This eliminates the need for an external WiFi module,
+reducing the waste of IO resources. Secondly, we employed the
+LH7909 chip, which is produced by China’s Legendsemi company,
+as a replacement for the Texas Instruments ADS1299. Without
+altering the original communication protocol or affecting exist￾ing functionality, we adapted the LH7909 to our EEG acquisition
+device and enhanced its performance, such as increasing the max￾imum sampling rate from 16000 sps to 32,000 sps and improving
+the common-mode rejection ratio. Experimental results demon￾strate that our adaptations to the extended functions of the LH7909
+successfully improved upon the original ADS1299 solution.
+CCS Concepts
+• Hardware → Communication hardware, interfaces and storage;
+Sensor applications and deployments.
+Keywords
+EEG, acquisition device, LH7909
+∗Corresponding author
+Permission to make digital or hard copies of all or part of this work for personal or
+classroom use is granted without fee provided that copies are not made or distributed
+for profit or commercial advantage and that copies bear this notice and the full citation
+on the first page. Copyrights for components of this work owned by others than the
+author(s) must be honored. Abstracting with credit is permitted. To copy otherwise, or
+republish, to post on servers or to redistribute to lists, requires prior specific permission
+and/or a fee. Request permissions from permissions@acm.org.
+EITCE 2024, Haikou, China
+© 2024 Copyright held by the owner/author(s). Publication rights licensed to ACM.
+ACM ISBN 979-8-4007-1009-4/2024/10
+https://doi.org/10.1145/3711129.3711206
+ACM Reference Format:
+Xingyu Meng, Yuanxi Zhu, Shiqi Huang, and Aijun He. 2024. A Solution
+for EEG Acquisition Device Based on ESP32-S3 and LH7909. In 2024 8th
+International Conference on Electronic Information Technology and Computer
+Engineering (EITCE 2024), October 18–20, 2024, Haikou, China. ACM, New
+York, NY, USA, 7 pages. https://doi.org/10.1145/3711129.3711206
+1 INTRODUCTION
+There are several uses of electroencephalogram (EEG). The common
+application is to monitor the EEG of patients suspected of suffer￾ing from epilepsy and other brain diseases [1]
+. The monitoring
+results can be used for clinical diagnosis and research on disease
+mechanisms [2]. Some scenarios are also used to monitor the con￾centration of certain special workers in special environments, such
+as astronauts or subway drivers who are not in the normal en￾vironment of nature for a long time [3]. The main difficulties in
+monitoring EEG signals are as follows: firstly, the amplitude of EEG
+signals is much weaker compared to other parts of the human body,
+with a magnitude in the microvolt range, which requires the use of
+high-precision analog front-end equipment; Secondly, due to the
+extremely weak nature of EEG signals, it is a challenging problem
+to control environmental interference during data sampling and
+maximize the sampling rate of the equipment under this premise
+[4]. On the basis of the original EEG acquisition requirements, it
+is also necessary to have the best possible performance, such as
+real-time, high-precision, and portability [5]. Our solution is to
+use the LH7909 chip from Legendsemi Company in Suzhou, China,
+as the analog front-end, based on SPI communication for signal
+acquisition. It is a 24 bit high-precision analog-to-digital converter;
+The common mode rejection ratio is approximately -120 dB, which
+is a performance improvement of -10 dB compared to the old Texas
+Instruments ADS1299; Under normal circumstances, differential
+input is used to suppress background noise, and noise suppression
+can be further achieved through software filtering on the upper
+computer; In terms of sampling rate, its range has also increased
+from 250-16000 sps to 250-32000 sps.
+In addition, for portable devices, we hope that the wearer’s
+position information in various postures can also be vividly fed back
+into the waveform information of the upper computer. Therefore,
+we have equipped it with a three-dimensional acceleration sensor
+450
+
+=== PDF PAGE 2 ===
+EITCE 2024, October 18–20, 2024, Haikou, China Xingyu Meng et al.
+Figure 1: System design of the EEG acquisition device.
+LIS3DHTR, which communicates with the MCU through the I2C
+protocol to avoid some problems caused by frequent switching of
+SPI mode during high-speed sampling. The experimental results
+show that this device maintains its original functions in both serial
+port and WiFi transmission scenarios, and the performance of the
+analog front-end LH7909 is better than that of ADS1299 in terms
+of small signal background noise suppression and sampling rate
+improvement.
+2 MAIN DESIGN IDEAS
+Firstly, we introduce the system design of the entire acquisition
+device. We use the ESP32-S3 as the microcontroller to communicate
+data with the LH7909, LIS3DH, and SDXC cards via SPI and I2C
+protocols, respectively. The LH7909 samples data from the EEG cap
+and returns it to the ESP32-S3 for processing via SPI; the LIS3DH
+samples three-dimensional acceleration data and returns it to the
+ESP32-S3 via I2C. Additionally, we use another SPI bus integrated
+into the ESP32-S3 to write data to the SDXC card. All data is
+collected, converted, and assembled into data frames, and then sent
+to the upper computer software, FreeBCI, for waveform display
+through our custom-designed communication protocol. The upper
+computer can also switch between AP and STA WiFi modes on
+the acquisition device using Wifimanager, a web-based control
+interface implemented in HTML. The entire design is shown in
+Figure 1.
+2.1 State machine
+After the device is started, the software’s state machine activates,
+it transitioning between several states, including the running and
+waiting states for the serial port and WiFi, as well as the state for the
+Holter button. There are a total of five state transitions, as illustrated
+in the state transition diagram. Once the lower computer is started,
+it first checks whether it is in Holter mode, which is indicated by an
+interrupt signal generated by the onboard buttons we configured. If
+it is in Holter mode, the device will operates offline, sampling data
+without connecting to the upper computer, and it will not enter the
+streaming query loop. The collected data will be stored on the SDXC
+card, which manages files using the exFAT file system. Compared
+to the FAT32 used by the original SDHC card, this type of storage
+card offers improved performance in terms of maximum storage
+capacity and read/write speed. If Holter mode is not activated, the
+system will normally query the current connection method and
+whether streaming is occurring. This completes a cycle of the state
+machine, which then returns to the beginning to check if the button
+interrupt has generated a signal, and so on.
+At startup, the device defaults to AP mode for WiFi connection
+and attempts to read WiFi credentials stored in its EEPROM. If
+the credentials are successfully read, it switches to STA mode and
+connects to the specified WiFi hotspot. If the connection fails, it
+returns to AP mode. If a USB connection is detected during startup,
+the linkMethod will be set to USB state. In this case, the ESP32-S3
+will still enable the AP signal, but the state machine will be in USB
+mode. When the USB is disconnected, it will revert to the WiFi
+state. The state transition diagram of the state machine is shown in
+Figure 2.
+2.2 Ring buffer
+We use a ring buffer to manage the raw data we sampled. The
+raw data is sampled by the analog front-end of the LH7909 and
+converted to byte-type data through ADC. These data are managed
+through an array, to which we assign a read pointer and write
+pointer. By moving the pointers each time, we ensure that the
+buffer does not overflow. The formula for pointer movement is as
+shown in equation 1), where P1 is the new position of the write
+pointer and P2 is the previous position of the write pointer.
+푃1 = (푃2 + 퐹푅퐴푀퐸_퐿퐸푁퐺푇퐻) % 퐴푅푅퐴푌_퐿퐸푁푇퐻 (1)
+Every time the analog front-end reads back byte data, it stores
+the data in this array and moves the write pointer. After the data
+is sent through the serial port or WiFi, the read pointer is moved.
+Through this formula, we can reuse the same memory space, which
+ensures the maximum utilization of memory space.
+2.3 Wifimanager
+The conversion between AP and STA modes under WiFi commu￾nication is accomplished through Wifimanager, demonstrate in
+Figure 3. This is a web page written in HTML that returns its con￾tent through GET requests and implements command control of
+the acquisition device via POST and other requests. Note that the
+IP address is 192.168.1.179, this is because the device is under the
+451
+
+=== PDF PAGE 3 ===
+A Solution for EEG Acquisition Device Based on ESP32-S3 and LH7909 EITCE 2024, October 18–20, 2024, Haikou, China
+Figure 2: Diagram of the state machine.
+Figure 3: Home page of the Wifimanager.
+STA mode, it have connected to a router, this IP address is allocated
+by the router. The entire page features four buttons and two text
+boxes. Users can input the hotspot signal’s credential they want
+the device to connect to in the text box and click the ”Connect and
+Save” button. At this point, the device will attempt to connect to
+the WiFi hotspot specified by the credentials. If the connection is
+successful, the STA mode will be maintained, and the credentials
+will be stored in EEPROM. The next time the device is powered
+on, it will automatically attempt to connect to this signal. If the
+connection fails, it will revert to AP mode.
+The ”Scan WiFi” function for nearby WiFi hotspots lists available
+signals by serial number, name, and signal strength. A smaller sig￾nal strength value indicates that the device is closer to the hotspot.
+”Read EEPROM” allows users to check the WiFi credentials cur￾rently stored in the device, helping them verify whether these
+credentials correspond to their commonly used WiFi router. ”Erase
+EEPROM” is typically used as a reset method, it removes the stored
+credentials without affecting other data in the EEPROM, allowing
+users to input new WiFi credentials. It is important to note that
+regardless of whether the user clears the EEPROM before clicking
+the ”Connect and Save” button, the contents will be overwritten
+when a connection is successfully established.
+2.4 Analog front-end
+The analog front-end part, LH7909 provides differential input P and
+N terminals, and is connected to a programmable gain amplifier
+452
+
+=== PDF PAGE 4 ===
+EITCE 2024, October 18–20, 2024, Haikou, China Xingyu Meng et al.
+Figure 4: Waveform of the sine wave on the upper computer.
+and a 24 bit ADC, as shown in the Figure 4. Note that the schematic
+diagram shown in the Figure 4 is only for channel 7 and channel
+8. A LH7909 integrates 8 channels, and the circuit structure of
+each channel is completely the same. The sampled data will be sent
+to the SPI bus after a series of conversions, waiting for the host’s
+communication signal to be transmitted. After a frame of data
+collection is completed, the data preparation pin DRDY of LH7909
+will emit a low-level signal. We set this signal as an interrupt flag
+to notify ESP32-S3 to update the data. The data collection process
+is completed for one frame of data.
+The low noise PGA provides 6 gain levels between X1 and X24,
+which can be controlled by registers to adjust the amplification
+factor and mitigate the impact of background noise. There are 8
+channels on a LH7909 chip, and each channel’s PGA is connected to
+a 24 bit ADC as shown in the Figure 4. The analog input of LH7909
+is a fully differential input, and the differential input voltage needs
+to be maintained between positive and negative VREF/GAIN, as
+shown in the following formula (2).
+퐹푢푙푙_푆푐푎푙푒_푅푎푛푔푒 =
+±푉 푅퐸퐹
+퐺푎푖푛
+=
+2푉 푅퐸퐹
+퐺푎푖푛
+(2)
+Through formula (2), the upper computer can calculate the actual
+effective value represented by the raw byte type data transmitted
+from the acquisition device.
+3 CONTROL EXPERIMENTS
+3.1 Signal integrity testing
+In this chapter, we conduct several control experiments on the
+acquisition device to verify the accuracy of the waveform, which
+is generated by the data of the device. We use a single-channel
+signal generator to generate a 13 Hz single-point sine wave signal
+with a peak value of 50 휇V as the input signal to the acquisition
+device, the data is transmitted via the device’s WiFi mode. The
+sampling rate is set at 250 sps, and the sampling results are sent to
+the upper computer. Both the notch filter and bandpass filter on
+the upper computer are turned off, and differential input sampling
+is performed using the default settings of the LH7909. After a
+period of transmission, the transmission is paused, and the drawn
+waveform is captured, as shown in the Figure 5.
+Channel 1 on the left side of the image displays the waveform
+that computed through the data, which is complete in shape and
+features. At a time scale of one second, the waveform box for
+Channel 1 shows 13 complete sine wave peaks, and the FFT graph
+on the right illustrates the corresponding frequency components.
+The remaining channels are in a floating input state due to the lack
+of signal access and generally show no values, as depicted in the
+Figure 5.
+3.2 Noise control test
+We performed a comparative test of the common mode rejection
+ratio between the LH7909 and the ADS1299. According to the
+datasheet, the LH7909 has a common mode rejection ratio of -120
+dB, which is superior to the ADS1299’s -110 dB. We evaluated this
+result by observing the impact of background noise on small signal
+inputs. First, a 5 휇V, 10 Hz single-point sine signal was used, and
+the WiFi mode of the LH7909 version device was employed for
+transmission. The sampling rate was set to 250 sps, and the input
+gain of the LH7909 was adjusted from X24 to X2, by reducing the
+PGA gain, we can more intuitively observe the affection of noise
+on the signal. The sampling results were transmitted to the upper
+computer, and the waveform is shown in the Figure 6.
+In the left figure of Figure 6, there are 10 sine wave peaks, and
+each peak has varying degrees of distortion. This is due to the
+fact that the amplitude of the small signal itself is similar to the
+background noise, and with the reduce of the PGA gain, resulting
+in waveform shape distortion. Then, under the same testing con￾ditions, the ADS1299 version device was tested and the following
+waveform in the right figure of Figure 6 was obtained. In Figure 6,
+we found that there are more jagged edges and spikes in the wave￾form of the ADS1299 version device. It can be summarized that
+in the process of processing waveform with the same parameters,
+ADS1299 has less ideal background noise suppression effect on the
+453
+
+=== PDF PAGE 5 ===
+A Solution for EEG Acquisition Device Based on ESP32-S3 and LH7909 EITCE 2024, October 18–20, 2024, Haikou, China
+Figure 5: Waveform of the sine wave on the upper computer.
+Figure 6: Control experiment of two chips.
+Figure 7: Waveform under the 4000 sps.
+signal than LH7909, and the distortion of the waveform is more
+severe. This proves the advantage of LH7909 in terms of common
+mode rejection ratio performance.
+3.3 Maximum sample rate test
+In the third part, we conducted a test on the performance of LH7909
+under high sampling rate conditions. By sending a command from
+the upper computer, we adjusted the sampling rate of the LH7909
+version device to 32000 sps. We used a 13 Hz single-point sine wave
+signal with a peak value of 50 휇V as the input signal from the signal
+generator and sampled it by using WiFi mode. However, due to the
+fast sample rate and large amount of data, overflow occurred in the
+ring buffer before all the data could be transmitted. This forced us
+to lower the sampling rate to maintain a complete waveform and a
+0% packet loss rate. Finally, we achieved 0% packet loss sampling at
+a sampling rate of 4000 Hz. The waveform is shown in the Figure 7.
+At relatively high sampling rates, due to the denser sampling
+points and increased background noise, the waveform becomes
+coarser. If the BP filter of the upper computer is opened, a finer
+waveform can be obtained. This indicates two conclutions. Firstly,
+at the same time as increasing the sampling rate, it is necessary
+to consider the packet loss rate, otherwise it will cause waveform
+distortion, resulting in results even worse than lower sampling
+rate levels. This is not the expected situation. In order to further
+improve the sampling rate, more comprehensive data sampling and
+transmission algorithms are needed. Secondly, LH7909 not only
+has the 250-16000sps sampling rate range of ADS1299 itself, but can
+also be improved to 32000sps in terms of sampling rate, which has
+better ideal adaptability for the accuracy of EEG waveform display
+in clinical applications.
+3.4 Three-dimensional acceleration test
+ESP32-S3 needs to sample three-dimensional acceleration data in
+real-time through LIS3DH into a circular buffer zone while com￾pleting EEG sampling, and send it together with EEG data to the
+upper computer for display. This can reflect the real-time body
+454
+
+=== PDF PAGE 6 ===
+EITCE 2024, October 18–20, 2024, Haikou, China Xingyu Meng et al.
+Figure 8: Acceleration patterns of device in upright, inverted, and sideways positions.
+Figure 9: The waveform generated from the data read from the BDF file.
+posture of the user wearing this device, and help provide more data
+for medical staff to conduct clinical diagnosis and research. Figure
+8 shows the three-dimensional acceleration data sampled by the
+sensor LIS3DHTR in three different postures and reflected on the
+upper computer.
+The X, Y, Z respectively represent the ratio of the gravitational
+acceleration felt by the acquisition device in three directions to the
+gravitational acceleration on flat ground. The positive and negative
+signs represent the direction of the device’s own gravitational ac￾celeration at this time. Due to the distinction between positive and
+negative directions in all three postures, the acceleration data is
+between positive and negative 1. If the device drops or experiences
+other abnormal situations, the acceleration may exceed 1.
+3.5 SDXC storage test
+In this part, we test the SDXC storage function of the device. ESP32-
+S3 communicates with the SDXC card through another SPI bus
+on itself. The format of the stored file is BDF format, this is a
+European standard file format, mainly used for exchanging and
+storing medical time series data. The BDF file is designed to meet the
+requirements of multi-channel data storage, allowing each signal
+to have a different sampling frequency. We stored a data file of a
+sine signal with an amplitude of 50 휇 V and frequency of 10Hz at
+a sampling rate of 250sps, and obtained the waveform shown in
+Figure 9 by reading it with the EDFBrowser software.
+It can be seen that the data storage format is correct and reflects
+the correct waveform. This verifies the reliability of the storage
+function.
+4 CONCLUSION
+Based on our experimental results, we can draw the following con￾clusions: First, the acquisition results from the signal generator
+demonstrate that our designed acquisition device can accurately
+display the waveform of the electrical signal sampled by the analog
+front-end and correctly calculate the true amplitude of the signal
+based on the reference voltage. Second, the control group experi￾ment with the ADS1299 reveals that the LH7909 exhibits superior
+performance in suppressing background noise in small signal sce￾narios. Then, through the maximum sample rate experiment, we
+found that LH7909 can reach higher sample rate than ADS1299,
+this advantage could benefit clearer waveform display in clinical
+diagnosis. We have also added the sampling of three-dimensional
+acceleration in the device, which can provide medical staff and re￾searchers with the wearer’s head posture information, and provide
+more experimental basis for clinical diagnosis and EEG research.
+Finally, we have also implemented support for offline storage of
+SDMC cards in the collector, which meets the needs of users for EEG
+signal monitoring without a host computer or network connection,
+providing more possibilities for portable EEG acquisition.
+Through the design and experiments outlined above, we have
+completed a nationwide production plan for an EEG acquisition
+device, achieving improvements in sampling rate, common mode
+rejection ratio, and other performance aspects. Additionally, we
+have developed Wifimanager, which facilitates convenient connec￾tions and usage in multiple scenarios. We have also incorporated
+offline storage functionality, replacing the storage capacity with
+SDIO through SPI and upgrading the original FAT32 file system to
+exFAT. This allows for uniform management of function interfaces
+through VFS, resulting in faster acquisition speeds and support for
+larger capacity SD card storage. This study has positive implica￾tions for the field of EEG acquisition, particularly in the clinical
+treatment of patients with brain diseases in the future.
+References
+[1] Värbu K, Muhammad N, Muhammad Y. Past, Present, and Future of EEG-Based
+BCI Applications. Sensors. 2022; 22(9):3331. https://doi.org/10.3390/s22093331
+[2] Guiomar Niso, Elena Romero, Jeremy T. Moreau, Alvaro Araujo, Laurens R. Krol,
+Wireless EEG: A survey of systems and studies, NeuroImage, Volume 269, 2023,
+119774, ISSN 1053-8119, from https://doi.org/10.1016/j.neuroimage.2022.119774.
+[3] Soufineyestani M, Dowling D, Khan A. Electroencephalography (EEG) Technology
+Applications and Available Devices. Applied Sciences. 2020; 10(21):7453. https:
+//doi.org/10.3390/app10217453
+455
+
+=== PDF PAGE 7 ===
+A Solution for EEG Acquisition Device Based on ESP32-S3 and LH7909 EITCE 2024, October 18–20, 2024, Haikou, China
+[4] Neethu Robinson, Ravikiran Mane, Tushar Chouhan, Cuntai Guan, Emerging
+trends in BCI-robotics for motor control and rehabilitation, Current Opinion in
+Biomedical Engineering, Volume 20, 2021, 100354, ISSN 2468-4511, https://doi.org/
+10.1016/j.cobme.2021.100354.
+[5] Pasquale Arpaia, Egidio De Benedetto, Luigi Duraccio, Design, implementation,
+and metrological characterization of a wearable, integrated AR-BCI hands-free
+system for health 4.0 monitoring, Measurement, Volume 177, 2021, 109280, ISSN
+0263-2241, https://doi.org/10.1016/j.measurement.2021.109280.
+456

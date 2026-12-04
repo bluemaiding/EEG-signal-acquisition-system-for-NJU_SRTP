@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "project_id": "802582e7-0201-4854-85c5-554e8f8f51be",
+  "title": "EEG大创：数字流解析与已知频率的软件验收",
+  "domain": "signal-embedded",
+  "mode": "teaching",
+  "stage": "presentation",
+  "question": "在任意分块、已知丢帧与损坏下，数字帧解析是否恢复同步并正确报告缺帧？",
+  "last_decision": "软件断言及重跑一致性已检查；下一步需导师确认真实数据验证方案",
+  "created_at": "2026-11-23T08:31:40.037580+00:00",
+  "updated_at": "2026-11-23T08:31:45.212891+00:00",
+  "source_links": [
+    "D:\\Desktop\\知识库\\03 项目\\姜乃卓大创\\EEG系统实现方案\\现在开始做什么_无芯片闭环.md"
+  ],
+  "permissions": {
+    "external_upload": false,
+    "paid_services": false,
+    "autonomous_loop": false,
+    "hardware_control": false
+  },
+  "scientific_status": "not established"
+}

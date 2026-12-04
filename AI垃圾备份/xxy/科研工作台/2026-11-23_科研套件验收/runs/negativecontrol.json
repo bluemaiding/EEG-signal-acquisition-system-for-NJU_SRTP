@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "project_id": "802582e7-0201-4854-85c5-554e8f8f51be",
+  "run_id": "negativecontrol",
+  "created_at": "2026-11-23T08:31:45.030725+00:00",
+  "data_kind": "simulated",
+  "status": "failed",
+  "plan": "plans/probe-001.md",
+  "expectation": "Intentional nonzero exit retained",
+  "observation": "Intentional negative control only, not a failed scientific hypothesis",
+  "command": [
+    "C:\\Users\\bluem\\AppData\\Local\\CodexResearchTools\\venv\\Scripts\\python.exe",
+    "-X",
+    "utf8",
+    "code/pilot_acceptance.py",
+    "eeg",
+    "--config",
+    "plans/config.json",
+    "--out",
+    "data/negative",
+    "--negative-control"
+  ],
+  "metrics": {},
+  "metrics_source": null,
+  "artifacts": [
+    {
+      "path": "plans/probe-001.md",
+      "sha256": "d677ca99d1b237668c587efe92f4a0a3d84627e5a2d64ece027ca612ec38ec62",
+      "bytes": 1073
+    },
+    {
+      "path": "code/pilot_acceptance.py",
+      "sha256": "fb153a4d82f1148758bb260685ef59b5a2fc4abe5c7d55d93e41fd9bacf2c303",
+      "bytes": 9863
+    },
+    {
+      "path": "code/environment.txt",
+      "sha256": "a27925cf5962eaebe4b8f5653b34657e548b73baf43c480a7d490a0ab25cd003",
+      "bytes": 1115
+    },
+    {
+      "path": "plans/config.json",
+      "sha256": "704d7e094c47d24632ad9dc8b2d3b01a837c76ff3e50cda17a57adc73e9d6794",
+      "bytes": 212
+    },
+    {
+      "path": "data/negative/execution.log",
+      "sha256": "a8e65807fe5e6532d98303f797019e331e5b386e3ea2c6b40aa102e30a7b7862",
+      "bytes": 1287
+    }
+  ],
+  "evidence_scope": "software_acceptance_only",
+  "review": "mechanical receipt; not scientific certification"
+}

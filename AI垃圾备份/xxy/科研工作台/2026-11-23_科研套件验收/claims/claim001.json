@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "project_id": "802582e7-0201-4854-85c5-554e8f8f51be",
+  "claim_id": "claim001",
+  "text": "在已知合成协议流中，干净2000帧均解析；注入2丢帧2损坏后获得1996帧，报告4缺帧、2CRC错误。",
+  "kind": "engineering_test",
+  "scope": "Only the saved deterministic synthetic workload; not real-world scientific validity or novelty",
+  "run_ids": [
+    "probe001"
+  ],
+  "figure_ids": [
+    "figure001"
+  ],
+  "citations": [],
+  "created_at": "2026-11-23T08:31:45.171581+00:00",
+  "review": "links checked only; semantic support requires source reading"
+}

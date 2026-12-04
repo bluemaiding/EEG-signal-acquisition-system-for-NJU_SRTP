@@ -1,0 +1,523 @@
+[PDF page 1]
+2021 5th International Conference on Electrical, Electronics, Communication, Computer Technologies and Optimization Techniques (ICEECCOT) 10-11, December 
+2021 
+Raspberry PI Shield - for measure EEG (PIEEG) 
+Ildar Rakhmatuiln 
+Energy Department 
+South Ural State University 
+ Chelyabinsk city, Russia 
+ildar.o2010@yandex.ru 
+ORCID 0000-0002-3248-
+3153 
+Marat Zhanikeev 
+School of Economics Informatics, 
+Kanazawa Gakuin University 
+Sue-machi 10, Kanazawa-shi, 
+Ishikawa, Japan 
+maratishe@gmail.com 
+ORCID 0000-0003-0294-3419 
+Andrey Parfenov 
+Independed researcher 
+Brainflow, Moscow, 
+Russia 
+Abstract— The paper presented the easiest way to the 
+neuroscience world with a shield for RaspberryPI - PIEEG. 
+Over the past decade, advances in artificial intelligence have 
+expanded and reshaped many industries. It also affected 
+neuroscience, where machine learning made possible to find 
+practical use for electroencephalogram signals in the brain in 
+various fields of engineering. As a result, popularity of brain￾computer interface devices used for recording brain signals at 
+low-cost has increased dramatically. In recent years, several 
+companies started manufacturing devices capable of recording 
+EEG signals using non-invasive electrodes at low cost. Even 
+then, the cost of these devices often exceeds 1000USD. In this 
+paper, we aim for yet further cost reduction by proposing a 
+Raspberry PI -based device for reading EEG signal. According 
+to its characteristics, the device is compared to the signal-to￾noise level of the ADS1299 device produced by Texas 
+instruments and used for comparison in this paper. The 
+proposed device, on top of satisfying noise level and accuracy 
+of detected artifacts in the signal, was also tested and 
+confirmed to successfully resist the effect of electromagnetic 
+interference, successfully detect the alpha brain wave, and 
+detect the P300 paradigm. 
+Keywords—ironbci, RaspberryPI, PIEEG, RaspberryPI, 
+ADS1299, EEG shield RaspberryPI 
+Source https://github.com/Ildaron/EEGwithRaspberryPI
+Abbreviations 
+EEG – Electroencephalography ADC – 
+Analog Digital Converter SBC – Single￾Board computer BCI – Brain￾Computer Interface 
+I. INTRODUCTION
+A. General information
+Electroencephalography is one of the simplest and most
+affordable methods for capture brain signal. This method is 
+based on recording electrical impulses from areas of the 
+brain through electrodes affixed to the head. EEG signal is 
+being used for a variety of purposes, including research and 
+clinical applications, fields and modes of application are 
+growing at a steady pace. 
+Various sensors can be used to record brain signal: wet 
+versus dry, contact versus non-contact, etc. Wet electrodes 
+are the most popular type of electrodes due to low 
+impedance, usually ranging from 200 kΩ before gel 
+application and 5 kΩ after gel application [1]. Li et al. [2] 
+examined in detail the advantages and disadvantages of wet 
+and dry electrodes and showed that there are advantages 
+and disadvantages to all types. A paper [3] presented a 
+detailed overview of dry electrodes manufactured in the 
+period of 2010-2021. We choose dry electrodes, as this is one 
+of the easiest ways to measure EEG due to the lack of the need 
+to apply gel. However, the high contact resistance due to the 
+insufficient electrical connection at the electrode-scalp interface 
+can be a major problem for measurement process, but this 
+aspect is left out of the scope of this paper. 
+B. Problem statement and motivation
+The cost of commercial devices ranging well into
+several thousand dollars makes them difficult to use by 
+researchers 
+note that the cost does not necessarily correlate with 
+manufacturing difficulty [4]. Today, thanks to the explosion 
+of interest in neural networks and methods used for signal 
+processing, there is increased interest in BCI devices in a 
+wide variety of fields of application. 
+Thanks to neural networks already in 2016 Meng et al. 
+[5] controlled a robotic arm with motor imagery method and
+capturing the related brain waves with electrodes. That
+previously was possible only by invasive methods with
+microelectrode arrays for measuring bio signals implanted
+directly into the brain [6]. Invasive methods – specifically
+the direct contact of electrodes with the cerebral cortex and
+local capture of brain waves there. As a result, this method
+is not convenient, expensive, dangerous, and requires a
+highly qualified personal as well as special equipment [7, 8,
+9]. Therefore, although these methods have made positive
+progress, low-cost devices for recording EEG signals
+receive more attention in this field.
+Among companies that produced a low-cost BCI the 
+most popular OpenBCI (https://openbci.com/), whose 
+devices have a price range within a thousand dollars, for 
+example, the cheapest Cyton Biosensing Board (8-channels) 
+- 749USD - (As of August 26, 2021). These devices were
+successfully applied in various fields. We found only a few
+works in which the authors pointed out the shortcomings of
+this device. Peterson et al. [10] conducted a series of
+experiments with this device and demonstrated that
+sometimes the EEG signal was not stable. This may be
+caused by the fact that on the board the electronic
+components of the boards are not physically isolated from
+the outside electromagnetic field. Similar conclusions were
+published by Chaudhary et al. [11] and Luis et al. [12], both
+works compared various low-cost devices for in terms of the
+quality of capturing the EEG signal.
+EEG signal reading devices usually consist of a 
+microcontroller (processor), a power supply board, and data 
+transmission adapters – the latter normally incur significant 
+costs. Therefore, in this paper we decided to focus on 
+978-1-6654-3272-6/21/$31.00 ©2021 IEEE 410 
+2021 5th International Conference on Electrical, Electronics, Communication, Computer Technologies and Optimization Techniques (ICEECCOT) | 978-1-6654-3272-6/21/$31.00 ©2021 IEEE | DOI: 10.1109/ICEECCOT52851.2021.9707969
+Authorized licensed use limited to: Nanjing University. Downloaded on November 22,2026 at 11:43:56 UTC from IEEE Xplore. Restrictions apply. 
+
+[PDF page 2]
+a b
+Shielding the SBC unit, as the best candidate to substantially 
+reduce the cost while maintaining the quality of captured 
+EEG signals. An SBC is a computer assembled on a single 
+printed circuit board, on which a microprocessor, RAM and 
+other components are installed. Therefore, the developed 
+shield does not require additional power supply and
+processor. For SBC we chose Raspberry PI 
+(https://www.raspberrypi.org/), which has become the 
+industry-default choice in this field. After the launch of 
+Raspberry PI in 2012, dozens of similar devices appeared on 
+the market, such as BananaPI (http://www.banana-pi.org/), 
+OrangePI (http://www.orangepi.org/). Neto et al. [13] 
+presented an overview of single-board computers, where he 
+concluded that despite the shortcomings in computing 
+power in comparison with Jetson Nano 
+(https://developer.nvidia.com/embedded-computing). By 
+comparison, Raspberry PI remains one of the most popular 
+SBC with many forums and support groups ready to assist 
+developers. Raspberry PI is used in a variety of fields, 
+while at early stages it was used more in applied home 
+projects - as a smart farm [14] for example, now it is used in 
+various specific tasks, such as data analysis for the 
+diagnosis, classification of cardiac arrhythmias [15] or 
+different applications in biology [16], and others.
+C. Review of related works 
+Today there is a large selection of devices used for 
+recording EEG signals. Gunawan et al. [17] with an Emotiv 
+device (approximately 1000 USD) measured EEG signals 
+for different classification tasks. The same device Ashby et 
+al. [18] used to classify mental visual tasks. Senevirathna et 
+al. [19] presented a device that transmitted the data to a 
+computer via Bluetooth from seven EEG channels and one 
+audio channel. However, all these devices are large, while 
+the mentioned papers do not even consider the possibility 
+of stand-alone or mobile. Also, in terms of the signal, the 
+devices were tested only for noise levels and quality of 
+capturing artifacts in the signal. The wireless EEG device 
+presented by Graham et al. [20] has similar disadvantages. 
+Tyler et al. [21] presented a new BCI, but the paper does 
+not contain technical information about the components 
+used, the circuit of the printed circuit board, etc. Several 
+researched attempted to use RaspberryPI to read EEG
+signals. For example, Dhillon [22] measured the EEG 
+signal with ADC mcp3008 to diagnose brain injuries. In our 
+opinion, such a device cannot measure the EEG signal, since 
+the mcp3008 has only 10-bit parity, which can capture 
+voltage variation in the mV and above range. It is also 
+known that ADC with low-bits resolution can be used only 
+with active electrodes, Apriadi [23]. Active electrodes are 
+expensive and are not common on the market, so we do not 
+consider them in this paper. Also, SBC can be used only for 
+signal processing tasks as was pointed by Kryzhak [24] and 
+is also not common in the above pointed research papers. 
+Uktveris et al [25] is the closest work in its content to this 
+paper. The authors developed an EEG measurement shield 
+for the Atmega2560 using Arduino. Atmega2560 is a board 
+with a microcontroller that can only transmitter data to a 
+computer and cannot be used for signal processing tasks in a 
+standalone mode. Using Raspberry PI in this paper resolves 
+this issue. 
+II. TECHNICAL REALIZATIONS
+The leadership among ADC for EEG measurement 
+tasks can be given to the ADS1299 unit manufactured by 
+Texas Instruments. It has been on the market for more 
+than ten years, and has always been considered one of the 
+best units on the market. The main difference between this 
+ADC and its rivals is the presence of an internal multiplexer. 
+The facilities of this ADC and the characteristics of the 
+multiplexer of ADS1299 were considered in detail by
+Usman et. al [26] and Rakhmatulin et al. [27], while in this 
+paper this discussion is left out of scope. 
+As a helmet/cap, we used a DIY helmet - made of 
+polypropylene. The pressure on the head – in terms of the 
+tightness of fit – can be adjusted by the user. Before testing, 
+the impedance was checked using the ADS1299 function in 
+accordance with the methodology described in the paper 
+[28]. 8 electrodes were installed according to on 
+International System of electrode placement "10-20". We 
+chose the following positions for electrodes: F7, Fz, F8, C3, 
+C4, T5, Pz, and T6. 
+The 2-layers board is made on Foil fiberglass FR-4 with 
+the glass transition temperature of 140 0C, it was 
+manufactured at he the PCBWAY factory 
+(https://www.pcbway.com/). The elements are soldered by 
+hand with a tin-lead solder with 61% tin content. General 
+view of the board is presented in Fig.1. 
+ 
+During the test, the device was not connected to the 
+electrical source, this was done both for safety and to avoid 
+network interference. We have not tested this device when 
+powered by an electrical circuit and used it only when 
+working with 5V batteries. General view of the complete 
+assembly of the device in shown in Fig.2. 
+Fig.2. General View of assembled device: 1 – hat EEG, 2 – monitor, 3 – 
+RaspberryPI and shield EEG, 4 – power bank 
+III. EXPEREMENTAL RESEARCH
+A. Internal noise for ADS1299 
+To confirm the correctness of the designed board through 
+the ADS1299 CHnSET = 1 register, the compliance of the 
+noise level was checked by closing the inputs of all channels. 
+The measurements were carried out for 3 min. with a sampling 
+rate of 250 samples per second. 
+Fig.1. General view of the PCB boards with soldered elements (a) 
+and without (b) 
+411 
+Authorized licensed use limited to: Nanjing University. Downloaded on November 22,2026 at 11:43:56 UTC from IEEE Xplore. Restrictions apply. 
+
+[PDF page 3]
+In table 1, we have given the average values. 
+TABLE I. NOISE CHARACTERISTICS 
+Characteristic 
+s 
+Electrode position, "10-20" 
+F3 F4 T3 Cz T4 T5 T6 Pz 
+Common-Mode 
+Rejection Ratio 
+CMRR, dB 
+10 
+5
+120 12 
+1
+12 
+4
+11 
+4
+12 
+0
+11 
+5
+11 
+5
+ADS1299 
+noise, μV 
+0.2 0.1 0.1 0.1 0.2 0.1 0.2 0.2 
+External noise, 
+μV 
+0.4 0.3 0.4 0.4 0.4 0.4 0.3 0.3
+Noise/Ration 
+SNR, dB 
+13 
+0
+135 14 
+0
+13 
+0
+13 
+5
+14 
+0
+13 
+0
+13 
+5
+Impedance 20 
+0
+210 22 
+0
+22 
+0
+24 
+0
+30 
+5
+31 
+5
+25 
+0
+B. Alpha rhythm 
+Alpha wave (α-wave) brain signal from 7 to 15 Hz with 
+an approximate pick of the amplitude of 35-65 µV can be 
+used for checking an EEG capturing system. As a rule, 
+Alpha waves can be detected for awake people with closed 
+eyes during the relaxation process. We used 8 electrodes 
+with 3 male subjects (age 26-32) and 3 female subjects (age 
+22 - 30). Every time we measured EEG signal - 30 seconds 
+for closed eyes open eyes. As expected, we found an
+increase of amplitude EEG signals in the frequency band of 
+9 to 13 Hz. Also, as expected, we found a weakening of 
+alpha activity for a time when the eyes were opened. The 
+average amplitude of the alpha wave was around 74 μV. 
+This regularity is a expected signal for alpha wave in the 
+occipital lobe of the brain. These results confirm that the 
+device was designed and is functioning correctly. 
+The measured noise was about 0.5μV with the closed 
+electrodes, with a slight noise of around 0.05 μV due to 
+external magnetic fields affecting the electrical cables. 
+C. Checking and blinking Artifacts 
+The simplest artifacts are chewing and blinking. These 
+artifacts are easy to use for testing a developed EEG device 
+[29]. Sheoran [30] detailed how to detect it and how to deal 
+with this artifact. In our experiments, the blinking artifact 
+was strongly distinguished against the background of the 
+EEG signal (Fig. 3). 
+Fig.3. Artifact’s test. Measurement process with chewing with 
+dry electrodes. Blinking in the following sequence - 1 time, 2 - 
+times, 3 - times,) where the Y axis is raw EEG signal in digital 
+format, X axis - frames 
+D. Verifying the P300 device
+The P300 artifact is one of the most well-researched 
+paradigms, discovered by Chapman [31]. Chapman showed 
+how EEG signals correlate with visual stimuli of flashes of 
+light. Song et al. [32] used this theory and obtained accuracy 
+more than 90% in the test based on the data gathered from 8 
+participants when controlling a mechanical arm. Delijorge, 
+J., et al. [33] presented a P300-based device for control of a 
+prosthetic mechanical arm but with less precision than the 
+earlier written paper. 
+In line with the methodology from Ganin et al. [34]
+Balls on a computer monitor were used for stimuli. The balls 
+increased their brightness in random order. In this case, one 
+ball blinked each time, so the paradigm was like the mode of 
+unicellular stimulus presentation in the static P300. We 
+show the average signal difference in Table 2. 
+TABLE II. SIGNAL CHARACTERISTICS 
+Character istics Electrode location, "10-20 
+F3 F4 T3 Cz T4 T5 T6 Pz
+Amplitude 
+increase in 
+%
+90 10 
+0
+11 
+0
+90 80 90 10 
+0
+13 
+0
+Time, ms 25 
+0
+30 
+0
+26 
+5
+30 
+0
+31 
+0
+29 
+0
+32 
+0
+30 
+0
+Duration,ms 30 
+0
+29 
+0
+28 
+0
+30 
+0
+29 
+0
+30 
+5
+30 
+0
+33 
+0
+IV. CONCLUSION AND DISCUSSION 
+This paper proposed a new design for shielding devices 
+used to measure EEG signals. One shielded unit can measure 8 
+EEG signals simultaneously while the number of electrodes can 
+be increased to 32. A distinctive feature of the presented device 
+is its low cost while retaining high accuracy – as was proven in 
+this paper. At the same time, this paper is unique in that the 
+accuracy of the measurement was confirmed on the well￾established P300 artifact and the alpha wave. The noise 
+characteristics of the proposed device are fully compliant with 
+the ADS1299 from Texas Instruments, which also confirmed 
+the high quality of the proposed low- cost board. 
+The promising further direction for this research is its 
+practical use as a brain-computer interface (BCI). As this paper 
+ensures high-quality data transfer between the ADC and the 
+processor while incurring no time delays in the process, the 
+proposed device can be used in real-time conditions. BCI is 
+used in several fields today, not the least helping people with 
+disabilities. But the respective devices today require the use of 
+neural networks to establish correlation in signals and, 
+consequently, must use a large amount of data for training these 
+networks. Yet even for this research it is better to use compact, 
+low-cost devices that can work offline for long periods of time. 
+Raspberry PI is very popular, therefore, we hope that this paper 
+will interest many researchers through which we hope to 
+collect a large dataset. For this, we have made this project open 
+source. 
+The sources are uploaded to GitHub 
+(https://github.com/Ildaron/EEGwithRaspberryPI), at some 
+point in the future we plan to publish the dataset on Kaggle. 
+Device also integrated into Brainflow library 
+(https://brainflow.org/). 
+CONFLICTS OF INTEREST: NONE 
+FUNDING: NONE 
+ETHICAL APPROVAL: NOT REQUIRED 
+412 Authorized licensed use limited to: Nanjing University. Downloaded on November 22,2026 at 11:43:56 UTC from IEEE Xplore. Restrictions apply. 
+
+[PDF page 4]
+REFERENCES 
+[1] Lopez-Gordo M, Sanchez-Morillo D, Valle F (2014) Dry EEG 
+Electrodes Sensors (Basel). 14(7): 12847–12870 
+[2] Li, G., et al. (2018). Towards conductive-gel-free electrodes: 
+Understanding the wet electrode, semi-dry electrode and dry 
+electrode-skin interface impedance using electrochemical impedance 
+spectroscopy fitting. Sensors and Actuators B: Chemical, 277, 250- 
+260 
+[3] Rakhmatulin, I., Gan, Y. Review Dry and Non-Contact EEG 
+Electrodes for 2010-2021 Years. Preprints 2021, 2021030555 (doi: 
+10.20944/preprints202103.0555.v1)
+[4] Taj Dini, M., et a l. (2020). Wireless Sensors for Brain Activity—A 
+Survey. Electronics. 2020; 9(12):2092.
+https://doi.org/10.3390/electronics9122092
+[5] Meng, J. et al. Noninvasive Electroencephalogram Based Control of a 
+Robotic Arm for Reach and Grasp Tasks. Sci. Rep. 6, 38565; doi: 
+10.1038/srep38565 (2016). 
+[6] Shokur, S., et al. (2021). A modular strategy for next-generation 
+upper-limb sensory-motor neuroprostheses. Med, 2, Issue 8, 912-937,
+https://doi.org/10.1016/j.medj.2021.05.002\
+[7] Lacan, L. (2020). Fetal sheep cerebral electrical activity: A new 
+technique to record EEG. Journal of Neuroscience Methods, 345, 
+108888 
+[8] Kovács, S., et al. (2021). Cost-effectiveness analysis of invasive EEG 
+monitoring in drug-resistant epilepsy. Epilepsy & Behavior, 114, 
+107488 
+[9] Nithin, G. et al. (2021). Graph energy-based centrality measures to 
+detect epileptogenic focal invasive EEG electrodes. Seizure, 85, 127- 
+137 
+[10] Peterson, V., Galván, C., Hernández, H., & Spies, R. (2020). A 
+feasibility study of a complete low-cost consumer-grade brain￾computer interface system. Heliyon Volume 6, Issue 3, March 2020, 
+e03425, https://doi.org/10.1016/j.heliyon.2020.e03425 
+[11] Chaudhary, U., Birbaumer, N., & Ramos-Murguialday, A. Brain– 
+computer interfaces for communication and rehabilitation. Nature 
+Reviews Neurology volume 12, pages513–525(2016) 
+[12] Luis, L., Gomez-Gil, J. Brain Computer Interfaces, a Review. 
+Sensors 12(2):1211-79 2012, DOI: 10.3390/s120201211
+[13] Costa, V., Barros M., Santana, R.. (2021). Single-Board Computers in 
+Education: A systematic literature review. Research, Society and 
+Development, 10, 7, DOI: 10.33448/rsd-v10i7.16476 
+[14] Rakhmatulin ,I. (2021). Neural network for automatic farm control. 
+Journal of Experimental & Theoretical Artificial Intelligence, 33, 
+Issue 1, 147-160, https://doi.org/10.1080/0952813X.2020.1725653
+[15] Moghadas, E., et al. (2020). An IoT patient monitoring based on fog 
+computing and data mining: Cardiac arrhythmia usecase. Internet of 
+Things, 11, https://doi.org/10.1016/j.iot.2020.100251
+[16] Jolles, J. (2021). Methods in Ecology and Evolution. Broad-scale 
+applications of the Raspberry Pi: A review and guide for biologists, 
+DOI: 10.1111/2041-210X.13652 
+[17] Gunawan, A., Surya, K. Brainwave Classification of Visual Stimuli 
+Based on Low Cost EEG Spectrogram Using DenseNet. Procedia 
+Computer Science Volume 135, 2018, Pages 128-139 
+[18] Ashby, C., Bhatia, A., Tenoreb, F., Vogelstein,J. Low-cost 
+electroencephalogram (EEG) based authentication. Proceedings of the 
+5th InternationalIEEE EMBS Conference on Neural 
+EngineeringCancun, Mexico, April 27 - May 1, 2011, 442-445 
+[19] Senevirathna, B., Berman, L., Bertoni, N., & Pareschi, F. (2016). 
+Low Cost Mobile EEG for Characterization of Cortical Auditory 
+Responses, 2016 IEEE International Symposium on Circuits and 
+Systems (ISCAS), 1102-1105 
+[20] Nithin, G. et al. (2021). Graph energy-based centrality measures to 
+detect epileptogenic focal invasive EEG electrodes. Seizure, 85, 127- 
+137 
+[21] Chapman, R., & Bragdon, H. (1964). Evoked responses to numerical 
+and non-numerical visual stimuli while problem solving.
+Nature. 203 (4950): 1155-1157 doi:10.1038/2031155a0
+[22] Dhillon, N., et al. (2021). A Raspberry Pi-Based Traumatic Brain 
+Injury Detection System for Single-Channel Electroencephalogram. 
+ensors 2021, 21(8), 2779; https://doi.org/10.3390/s21082779
+[23] Apriadi, W., et al. (2021). Development of multithread acquisition 
+system for high quality EEG signal measurement. J. Phys.: Conf. Ser. 
+DoI 10.1088/1742-6596/1816/1/012072 
+[24] Kuziek, A. Shienh, K.E. Mathewson Transitioning EEG experiments 
+away from the laboratory using a Raspberry Pi 2 . Neurosci. Methods, 
+277 (2017), pp. 75-82, 10.1016/J.JNEUMETH.2016.11.013 
+[25] Uktveris, T., & Jusas, V. (2018). Development of a Modular Board for 
+EEG Signal Acquisition. Sensors (Basel, Switzerland), 18(7), 2140.
+https://doi.org/10.3390/s18072140
+[26] Usman, R., Imran, K., Nada, S., & Denise, T. An EEG Experimental Study 
+Evaluating the Performance of Texas Instruments ADS1299, Sensors 
+2018, 18(11), 3721; https://doi.org/10.3390/s18113721
+[27] Rakhmatulin, I., Parfenov, A., Traylor, Z. et al. (2021). Low-cost brain 
+computer interface for everyday use. Exp Brain Res.
+https://doi.org/10.1007/s00221-021-06231-4
+[28] Rakhmatulin, I. (2020). The electronic board to replace the reference voltage 
+on the earlobe for EEG measurement. Measurement 173 DOI: 
+10.1016/j.measurement.2020.108673 
+[29] Allen, A., Jacob, T., Smith, A. (2014) Effects and after-effectsof chewing 
+gum on vigilance, heart rate, EEG and mood. Physiology & Behavior, 133: 
+244-255 
+[30] Sheoran, P., Saini, J. (2020). A New Method for Automatic 
+Electrooculogram and Eye Blink Artifacts Correction of EEG Signals using 
+CCA and NAPCT. Procedia Computer Science, 167, 1761-1770 
+[31] Chapman, R., & Bragdon, H. (1964). Evoked responses to numerical and 
+non-numerical visual stimuli while problem solving. Nature. 203 
+(4950): 1155-1157 doi:10.1038/2031155a0
+[32] Song, Y., et al. (2020). A Practical EEG-Based Human-Machine Interface to 
+Online Control an Upper-Limb Assist Robot. Front. 
+Neurorobot, https://doi.org/10.3389/fnbot.2020.00032 
+[33] Delijorge, J., et al. (2020). Evaluation of a P300-Based Brain- Machine 
+Interface for a Robotic Hand-Orthosis Control. Front. Neurosci., 
+https://doi.org/10.3389/fnins.2020.589659 
+[34] Ganin, I. P., Shishkin, S. L., & Kaplan, A. Y. (2013). A P300-based brain￾computer interface with stimuli on moving objects: four-session single-trial 
+and triple-trial tests with a game-like task design. PloS one, 8(10), e77755.
+https://doi.org/10.1371/journal.pone.0077755
+413 
+Authorized licensed use limited to: Nanjing University. Downloaded on November 22,2026 at 11:43:56 UTC from IEEE Xplore. Restrictions apply. 

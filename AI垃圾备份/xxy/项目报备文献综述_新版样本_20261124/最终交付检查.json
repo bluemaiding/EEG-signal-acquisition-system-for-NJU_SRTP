@@ -1,0 +1,37 @@
+{
+  "metric": "摘要起至参考文献之前，含章节标题和图注，不含封面署名和参考文献",
+  "sample": {
+    "non_whitespace_characters": 7270,
+    "chinese_characters": 6068
+  },
+  "revised": {
+    "non_whitespace_characters": 7287,
+    "chinese_characters": 5902
+  },
+  "sample_pages": 9,
+  "revised_pages": 9,
+  "sample_figures": 9,
+  "revised_figures": 8,
+  "revised_references": 15,
+  "docx_sha256": "7827f339a771793561f5c6f1f5b25be4a5d39e4b89f3235f22f0c325dffd9c01",
+  "pdf_sha256": "b7828c05c29246770079129b843de77e37c459f9d466b8f5b25b873fddbf73ed",
+  "checks": {
+    "zip_xml_and_relationship_targets": true,
+    "all_citations_and_local_sources": true,
+    "figures_caption_adjacent": true,
+    "fonts_roles_and_dpi": true,
+    "wps_native_export": true,
+    "rendered_pages_reviewed": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "full_skill_xsd_checker": "unavailable: bundled Python lacks defusedxml; package/XML/relationship validation and native WPS rendering completed"
+  }
+}

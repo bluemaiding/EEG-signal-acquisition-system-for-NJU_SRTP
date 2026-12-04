@@ -1,0 +1,226 @@
+[
+  {
+    "id": "P01",
+    "title": "国家未来产业意见",
+    "url": "https://www.miit.gov.cn/zwgk/zcwj/wjfb/yj/art/2024/art_ad15b0f08a714fd8888c0e31468b8c54.html",
+    "date": "2026-11-22",
+    "status": 200,
+    "final_url": "https://www.miit.gov.cn/zwgk/zcwj/wjfb/yj/art/2024/art_ad15b0f08a714fd8888c0e31468b8c54.html",
+    "content_type": "text/html; charset=utf-8",
+    "bytes": 35040,
+    "sha256": "af86048b941957b50013c79ed2945652df0f5f0d9b1c51d472fadfe12a90a1a6",
+    "file": "D:\\Desktop\\知识库\\03 项目\\姜乃卓大创\\GPT中间产物\\文献调研_20261122\\来源快照\\P01_国家未来产业意见.html"
+  },
+  {
+    "id": "P02",
+    "title": "国家脑机接口产业意见",
+    "url": "https://www.miit.gov.cn/jgsj/kjs/wjfb/art/2025/art_438e059801414869abc50abdb06eeac6.html",
+    "date": "2026-11-22",
+    "status": 200,
+    "final_url": "https://www.miit.gov.cn/jgsj/kjs/wjfb/art/2025/art_438e059801414869abc50abdb06eeac6.html",
+    "content_type": "text/html; charset=utf-8",
+    "bytes": 31643,
+    "sha256": "1c62a5bac7a7b02faa5537d76a9ed9b4406464d58672f7120f0973b3288f7b8d",
+    "file": "D:\\Desktop\\知识库\\03 项目\\姜乃卓大创\\GPT中间产物\\文献调研_20261122\\来源快照\\P02_国家脑机接口产业意见.html"
+  },
+  {
+    "id": "P03",
+    "title": "江苏行动方案通知",
+    "url": "https://sst.suzhou.gov.cn/ndaservplat/Apps/psp/index.php?s=/Home/PolicySearch/policydetail/id/113201/query_value1/zone/orderway/orderway/i/3",
+    "date": "2026-11-22",
+    "status": 200,
+    "final_url": "https://sst.suzhou.gov.cn/ndaservplat/Apps/psp/index.php?s=/Home/PolicySearch/policydetail/id/113201/query_value1/zone/orderway/orderway/i/3",
+    "content_type": "text/html; charset=utf-8",
+    "bytes": 52575,
+    "sha256": "3dc1cdd39dbf7658cc871d71c9031837eae9ad16c218b37e95da6c1d5cb148fb",
+    "file": "D:\\Desktop\\知识库\\03 项目\\姜乃卓大创\\GPT中间产物\\文献调研_20261122\\来源快照\\P03_江苏行动方案通知.html"
+  },
+  {
+    "id": "P03A",
+    "title": "江苏行动方案原文",
+    "url": "https://kxjst.jiangsu.gov.cn/module/download/downfile.jsp?classid=0&filename=1ff8121d96f34465bccb2b077ed5f974.pdf",
+    "date": "2026-11-22",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "P04",
+    "title": "南京行动方案通知",
+    "url": "https://kjj.nanjing.gov.cn/njskxjswyh/202601/t20260104_5756719.html",
+    "date": "2026-11-22",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "P04A",
+    "title": "南京行动方案原文",
+    "url": "https://kjj.nanjing.gov.cn/njskxjswyh/202601/P020260104614924665146.docx",
+    "date": "2026-11-22",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "P05",
+    "title": "脑机接口伦理指引",
+    "url": "https://www.most.gov.cn/kjbgz/202402/P020250729548085721952.pdf",
+    "date": "2026-11-22",
+    "status": 200,
+    "final_url": "https://www.most.gov.cn/kjbgz/202402/P020250729548085721952.pdf",
+    "content_type": "application/pdf",
+    "bytes": 242900,
+    "sha256": "0056650f45fa51514ed429e966be10edc4f0a0189bb8b21da966db9a44783754",
+    "file": "D:\\Desktop\\知识库\\03 项目\\姜乃卓大创\\文献调研\\xxy\\参考资料\\脑机接口研究伦理指引_2024.pdf"
+  },
+  {
+    "id": "P06",
+    "title": "神经技术医学伦理指引",
+    "url": "https://www.most.gov.cn/kjbgz/202507/W020250723370126988817.pdf",
+    "date": "2026-11-22",
+    "error": "HTTP Error 404: "
+  },
+  {
+    "id": "T01",
+    "title": "ADS1299数据手册",
+    "url": "https://www.ti.com/lit/ds/symlink/ads1299.pdf",
+    "date": "2026-11-22",
+    "status": 200,
+    "final_url": "https://www.ti.com/lit/ds/symlink/ads1299.pdf",
+    "content_type": "application/pdf",
+    "bytes": 1842419,
+    "sha256": "9ef667389897f02dae8d94e8c3daecbe8cbd2ab45f4d62e1db1c474544180075",
+    "file": "D:\\Desktop\\知识库\\03 项目\\姜乃卓大创\\文献调研\\xxy\\参考资料\\TI_ADS1299数据手册_SBAS499C.pdf"
+  },
+  {
+    "id": "T02",
+    "title": "TI评估板用户指南",
+    "url": "https://www.ti.com/lit/ug/slau443b/slau443b.pdf",
+    "date": "2026-11-22",
+    "status": 200,
+    "final_url": "https://www.ti.com/lit/ug/slau443b/slau443b.pdf",
+    "content_type": "application/pdf",
+    "bytes": 3119485,
+    "sha256": "6fd26141fe2d0f740c82a4de860d9c14e893a3297ce8c9860b55a044f4a666fa",
+    "file": "D:\\Desktop\\知识库\\03 项目\\姜乃卓大创\\文献调研\\xxy\\参考资料\\TI_ADS1299EEG_FE用户指南_SLAU443B.pdf"
+  },
+  {
+    "id": "T03",
+    "title": "TI评估板产品页",
+    "url": "https://www.ti.com/tool/ADS1299EEGFE-PDK",
+    "date": "2026-11-22",
+    "status": 200,
+    "final_url": "https://www.ti.com/tool/ADS1299EEGFE-PDK",
+    "content_type": "text/html;charset=UTF-8",
+    "bytes": 74377,
+    "sha256": "eb24993ab0b28b54eb6d7477fae7aea9bf519bf61210f964725308451f85ffbb",
+    "file": "D:\\Desktop\\知识库\\03 项目\\姜乃卓大创\\GPT中间产物\\文献调研_20261122\\来源快照\\T03_TI评估板产品页.html"
+  },
+  {
+    "id": "C01",
+    "title": "Cyton硬件规格",
+    "url": "https://docs.openbci.com/Cyton/CytonSpecs/",
+    "date": "2026-11-22",
+    "status": 200,
+    "final_url": "https://docs.openbci.com/Cyton/CytonSpecs/",
+    "content_type": "text/html; charset=utf-8",
+    "bytes": 38021,
+    "sha256": "a8c38f83cca36724535b6ca870842775e286c7363e1bff6dc093f6d6246a60ef",
+    "file": "D:\\Desktop\\知识库\\03 项目\\姜乃卓大创\\GPT中间产物\\文献调研_20261122\\来源快照\\C01_Cyton硬件规格.html"
+  },
+  {
+    "id": "C02",
+    "title": "Cyton数据格式",
+    "url": "https://docs.openbci.com/Cyton/CytonDataFormat/",
+    "date": "2026-11-22",
+    "status": 200,
+    "final_url": "https://docs.openbci.com/Cyton/CytonDataFormat/",
+    "content_type": "text/html; charset=utf-8",
+    "bytes": 55478,
+    "sha256": "12db0b642268c8c8880496857dea79c0868c269156ba3853311bd373e4683ffe",
+    "file": "D:\\Desktop\\知识库\\03 项目\\姜乃卓大创\\GPT中间产物\\文献调研_20261122\\来源快照\\C02_Cyton数据格式.html"
+  },
+  {
+    "id": "C03",
+    "title": "HackEEG硬件",
+    "url": "https://github.com/starcat-io/hackeeg-shield",
+    "date": "2026-11-22",
+    "error": "The read operation timed out"
+  },
+  {
+    "id": "C04",
+    "title": "HackEEG固件",
+    "url": "https://github.com/starcat-io/hackeeg-driver-arduino",
+    "date": "2026-11-22",
+    "error": "<urlopen error _ssl.c:993: The handshake operation timed out>"
+  },
+  {
+    "id": "C05",
+    "title": "HackEEG原理图",
+    "url": "https://raw.githubusercontent.com/starcat-io/hackeeg-shield/master/hackeeg-shield.pdf",
+    "date": "2026-11-22",
+    "error": "The read operation timed out"
+  },
+  {
+    "id": "C06",
+    "title": "BEATS论文",
+    "url": "https://arxiv.org/html/2203.02102v2",
+    "date": "2026-11-22",
+    "status": 200,
+    "final_url": "https://arxiv.org/html/2203.02102v2",
+    "content_type": "text/html; charset=utf-8",
+    "bytes": 165397,
+    "sha256": "f957394e2fbe89f022a54df8b46dc674badc393795d7f597aa3cd358bb91e7a6",
+    "file": "D:\\Desktop\\知识库\\03 项目\\姜乃卓大创\\GPT中间产物\\文献调研_20261122\\来源快照\\C06_BEATS论文.html"
+  },
+  {
+    "id": "C06A",
+    "title": "BEATS论文PDF",
+    "url": "https://arxiv.org/pdf/2203.02102",
+    "date": "2026-11-22",
+    "status": 200,
+    "final_url": "https://arxiv.org/pdf/2203.02102",
+    "content_type": "application/pdf",
+    "bytes": 7228278,
+    "sha256": "bd6df0ac0b4a3cf32a2ab230f05bffbb353a967228a100b406ed537015361fd9",
+    "file": "D:\\Desktop\\知识库\\03 项目\\姜乃卓大创\\文献调研\\xxy\\参考资料\\BEATS论文_2022_开放获取预印本.pdf"
+  },
+  {
+    "id": "C07",
+    "title": "BEATS仓库",
+    "url": "https://github.com/buptantEEG/BEATS",
+    "date": "2026-11-22",
+    "error": "<urlopen error [WinError 10060] 由于连接方在一段时间后没有正确答复或连接的主机没有反应，连接尝试失败。>"
+  },
+  {
+    "id": "C08",
+    "title": "BEATS论文书目",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/37015437/",
+    "date": "2026-11-22",
+    "status": 200,
+    "final_url": "https://pubmed.ncbi.nlm.nih.gov/37015437/",
+    "content_type": "text/html; charset=utf-8",
+    "bytes": 21395,
+    "sha256": "1c5a3d15cae693f12d068f45d1cb5bf3e1c052d27a19a05d676a9687ca11a6c7",
+    "file": "D:\\Desktop\\知识库\\03 项目\\姜乃卓大创\\GPT中间产物\\文献调研_20261122\\来源快照\\C08_BEATS论文书目.html"
+  },
+  {
+    "id": "V01",
+    "title": "Frey对比论文",
+    "url": "https://arxiv.org/abs/1606.02438",
+    "date": "2026-11-22",
+    "status": 200,
+    "final_url": "https://arxiv.org/abs/1606.02438",
+    "content_type": "text/html; charset=utf-8",
+    "bytes": 42281,
+    "sha256": "a59cd656bfe570b9848810502c96719426b370cb8c5cb7a47e2df97b6dd94456",
+    "file": "D:\\Desktop\\知识库\\03 项目\\姜乃卓大创\\GPT中间产物\\文献调研_20261122\\来源快照\\V01_Frey对比论文.html"
+  },
+  {
+    "id": "V01A",
+    "title": "Frey对比论文PDF",
+    "url": "https://arxiv.org/pdf/1606.02438",
+    "date": "2026-11-22",
+    "status": 200,
+    "final_url": "https://arxiv.org/pdf/1606.02438",
+    "content_type": "application/pdf",
+    "bytes": 648766,
+    "sha256": "1726245ed65bab08a43e7dcaeeacafebcd07cbde0ac4599c5a7c2839ae3fa5f5",
+    "file": "D:\\Desktop\\知识库\\03 项目\\姜乃卓大创\\文献调研\\xxy\\参考资料\\Frey_OpenBCI与医疗级设备对比_2016.pdf"
+  }
+]

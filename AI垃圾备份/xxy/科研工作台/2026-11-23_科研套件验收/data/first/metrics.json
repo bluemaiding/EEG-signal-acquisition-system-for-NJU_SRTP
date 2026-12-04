@@ -1,0 +1,30 @@
+{
+  "clean_frames": {
+    "value": 2000,
+    "unit": "frames"
+  },
+  "damaged_valid_frames": {
+    "value": 1996,
+    "unit": "frames"
+  },
+  "missing_sequence_count": {
+    "value": 4,
+    "unit": "frames"
+  },
+  "crc_errors": {
+    "value": 2,
+    "unit": "frames"
+  },
+  "max_frequency_error": {
+    "value": 0.0,
+    "unit": "Hz"
+  },
+  "frame_bytes": {
+    "value": 42,
+    "unit": "bytes"
+  },
+  "payload_wire_rate_8N1": {
+    "value": 105000,
+    "unit": "bit/s"
+  }
+}

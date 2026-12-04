@@ -1,0 +1,127 @@
+{
+  "schema_version": 1,
+  "project_id": "802582e7-0201-4854-85c5-554e8f8f51be",
+  "run_id": "probe001repeat",
+  "created_at": "2026-11-23T08:31:44.426235+00:00",
+  "data_kind": "simulated",
+  "status": "completed",
+  "plan": "plans/probe-001.md",
+  "expectation": "Preset software assertions and full numeric/CSV repeatability",
+  "observation": "Actual subprocess exit 0; see execution.log and saved metrics",
+  "command": [
+    "C:\\Users\\bluem\\AppData\\Local\\CodexResearchTools\\venv\\Scripts\\python.exe",
+    "-X",
+    "utf8",
+    "code/pilot_acceptance.py",
+    "eeg",
+    "--config",
+    "plans/config.json",
+    "--out",
+    "data/repeat"
+  ],
+  "metrics": {
+    "clean_frames": {
+      "value": 2000,
+      "unit": "frames"
+    },
+    "damaged_valid_frames": {
+      "value": 1996,
+      "unit": "frames"
+    },
+    "missing_sequence_count": {
+      "value": 4,
+      "unit": "frames"
+    },
+    "crc_errors": {
+      "value": 2,
+      "unit": "frames"
+    },
+    "max_frequency_error": {
+      "value": 0.0,
+      "unit": "Hz"
+    },
+    "frame_bytes": {
+      "value": 42,
+      "unit": "bytes"
+    },
+    "payload_wire_rate_8N1": {
+      "value": 105000,
+      "unit": "bit/s"
+    }
+  },
+  "metrics_source": "data/repeat/metrics.json",
+  "artifacts": [
+    {
+      "path": "plans/probe-001.md",
+      "sha256": "d677ca99d1b237668c587efe92f4a0a3d84627e5a2d64ece027ca612ec38ec62",
+      "bytes": 1073
+    },
+    {
+      "path": "code/pilot_acceptance.py",
+      "sha256": "fb153a4d82f1148758bb260685ef59b5a2fc4abe5c7d55d93e41fd9bacf2c303",
+      "bytes": 9863
+    },
+    {
+      "path": "code/environment.txt",
+      "sha256": "a27925cf5962eaebe4b8f5653b34657e548b73baf43c480a7d490a0ab25cd003",
+      "bytes": 1115
+    },
+    {
+      "path": "plans/config.json",
+      "sha256": "704d7e094c47d24632ad9dc8b2d3b01a837c76ff3e50cda17a57adc73e9d6794",
+      "bytes": 212
+    },
+    {
+      "path": "data/repeat/clean_stream.bin",
+      "sha256": "2e8981cd91ce5600f216d59d56ee633787b8b383a7daaada6d9e5ecca6100ccf",
+      "bytes": 84000
+    },
+    {
+      "path": "data/repeat/damaged_stream.bin",
+      "sha256": "b7fe8fc457630616ab8362d8f933be2889853d484ad67392e2aaa301fd2e1c5a",
+      "bytes": 83921
+    },
+    {
+      "path": "data/repeat/eeg.png",
+      "sha256": "781ee2786a87ae719ee52a94b2936eb630d16ed6431dc45b44cf1ab4ba7496d8",
+      "bytes": 163361
+    },
+    {
+      "path": "data/repeat/eeg.svg",
+      "sha256": "56d8c6382a253520912ea8d2e31eb68eb0cbb2b7d236e6b72f9b7519b6a1e229",
+      "bytes": 41219
+    },
+    {
+      "path": "data/repeat/execution.log",
+      "sha256": "3a97bb73573725a32a4e17816d18205186d4c77d9e064f5cdaa7f1870c1492c9",
+      "bytes": 1085
+    },
+    {
+      "path": "data/repeat/fault_manifest.json",
+      "sha256": "cf67b579e761eac84e4a5c57d8ad96000a7480d5f9c7f442223806eee2b452d6",
+      "bytes": 242
+    },
+    {
+      "path": "data/repeat/frequency_peaks.csv",
+      "sha256": "2e760a02a2ccedde5b3d441971c24566da768ba3ba22c1cfd6108562eaf64afc",
+      "bytes": 121
+    },
+    {
+      "path": "data/repeat/metrics.json",
+      "sha256": "b3282a302f60a16e17226faedb3daf16ec8dcd068686fc7158bab7837560f139",
+      "bytes": 504
+    },
+    {
+      "path": "data/repeat/parsed_damaged.csv",
+      "sha256": "9ea773d5039b800e3f0be170d578328829845c27966598a948662cb3ca60c23c",
+      "bytes": 111098
+    },
+    {
+      "path": "data/repeat/signals.csv",
+      "sha256": "a79ba79338258773c05a639d44813f78de37719bda6d05583277e2c2d0e3a1a0",
+      "bytes": 122763
+    }
+  ],
+  "evidence_scope": "software_acceptance_only",
+  "review": "mechanical receipt; not scientific certification"
+}

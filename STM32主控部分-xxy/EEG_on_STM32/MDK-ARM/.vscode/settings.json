@@ -1,0 +1,15 @@
+{
+  "github.copilot.nextEditSuggestions.enabled": false,
+  "editor.quickSuggestions": {
+    "comments": "off",
+    "strings": "off",
+    "other": "on"
+  },
+  "C_Cpp.intelliSenseEngine": "default",
+  "github.copilot.enable": {
+    "*": false
+  },
+  "stm32cube-ide-clangd.enable": false,
+  "editor.inlineSuggest.enabled": false,
+  "editor.parameterHints.enabled": true
+}

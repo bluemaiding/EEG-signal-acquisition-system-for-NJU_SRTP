@@ -1,0 +1,52 @@
+[
+  {
+    "name": "01_便携式多通道脑电信号采集系统_2018",
+    "url": "https://www.ejournal.org.cn/CN/article/downloadArticleFile.do?attachType=PDF&id=9100",
+    "status": "failed",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "name": "11_Compact_EEG_EMG_STM32H7_2026",
+    "url": "https://mdpi-res.com/d_attachment/sensors/sensors-26-01342/article_deploy/sensors-26-01342.pdf",
+    "final": "https://mdpi-res.com/d_attachment/sensors/sensors-26-01342/article_deploy/sensors-26-01342.pdf",
+    "path": "D:\\Desktop\\知识库\\03 项目\\姜乃卓大创\\文献调研\\xxy\\ADS1299实现论文\\11_Compact_EEG_EMG_STM32H7_2026.pdf",
+    "pages": 21,
+    "bytes": 3277569,
+    "sha256": "e2be5192ed8100e8c2e8fca1ed3ce17754f4b7054e3dd297425e03d9339b77d7",
+    "status": "ok"
+  },
+  {
+    "name": "12_OpenEEG_Reconfigurable_2018",
+    "url": "https://mdpi-res.com/d_attachment/sensors/sensors-18-02363/article_deploy/sensors-18-02363.pdf",
+    "final": "https://mdpi-res.com/d_attachment/sensors/sensors-18-02363/article_deploy/sensors-18-02363.pdf",
+    "path": "D:\\Desktop\\知识库\\03 项目\\姜乃卓大创\\文献调研\\xxy\\ADS1299实现论文\\12_OpenEEG_Reconfigurable_2018.pdf",
+    "pages": 20,
+    "bytes": 3970897,
+    "sha256": "1631ce16da47ab2da1853221daeaea400a001d9694bd9f312778fb1265ea900d",
+    "status": "ok"
+  },
+  {
+    "name": "13_Wireless_8Channel_Vo_2017",
+    "url": "https://www.lrc.quangbinhuni.edu.vn:8181/dspace/bitstream/DHQB_123456789/6210/1/A%20low-cost%20wireless%208-channel%20EEG%20acquisition%20system.pdf",
+    "status": "failed",
+    "error": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)>"
+  },
+  {
+    "name": "14_Creamino_2019_待核芯片",
+    "url": "https://cris.unibo.it/bitstream/11585/661710/1/PP%20Creamino_A_Cost-Effective_Open-Source_EEG-Based_BCI_System.pdf",
+    "status": "failed",
+    "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1010)>"
+  },
+  {
+    "name": "15_CochlEEG_2019",
+    "url": "https://espace2.etsmtl.ca/id/eprint/18733/1/Voix-J-2019-18733.pdf",
+    "status": "failed",
+    "error": "HTTP Error 404: Not Found"
+  },
+  {
+    "name": "16_Mobile_SSVEP_2016",
+    "url": "https://hal.science/hal-01311643/document",
+    "status": "failed",
+    "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1010)>"
+  }
+]

@@ -1,0 +1,927 @@
+<!DOCTYPE html><html lang="zh-CN"><head><!-- 引入页面header部分 begin --><meta charset="utf-8"><meta http-equiv="X-UA-Compatible" content="IE=Edge,chrome=1"/><title>【江苏省脑机接口产业创新发展行动方案】- 苏商通</title><meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="keywords" content="企业服务平台,中小企业服务平台，科技信息枢纽,企业服务,企业服务总入口,政策库，政策超市"><meta name="description" content=""><meta name="author" content="sme"><script><!--
+  var URL       				= '/ndaservplat/Apps/psp/index.php?s=/PolicySearch';
+  var APP       				= '/ndaservplat/Apps/psp/index.php?s=';
+  var GROUP       			= '/ndaservplat/Apps/psp/index.php?s=';
+  var ACTION_NAME   = 'policydetail';
+  var MODULE_NAME = 'PolicySearch';
+  var PUBLIC      			= '/ndaservplat/Apps/psp/Public';
+  var PUBLIC_RES 		= '/ndaservplat/Apps/sme/Public';
+  var PUBLIC_JS 			= '/ndaservplat/Apps/kernel/Public';
+  var APP_PUBLIC    	= '/ndaservplat/Apps/psp/Tpl/Home/sst/Public/';
+  var ROOT      				= '/ndaservplat/Apps/psp';
+  var ROOT_URL      		= '/ndaservplat/Apps';
+  var CURL      				= '/ndaservplat/Apps/psp/index.php?s=/Home/PolicySearch/policydetail/id/113201/query_value1/zone/orderway/orderway/i/3';
+  var PREURL      			= 'https://sst.suzhou.gov.cn/ndaservplat/Apps/psp/index.php?s=/Home/PolicySearch/policydetail/id/113201/query_value1/zone/orderway/orderway/i/';
+  var MY_ID 					= '';
+  var MY_NAME 			= '';
+//--></script><!--更换页面图标 begin--><link rel = "Shortcut Icon" href="/ndaservplat/Apps/sme/Public/img/sst/favicon.ico"><!--更换页面图标 end--><link href="/ndaservplat/Apps/sme/Public/css/aliceui/aliceui-local.css" rel="stylesheet"><link href="/ndaservplat/Apps/sme/Public/css/icons/iconfont.css" rel="stylesheet"><link href="/ndaservplat/Apps/sme/Public/css/arale/dialog.css" rel="stylesheet"><link href="/ndaservplat/Apps/sme/Public/css/reset-alice.css" rel="stylesheet"><!-- css生产模式 --><link href="/ndaservplat/Apps/sme/Public/css/modules/epitomi.css?t=20170601" rel="stylesheet"><link href="/ndaservplat/Apps/sme/Public/css/modules/ui-widescreen.css" rel="stylesheet"><link href="/ndaservplat/Apps/sme/Public/css/style.css?t=20200527" rel="stylesheet"><link href="/ndaservplat/Apps/sme/Public/css/short.css" rel="stylesheet"><link href="/ndaservplat/Apps/psp/Tpl/Home/sst/Public/css/style.css?t=20200527" rel="stylesheet"><!-- HTML5 and CSS3 for IE6-8 support of HTML5 and CSS3 elements --><!--[if lt IE 9]><script src="/ndaservplat/Apps/kernel/Public/js/html5shiv.js"></script><![endif]--><!-- 全局js begin --><script src="/ndaservplat/Apps/kernel/Public/js/jquery/jquery.min.js"></script><script src="/ndaservplat/Apps/kernel/Public/js/sea-modules/layer/2.2/layer.js"></script><script src="/ndaservplat/Apps/kernel/Public/js/ejs/ejs.min.js"></script><script src="/ndaservplat/Apps/kernel/Public/js/ejs/ejs.native.min.js"></script><script src="/ndaservplat/Apps/kernel/Public/js/servlog.js"></script><script>    var u = navigator.userAgent
+    var EpointEJS = u.indexOf('EpointEJS') > -1;
+    if (EpointEJS) {
+        ejs.config({
+            jsApiList: [{
+                'ui': ejs.os.android ? 'com.epoint.ejs.api.UIApi' : 'EJSUIApi', // 必传  
+                'commonApi': ejs.os.android ? 'com.epoint.workarea.api.CustomEjsApi' : 'SZEJSApi',
+            }]
+        });
+        ejs.error(function(error) {
+            ejs.ui.alert("错误提示:" + JSON.stringify(error));
+        });
+    }
+    // 默认添加埋点， 是否保存在ndaesp控制
+    serv_log && serv_log.report('show');
+</script><!-- 全局js end --><script type="text/javascript">//用于腾讯网站速度监控
+var _speedMark = new Date(); 
+</script><script src="/ndaservplat/Apps/kernel/Public/js/servlog.js"></script><!-- 引入页面header部分 end --><!-- 引入该页面所用的样式文件 begin --><!-- <link href="/ndaservplat/Apps/psp/Tpl/Home/sst/Public/css/index.css" rel="stylesheet"> --><!-- 引入该页面所用的样式文件 end --><script>		var ROOT= '/ndaservplat/Apps/psp';
+		//加载
+		$(function(){
+			//下载填报模板弹出窗口
+			seajs.use(['arale/dialog/1.3.1/dialog'], function(Dialog) {
+				dialog =  new Dialog({
+					trigger: "#btn",
+					width: '700px',
+					height: '240px',
+					effect: 'fade',
+					content: "/ndaservplat/Apps/psp/index.php?s=/PolicySearch/contribution"
+				});
+			});
+
+		});
+	</script><!-- <script type="text/javascript" src="/ndaservplat/Apps/psp/Tpl/Home/sst/Public/js/general.js"></script> --><!-- 加入页面需要调用的风格或者js脚本 --><style type="text/css">	    .ui-uploader-form .ui-uploader-form-a{
+			white-space: nowrap;
+			overflow: hidden;
+			text-overflow: ellipsis;
+			width: 100% !important;
+		}
+		.ui-skin {
+			background-image: url('/ndaservplat/Apps/psp/Tpl/Home/sst/Public/img/policy/policy-bg.jpg');
+		}
+		/*详情蓝色框内部内容*/
+		.ui-box-conten-mainword{
+			padding:10px 15px;
+			margin:0 10px 30px;
+			background: #ebf1ff;
+			color: #4b5f7a;
+			border: 1px solid #95a9e3;
+			font-size: 14px;
+			/*height: 140px;*/
+			/*width: 650px;*/
+		}
+		.ui-box-conten-mainword span{
+			width: 48%;
+			display: block;
+		}
+		/*政策主题词*/
+		.ui-box-conten-theme{
+			margin-bottom: 10px;
+		}
+		.ui-box-conten-theme span{
+			border: #2b8fff 1px solid;
+			border-radius: 13px;
+			color: #2b8fff;
+			margin-right: 5px;
+			text-align: center;
+			padding: 2px 10px;
+			display: inline-block;
+			height: 20px;
+			line-height: 20px;
+			text-indent: 0;
+			min-width: 40px;
+		}
+		/*****重置box详情样式 begin*****/
+		.ui-box-article-detail .ui-box-head-title{
+			font-weight: normal;
+		}
+		/*全屏下的文章内容*/
+		.ui-grid-25 .ui-box-article-detail{
+			padding-top: 0;
+			margin-top: 0px;
+		}
+		.ui-grid-18 .ui-box-article-detail{
+			padding-top: 0;
+		}
+		/*****重置box详情样式 end*****/
+
+		/*重置导航*/
+		.ui-grid-25  .ui-panel-nav{
+			width: 1030px;
+			margin-left: -90px;
+		}
+		.ui-panel-nav .title{
+			display: inline-block;
+			margin-top: 17px;
+			padding-left: 8px;
+			height: 50px;
+			line-height: 50px;
+			padding-left: 8px;
+			border-left: 4px solid #2b8fff;
+			color: #666;
+			font-size: 14px;
+			height: 14px;
+			line-height: 14px;
+		}
+		.ui-panel-nav span{
+			border: none;
+			padding: 0;
+			margin: 0;
+		}
+		.ui-panel-nav .ml5.mr5{
+			margin-left: 5px;
+			margin-right: 5px;
+		}
+		/*右侧列表超出隐藏*/
+		.ui-list-policy,
+		.ui-list-notice{
+			overflow: hidden;
+			padding-top: 10px;
+			padding-bottom: 0px;
+		}
+		.ui-box-hot .ui-box-content{
+			padding-bottom: 0px;
+		}
+		.box-hot-more-btn{
+			border: 1px solid #2b8fff;
+			color: #2b8fff;
+		}
+		.ui-list-main .ui-list-item:hover h3,
+		.ui-list-main .ui-list-item:hover a,
+		.ui-list-notice .ui-list-item:hover h3,
+		.ui-list-notice .ui-list-item:hover a{
+			color: #2b8fff !important;
+			text-decoration: none;
+		}
+		/*右侧更换颜色*/
+		.ui-box-head_border .ui-box-head-title{
+			color:#2b8fff;
+			border-color:#2b8fff;
+		}
+
+		.right-head {
+			font-size: 16px;
+			margin-bottom: 25px;
+			margin-top: 35px;
+			color: #999;
+		}
+
+		.right-head-title {
+			text-align: center;
+			color: #3094F2;
+			line-height: 60px;
+			width: 300px;
+			height: 60px;
+			margin-bottom: 15px;
+			background: url(/ndaservplat/Apps/psp/Tpl/Home/sst/Public/img/notice/detail-right-head.png) no-repeat center;
+		}
+
+		.ui-box-title_left_border .ui-box-head-title {
+			font-size: 14px;
+			color: black;
+			font-weight: bold;
+			padding-left: 10px;
+			position: relative;
+			margin-bottom: 10px;
+		}
+
+		.ui-box-title_left_border .ui-box-head-title:before {
+			content: '';
+			position: absolute;
+			left: 0;
+			top: 0;
+			bottom: 0;
+			width: 5px;
+			background-color: #3094F2;
+		}
+
+		.ui-list-title .list-item.icon-square:before {
+			content: '';
+			position: absolute;
+			left: 0;
+			top: 12px;
+			width: 4px;
+			height: 4px;
+			background-color: #3094F2;
+		}
+
+		.btn-style-title {
+			display: inline-block;
+			background: #3094F2;
+			color: #fff;
+			padding: 4px 12px;
+			font-size: 14px;
+			margin-bottom: 10px;
+		}
+		.Qrcode{
+			z-index: 999999;
+			position: fixed;
+			margin-top: 320px;
+			margin-left: -68px;
+		}
+		.Qrcode div img{
+			width: 100%;
+		}
+		.Qrcode div{
+			width: 100px;
+			padding: 5px;
+			box-sizing: border-box;
+			background: #fff;
+			box-shadow: 0 2px 20px 0px rgba(115,136,184,0.4);
+			padding-bottom: 0;
+		}
+
+	</style></head><script type="text/javascript">
+                // 文件超过尺寸，请上传小于
+                var lang_Error_MaxSize       =       "文件超过尺寸，请上传小于";
+
+                // M的文件
+                var lang_Error_MaxSize__2    =       "M的文件";
+
+                // 文件格式错误，请您上传
+                var lang_Error_Ext           =       "文件格式错误，请您上传";
+
+                // 格式的文件
+                var lang_Error_Ext__2        =       "格式的文件";
+
+                // 文件名获取失败
+                var lang_Error_FileError     =       "文件名获取失败";
+
+                // 文件上传失败！原因：
+                var lang_Error_upload        =       "文件上传失败！原因：";
+
+                // 文件上传失败，您暂时无法操作
+                var lang_Error_Inoperable    =       "文件上传失败，您暂时无法操作";
+
+                // 对不起，您上传的附件版本不正确，请使用低版本的Excel编辑，并另存为.xls格式重新上传！谢谢合作！
+                var lang_Error_excel         =       "对不起，您上传的附件版本不正确，请使用低版本的Excel编辑，并另存为.xls格式重新上传！谢谢合作！";
+
+                // 文件上传成功！
+                var lang_Success_upload      =       "文件上传成功！";
+
+                // 文件删除失败！
+                var lang_DEL_error           =       "文件删除失败！";
+
+                // 文件删除失败，您暂时无法操作该申报单
+                var lang_DEL_error_2         =       "文件删除失败，您暂时无法操作该申报单";
+
+                // 文件删除成功！
+                var lang_DEL_success         =       "文件删除成功！";
+
+                // 您确认删除该附件？
+                var lang_Remind_DEL          =       "您确认删除该附件？";
+                
+                // 文件删除后不可恢复，您确认删除该附件？
+                var lang_Remind_DEL_2        =       "文件删除后不可恢复，您确认删除该附件？";
+
+            </script><script type="text/javascript" src="/ndaservplat/Apps/kernel/Public/js/upload/upload.js?t=20220118"></script><link rel="stylesheet" href="/ndaservplat/Apps/kernel/Public/css/upload/upload.css"/><link rel="stylesheet" href="/ndaservplat/Apps/kernel/Public/js/kindeditor/4.1.11/themes/default/default.css"/><link rel="stylesheet" href="/ndaservplat/Apps/kernel/Public/js/kindeditor/4.1.11/plugins/code/prettify.css"/><script charset="utf-8" src="/ndaservplat/Apps/kernel/Public/js/kindeditor/4.1.11/kindeditor.js?t=1795344755"></script><script charset="utf-8" src="/ndaservplat/Apps/kernel/Public/js/kindeditor/4.1.11/lang/zh-CN.js"></script><link rel="stylesheet" type="text/css" href="/ndaservplat/Apps/kernel/Public/css/dform.css" /><body><!-- 页面整体的背景图 begin --><!-- end --><!-- 页面顶部 logo & 菜单 begin  --><style>    .top-wrapper .ui-grid-11 {
+        width: 460px;
+        margin-bottom: 0;
+    }
+    .top-wrapper .ui-grid-9 {
+        width: 400px;
+        margin-bottom: 0;
+    }
+    .top-wrapper .ui-grid-5 {
+        margin-bottom: 0;
+    }
+    .top_menu_back {
+        margin-top: 0 !important;
+    }
+    .tab_menu_container {
+        margin-top: 0 !important;
+    }
+</style><div id="esppTopContainer"></div><!-- 顶栏 end --><script type="text/javascript">$(function(){
+	var data={
+		pagetype:'esppIndex'
+	};
+
+	
+	$.ajax({
+    url: '../../../ndaesp/apps/espp/app/index.php?s=/osss/publicpageserv.basepageframe/showTopMenu',
+	data:data,
+	async: false,
+    success: function (result) {
+		$("#esppTopContainer").html(result);
+    },
+    error: function () {}
+  })
+
+	
+})
+
+</script><!-- 页面顶部 logo & 菜单 end  --><!--<div style="width: 1100px;margin:0 auto;"><div class="Qrcode" id="Qrcode"><img src="/ndaservplat/Apps/psp/Tpl/Home/sst/Public/img/policy/j1.png" alt="" style="display:block;width: 100px;"><div><img src="Upload/qrcode.png"></div></div></div>--><!--页面主体内容 begin--><div class="main-wrapper"><style type="text/css">    /*导航条背景色*/
+    .top-wrapper.top-wrapper {
+        background:#fff;
+        height:60px;
+        line-height: 60px;
+    }
+    .top-wrapper.top-wrapper img{
+    vertical-align: middle;
+    }
+
+    /*顶部banner*/
+    .top-banner {
+        min-height: 200px;
+        background: url('/ndaservplat/Apps/psp/Tpl/Home/sst/Public/img/policy/zck-hdbg.jpg') no-repeat center;
+        background-size: cover;
+        position: relative;
+    }
+    .top-banner img{
+        margin-top: 70px;
+    }
+    /*顶部tab*/
+    .tab-wrapper {
+        height: 50px;
+        margin: auto;
+        overflow: visible;
+        width: 100%;
+        position: relative;
+        top: -367px;
+        margin-bottom: 10px;
+    }
+         .company-top-header .item {
+    font-size: 14px;
+    color: #d7e2ff;
+    display: inline-block;
+    float: right;
+    line-height: 60px;
+    margin: 0 8px;
+}
+
+    .tab-wrapper .tab-content {
+        margin: 0 auto;
+        width: 1150px;
+        overflow: hidden;
+    }
+    
+   .navarrow {
+        width: calc(100% / 9);
+        line-height: 50px;
+        text-align: center;
+    }
+
+    .tab-wrapper .tab-content .tab-item {
+        text-align: center;
+        font-size: 16px;
+        color: #fff;
+        line-height: 48px;
+        vertical-align: middle;
+        cursor: pointer;
+        box-sizing: border-box;
+        transition: all 0.3s;
+        border: none;
+        background: rgba(255,255,255,0.2);
+        width: 32%;
+        margin-right: 2%;
+    }
+
+    .tab-wrapper .tab-content a:last-child .tab-item{
+        margin-right: 0;
+    }
+
+    .tab-wrapper .tab-content .tab-item>a {
+        color: inherit;
+    }
+
+    .layui-layout-admin .layui-header {
+        height: 60px !important;
+    }
+
+
+    .tab-wrapper .tab-content .tab-item:hover,
+    .tab-wrapper .tab-content .tab-item.active {
+        background-color: #2b8fff;
+        color: #fff;
+    }
+
+
+    .tab-wrapper .tab-content .ver-line {
+        width: 0;
+        height: 30px;
+        margin-top: 10px;
+        border-left: 1px solid #615F6F;
+        border-right: 1px solid #2B3041;
+    }
+    .main-wrapper{
+        background: #f2f2f2;
+        margin-bottom: 0;
+        padding-bottom: 25px;
+    }
+
+
+    .newwrapper{
+        background: #fff;
+        padding: 34px;
+        box-sizing: border-box;
+    }
+
+    .newwrapperPreview{
+        background: #fff;
+        padding: 20px;
+        box-sizing: border-box;
+        box-shadow: 0 10px 20px 0px rgba(135,168,206,0.1);
+    }
+
+
+    .newwrapperPreview .ui-grid-row{
+        margin-right: 0;
+    }
+
+    .newwrapperPreview .ui-grid-25 {
+        width:100%;
+        margin: 0;
+    }
+
+    .newwrapperPreview .ui-box-policy.ui-box, .ui-box-policy.ui-box .ui-box-container, .ui-box-policy.ui-box .ui-box-content{
+        width: 100%;
+    }
+
+    .newwrapperPreview .ui-list-img_main.main{
+        margin: 0;
+    }
+
+    .newwrapperPreview .ui-box-main {
+        width:100%;
+    }
+
+    .newwrapperPreview .ui-box-main .box-main-content-rigth {
+        width: 798px;
+    }
+    .newwrapperPreview .ui-pannel-head {
+        width: 96%;
+    }
+    .newwrapperPreview .ui-box-main .ui-list-project .ui-list-item{
+        width: 177px;
+    }
+
+    .newwrapperPreview .nav-container-left{
+        height: auto;
+    }
+
+    .newwrapperPreview .nav-container-right {
+        min-height: 491px;
+    }
+    .newwrapper .ui-grid-row{
+        margin-right: 0;
+    }
+
+    .newwrapper .ui-grid-25 {
+        width:100%;
+    }
+
+    .newwrapper .ui-box-policy.ui-box, .ui-box-policy.ui-box .ui-box-container, .ui-box-policy.ui-box .ui-box-content{
+        width: 100%;
+    }
+
+    .newwrapper .ui-list-img_main.main{
+        margin: 0;
+    }
+
+    .graphicdetailwrapper .ui-grid-row{
+        margin-right: 0;
+    }
+
+    .graphicdetailwrapper .ui-panel-nav{
+        margin-top: 0;
+    }
+
+    /*政策一览*/
+
+    .previewSearch_top{
+        width: 1100px;
+        margin: auto;
+        background: #fff;
+        margin-bottom: 20px;
+        box-shadow: 0 10px 20px 0px rgba(135,168,206,0.1);
+        height: 60px;
+        overflow: hidden;
+    }
+    .previewSearch_top span{
+        float: left;
+        line-height: 60px;
+        margin-left: 50px;
+        font-size: 18px;
+        color: #444;
+    }
+
+    .previewSearch_top .previewSearch_topinput{
+        float: left;
+        width: 354px;
+        height: 40px;
+        background: #f8f8f8;
+        overflow: hidden;
+        margin-top: 11px;
+        margin-left: 5px;
+
+    }
+    .previewSearch_top .previewSearch_topinput input{
+        float: left;
+        width: 310px;
+        height: 40px;
+        border: 0;
+        padding-left: 16px;
+        box-sizing: border-box;
+        background: none;
+    }
+    .previewSearch_top .previewSearch_topinput img{
+        float: left;
+        cursor: pointer;
+    }
+
+    .previewSearch_top .previewSearch_topbutton{
+        float: right;
+        width: 150px;
+        line-height: 42px;
+        background: #7390D9;
+        border-radius: 3px;
+        font-size: 16px;
+        color: #fff;
+        font-weight: 700;
+        text-align: center;
+        margin-right: 10px;
+        margin-top: 10px;
+        cursor: pointer;
+    }
+
+    .previewSearch_top .previewSearch_topbutton img{
+        position: relative;
+        top: 7px;
+        margin-right: 9px;
+    }
+
+    .ui-panel-nav{
+        position: relative;
+        z-index: 10;
+        width: 100%;
+    }
+    .ui-panel-nav a{
+        color: #666;
+    }
+
+    .ui-box-main .ui-list-preview{
+        margin: 0;
+    }
+    /*==============page 分页 end================*/
+    /* .ui-paging-article {
+        color: #eee;
+    } */
+
+    .ui-paging-article .ui-paging-prev,
+    .ui-paging-article .ui-paging-next,
+    .ui-paging-article .ui-paging-goto,
+    .ui-paging-article .ui-paging-goto .ui-paging-ellipsis,
+    .ui-paging-article .ui-paging-ellipse,
+    .ui-paging-article input[name="some_name"] {
+        color: #a72929;
+    }
+
+    .ui-paging-article .ui-paging-goto:hover,
+    .ui-paging a.ui-paging-current,
+    .ui-paging a.ui-paging-go,
+    .ui-paging a.ui-paging-item:hover,
+    a.ui-paging-prev:hover,
+    a.ui-paging-next:hover,
+    .ui-paging-article .ui-paging-ellipse:hover {
+        border: 1px solid #c02632;
+        color: #FFF;
+        background: #c02632;
+        background-color: #c02632 \9;
+    }
+    .top-banner img {
+        margin-left: 50%;
+        transform: translateX(-50%);
+        margin-top: 70px;
+        
+    }
+    .zkcnavtop{
+        font-size:  36px;
+        font-weight:  700;
+        color:  #fff;
+        text-align:  center;
+        line-height:  100%;
+        position:  absolute;
+        top: 50%;
+        width:  100%;
+        margin-top:  -27px;
+    }
+    .zkcnavtop span{display:  block;width:  42px;height:  3px;background:  #fff;margin:  0 auto;margin-top:  15px;}
+
+</style><!--顶部banner begin--><div class="top-banner"><div class="zkcnavtop">        政策库
+        <span></span></div></div><!--顶部banner end--><!--顶部tab begin--><div class="wrapper" style="margin-top: 30px; width: 1150px;"><div class="ui-grid-row" style="margin-right: 0px;"><!-- <div class="ui-grid-18"> --><div class="ui-panel ui-panel-nav" style="margin-left:0px;width:auto;margin-bottom:0px;"><span class="fl title" style="margin-left:10px;">政策详情</span></div><div class="ui-box ui-box-article-detail box-shadow-normal"><div class="ui-grid-18"><div class='ui-box-detail_easy' style="padding-top:25px;"><!--头部 begin--><div class="ui-box-head"><h3 class="ui-box-head-title ">江苏省脑机接口产业创新发展行动方案</h3></div><!--头部 end--><!--内容 begin--><div class="ui-box-container"><div class="c_gray f16 ta_c">苏工信数据〔2026〕69号</div><div class="box-content-tags"><span class="ui-img ui-img-date">2026-03-19 10:53</span><!--页面分享 start--><!--页面分享end--></div><div class="ui-box-content"><!--政策主题词 begin--><div class="ui-box-conten-theme f16 ta_c"><a href="/ndaservplat/Apps/sme/index.php?s=/Home/LabelSpace/index/label/%E4%BA%A7%E4%B8%9A%E5%88%9B%E6%96%B0/type/librarypolicy" target="_blank"><span class="f14">产业创新</span></a></div><!--政策主题词 end--><!--相关政策 begin--><div class="ui-box-conten-mainword clear-float"><span class="fl">级别：江苏省级</span><span class="fr">状态：
+											有效</span><div class="clear"></div><div>分类：产业扶持政策,其他</div><!-- <span>解释单位:江苏省工业和信息化厅</span> --><div>支持方式：其他</div><!-- <span>文件来源：</span> --><div>支持产业：机器人与智能制造,信息技术应用创新,其他</div><!-- <span>文件号：苏工信数据〔2026〕69号</span> --><!-- <span>截止日期：1899</span>	 --><div>发文单位：江苏省工业和信息化厅江苏省发展和改革委员会江苏省教育厅江苏省科学技术厅江苏省卫生健康委员会江苏省国资委江苏省数据局江苏省知识产权局江苏省药品监督管理局</div></div><!--相关政策 end--><div style="padding: 0 10px;"><p>
+	各设区市工业和信息化局、发展改革委、教育局、科技局、卫生健康委、国资委、数据局、知识产权局，省药监局各检查分局：
+</p>
+<p>
+	&nbsp; &nbsp; &nbsp; &nbsp;为落实工业和信息化部等七部门《关于推动脑机接口产业创新发展的实施意见》，推动脑机接口产业高质量发展，经认真研究，制定了《江苏省脑机接口产业创新发展行动方案》，现印发给你们，请结合实际，认真贯彻落实。
+</p>
+<p>
+	<br />
+</p>
+<p>
+	&nbsp; &nbsp; &nbsp; &nbsp;附件：江苏省脑机接口产业创新发展行动方案
+</p>
+<p>
+	<br />
+</p>
+<p style="text-align:right;">
+	江苏省工业和信息化厅
+</p>
+<p style="text-align:right;">
+	江苏省发展和改革委员会
+</p>
+<p style="text-align:right;">
+	江苏省教育厅
+</p>
+<p style="text-align:right;">
+	江苏省科学技术厅
+</p>
+<p style="text-align:right;">
+	江苏省卫生健康委员会
+</p>
+<p style="text-align:right;">
+	江苏省国资委
+</p>
+<p style="text-align:right;">
+	江苏省数据局
+</p>
+<p style="text-align:right;">
+	江苏省知识产权局
+</p>
+<p style="text-align:right;">
+	江苏省药品监督管理局
+</p>
+<p style="text-align:right;">
+	2026年3月9日
+</p>
+<p>
+	<br />
+</p>
+<p style="text-align:center;">
+	江苏省脑机接口产业创新发展行动方案 &nbsp; &nbsp; &nbsp; &nbsp;
+</p>
+<p>
+	&nbsp; &nbsp; &nbsp; 为落实工信部等七部门《关于推动脑机接口产业创新发展的实施意见》（工信部联科〔2025〕164号），前瞻布局未来产业，打造新的经济增长点，抢抓脑机接口产业发展机遇，大力推动关键技术突破、整机产品打造、应用场景开放，加速产业集聚发展，加快形成新质生产力，高水平赋能新型工业化，有力支撑现代化产业体系建设，制定本行动方案。
+</p>
+<p>
+	&nbsp; &nbsp; &nbsp; &nbsp;一、总体目标
+</p>
+<p>
+	&nbsp; &nbsp; &nbsp; &nbsp;到2027年，在电极、芯片、算法等方面取得新突破，脑机接口感知、调控、交互等技术实现融合发展。推动一批脑机接口相关医疗器械完成注册审批，认定一批脑机接口创新产品，在工业制造、医疗康养、生活消费等领域加快应用。加快推动产业集聚发展，建设不少于2个省级脑机接口产业集聚区。
+</p>
+<p>
+	&nbsp; &nbsp; &nbsp; &nbsp;到2030年，产业发展体系初步完善，打造2-3家具有国内外影响力的领军企业，培育一批专精特新中小企业，形成涵盖基础材料、核心部件、整机产品、应用服务等较完整的产业生态，产业综合竞争力位居全国前列，积极争创国家未来产业先导区。
+</p>
+<p>
+	&nbsp; &nbsp; &nbsp; &nbsp;二、主要任务
+</p>
+<p>
+	&nbsp; &nbsp; &nbsp; &nbsp;（一）实施产业创新共建行动
+</p>
+<p>
+	&nbsp; &nbsp; &nbsp; &nbsp;1.强化科技供给。发挥省内高校、科研院所、医疗机构等科研资源优势，围绕脑认知原理解析、重大脑疾病发病机理与干预、类脑智能计算、新模态脑机交互等脑科学与类脑智能前沿领域开展研究，支持有条件的高校设立脑机接口学院。发挥全国及省重点实验室，部、省脑机接口实验室等科研平台引领作用，推动脑科学、生命科学、信息科学等跨学科交叉融合。支持脑机接口方向省基础研究计划、前沿技术研发计划、科技重大专项等省级科技计划项目。到2030年，实施不少于15项科技计划项目。（省科技厅、省工业和信息化厅、省教育厅、省卫生健康委按职责分工负责）
+</p>
+<p>
+	&nbsp; &nbsp; &nbsp; &nbsp;2.建设创新平台。推动以企业为主体的创新平台建设，支持龙头企业牵头，与高校、科研院所、医疗机构联合共建脑机接口企业研究中心、研究院，培育脑机接口领域省级制造业创新中心。推进江苏脑机接口研究院、南京大学脑机接口研究院等高水平研发机构与人工智能、新材料、集成电路等领域企业跨界协作，加快形成脑电大模型、高性能电极、多模态信号处理系统等联合创新成果。到2030年，布局建设10家左右省级企业技术中心、产业技术工程化中心、技术创新中心等创新平台。（省工业和信息化厅、省发展改革委、省教育厅、省科技厅、省卫生健康委按职责分工负责）
+</p>
+<p>
+	&nbsp; &nbsp; &nbsp; &nbsp;3.开展技术攻关。支持企业联合高校、科研院所、医疗机构等组建创新联合体，积极承担技术攻关项目，加快电极材料、脑机芯片、基础软件等关键技术突破和重点产品研发，提升脑机电极生物兼容性、脑机芯片能耗比、脑电数据采集带宽、脑信号编解码算法准确率等。围绕关键技术方向开展专利导航分析，建设产业专题专利数据库。编制产业链短板技术清单，组织开展“补短板”技术攻关、产业链协同攻关等产业创新项目。到2030年，实施不少于15项关键技术攻关任务。（省工业和信息化厅、省发展改革委、省教育厅、省科技厅、省卫生健康委、省知识产权局按职责分工负责）
+</p>
+<p>
+	&nbsp; &nbsp; &nbsp; &nbsp;4.打造高性能产品。加强脑机接口传感器、芯片、电池等核心硬件与软件系统的集成适配，推动脑机接口产品向智能化、轻量化、高速率、低功耗等方向发展。在工业制造领域，研发可穿戴脑状态监测设备、脑控装备与机器人、安全预警系统；在医疗康养领域，研发植入式神经调控设备、微创介入式脑机系统等脑疾病诊疗设备，以及脑卒中、渐冻症等专用康复训练设备；在生活消费领域，开发睡眠监测干预、注意力训练、脑控智能家居等消费级产品。定期遴选一批技术先进、成效显著、可复制推广的典型案例，择优推荐参评国家典型案例。到2030年，认定不少于30个脑机接口“三首两新”产品。（省工业和信息化厅、省发展改革委、省科技厅、省卫生健康委按职责分工负责）
+</p>
+<p>
+	&nbsp; &nbsp; &nbsp; &nbsp;（二）实施应用场景开放培育行动
+</p>
+<p>
+	&nbsp; &nbsp; &nbsp; &nbsp;5.开放工业制造应用场景。面向安全管理及深海、深坑作业等场景，组织危险品、核能、矿山、电力等重点行业企业先试先用。在研发设计、生产制造、运维管理等环节，引导企业探索依托脑机接口的工业装备和机器人控制方案、人机交互模式等创新应用，加快工业领域脑机产品创新与迭代。到2030年，征集发布一批“脑机接口+制造”应用场景清单。（省工业和信息化厅、省发展改革委、省科技厅、省国资委按职责分工负责）
+</p>
+<p>
+	&nbsp; &nbsp; &nbsp; &nbsp;6.建设医疗康养应用场景。推动省内三甲医院建设脑机接口临床试验场景，鼓励开展脑机接口植入相关临床研究，支持符合条件的开展相应临床诊疗服务。引导重点医疗机构向企业、高校、科研院所开放临床场景，布局设立专业脑机接口研究型病房，满足产品研发、数据采集、临床试验等需求。加强相关产品医疗器械注册前置指导，支持优先进入特别审查程序，推动符合条件的产品纳入创新药械产品目录。引导社区医院、残疾人组织等单位，加快在脑疾病早筛、预测诊断、助老助残等场景推广应用。到2030年，推动不少于20款脑机接口产品通过医疗器械注册审批。（省卫生健康委、省科技厅、省工业和信息化厅、省药监局按职责分工负责）
+</p>
+<p>
+	&nbsp; &nbsp; &nbsp; &nbsp;7.培育生活消费应用场景。鼓励企业加快脑机接口与智能物联、虚拟现实、具身智能等技术融合，创新贴额式、耳机式、耳贴式、发卡式等非侵入式脑机接口产品形态。整合脑电信号、脑红外光、肌电信号等多模态数据，开发智能化、轻量化、可穿戴产品和创新应用服务方案，加快在康养保健、交通安全、教育培训、体育训练、文娱游戏、智能家居等领域的应用探索和场景培育。支持有条件的地区建设产品体验和展示中心，结合科普宣传、健康普查等公益活动，加强脑机接口创新产品体验推广力度。到2030年，培育不少于30个“脑机接口+消费”典型应用场景。（省发展改革委、省教育厅、省科技厅、省工业和信息化厅、省卫生健康委、省数据局按职责分工负责）
+</p>
+<p>
+	&nbsp; &nbsp; &nbsp; &nbsp;（三）实施产业主体壮大行动
+</p>
+<p>
+	&nbsp; &nbsp; &nbsp; &nbsp;8.打造领军企业。实施“筑峰强链”重点企业培育计划，支持整机头部企业打造开放创新平台，开展协同研发和供应链合作，整合集聚创新资源，推动产业链上下游融通发展，加快成长为具备生态引领力的链主企业，提升全产业链竞争力。引导高新技术企业、科技型中小企业加大技术研究投入，与高校、科研院所、医疗机构等深度合作，积极开展关键共性技术、前沿引领技术研发，加快成长为科技领军企业，提升产业链创新水平。（省工业和信息化厅、省发展改革委、省科技厅、省卫生健康委按职责分工负责）
+</p>
+<p>
+	&nbsp; &nbsp; &nbsp; &nbsp;9.培育专精特新企业。围绕柔性电极、脑机芯片、软件系统等关键软硬件领域，构建专精特新企业梯度培育体系，重点扶持创新能力强、专注细分市场、成长性好的中小企业。引导高校、科研院所等机构面向企业开放实验环境，加强人才、技术交流共享，加快技术突破与工艺升级，培育一批“小巨人”企业、制造业单项冠军企业和“独角兽”“瞪羚”企业。（省工业和信息化厅、省教育厅、省科技厅按职责分工负责）
+</p>
+<p>
+	&nbsp; &nbsp; &nbsp; &nbsp;10.构筑产业集聚区。鼓励有条件的园区建设脑机接口领域孵化器、加速器，加强创新人才、创业团队引育，加强对脑机接口关键元器件、整机产品的前瞻布局。支持南京、苏州等产业基础较好的地区，开展省级脑机接口方向未来产业先行集聚发展试点，打造脑机接口产业园区，争创国家未来产业先导区。（省发展改革委、省科技厅、省工业和信息化厅按职责分工负责）
+</p>
+<p>
+	&nbsp; &nbsp; &nbsp; &nbsp;（四）实施产业支撑提升行动
+</p>
+<p>
+	&nbsp; &nbsp; &nbsp; &nbsp;11.健全公共服务平台。支持优势企业联合科研院所、医疗机构、用户单位、产业园区等，多方共建脑机接口概念验证中心、检测检验平台、制造业中试平台、数据采集中心，重点建设“江苏省脑机接口共性创新和产业服务平台”，构建不少于2万例的标准试验、患者样本高质量数据集，提供原型制造、性能测试、二次开发、中试熟化、数据流通等基础服务。到2030年，建设3-5家脑机接口领域公共服务平台。（省发展改革委、省科技厅、省工业和信息化厅、省卫生健康委、省数据局按职责分工负责）
+</p>
+<p>
+	&nbsp; &nbsp; &nbsp; &nbsp;12.推动安全治理。发挥省医学伦理专家委员会作用，构建脑机接口伦理审查专家复核、社会监督机制，保障脑机接口研究合法合规、健康有序。建立“安全审查+分类分级”数据管理模式，规范脑信号数据采集、应用、传输等环节，提升用户隐私和生物信息安全防护能力。强化标准引领，推动省级脑机接口标准化技术委员会建设，加快符合产业发展需求的重点标准研制。（省卫生健康委、省科技厅、省工业和信息化厅、省数据局按职责分工负责）
+</p>
+<p>
+	&nbsp; &nbsp; &nbsp; &nbsp;13.优化人才培养。支持重点企业依托国家和省级人才项目，加快引育高层次急需紧缺人才。鼓励龙头企业牵头组建人才攻关联合体，集聚行业领军人才和高水平创新团队。引导企业联合高校、科研院所、医疗机构等，共同培养跨学科的复合型工程型人才，增强高水平人才供给。鼓励省内相关高校开设脑机接口领域课程或专业，加强相关学科专业人才培养，布局建设实习实训基地。（省工业和信息化厅、省发展改革委、省教育厅、省科技厅、省卫生健康委按职责分工负责）
+</p>
+<p>
+	&nbsp; &nbsp; &nbsp; &nbsp;14.强化金融支持。发挥省战略性新兴产业母基金引导作用，支持相关产业专项基金及子基金投向应用场景广阔、成长性强的脑机接口项目。引导有条件的地区设立脑机接口产业投资基金，吸引社会资本参与，助力种子期、初创期企业发展壮大。依托省科技金融综合服务平台，汇聚“苏科贷”“专精特新贷”等政银合作信贷产品，鼓励金融机构开发服务脑机接口产业的特色金融产品，提供涵盖“股债贷保担”的一站式综合科技金融服务。（省委金融办、省发展改革委、省财政厅、人民银行江苏省分行、江苏金融监管局、江苏证监局按职责分工负责）
+</p>
+<p>
+	&nbsp; &nbsp; &nbsp; &nbsp;三、组织实施
+</p>
+<p>
+	&nbsp; &nbsp; &nbsp; &nbsp;省各有关部门按照职责分工完善相关工作举措。各地要紧密结合实际，发挥特色优势，找准重点方向，因地制宜培育企业，形成省市联动、部门协同的一体化工作格局。整合行业资源，组建省级脑机接口产业联盟等行业促进机构，加强行业自律与规范发展。深化产业交流合作，支持举办脑机接口领域学术论坛、行业展会、供需对接、创新创业比赛、产业发展大会等活动，加大优秀产品和解决方案推广，推动脑机接口产业创新发展。
+</p></div><!-- 附件信息 begin --><!-- 附件信息 end --><!-- 附件  begin --><!-- <div class="box-content-attachment"></div> --><!-- 附件  end --></div></div><!--内容 end--></div></div><!--右边begin--><div class="ui-grid-7"><div class="right-head"><div class="right-head-title"><span style="color: #2e3d67;font-weight: bold;font-size: 16px;">延伸阅读</span></div><div>							根据标签自动聚合以下内容
+						</div></div><div class="clear"></div><!-- 相关通知 begin --><!-- 相关通知 end --><!-- 相关公示 begin --><!-- 相关公示 end --><!-- 相关活动 begin --><!-- 相关活动 begin --><!-- 相关政策原文 begin --><div class="ui-box-title_left_border pt20" id="retheme"><div class="ui-box-head"><h3 class="ui-box-head-title" style="font-size:14px;float: none;">				相关政策原文
+			</h3></div><div class="ui-box-container"><div class="ui-box-content"><ul class="ui-list-title"><li class="list-item icon-square"><p><a target="_blank" title="苏州市激发产业创新活力专项行动方案" href="/ndaservplat/Apps/psp/index.php?s=/Home/PolicySearch/policydetail/id/113302/query_value1/zone/orderway/orderway/i/3"><span class="title" style="width:270px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">苏州市激发产业创新活力专项行动方案</span></a><p><span class="date">2026-06-15</span></li><li class="list-item icon-square"><p><a target="_blank" title="工业和信息化部等九部门关于印发《推动物联网产业创新发展行动方案（2026—2028年）》的通知" href="/ndaservplat/Apps/psp/index.php?s=/Home/PolicySearch/policydetail/id/113218/query_value1/zone/orderway/orderway/i/3"><span class="title" style="width:270px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">工业和信息化部等九部门关于印发《推动物联网产业创新发展行动方案（2026—2028年）》的通知</span></a><p><span class="date">2026-04-01</span></li><li class="list-item icon-square"><p><a target="_blank" title="关于推动生物医药与消费医疗产业创新集群高质量发展的实施细则" href="/ndaservplat/Apps/psp/index.php?s=/Home/PolicySearch/policydetail/id/113148/query_value1/zone/orderway/orderway/i/3"><span class="title" style="width:270px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">关于推动生物医药与消费医疗产业创新集群高质量发展的实施细则</span></a><p><span class="date">2026-01-07</span></li><li class="list-item icon-square"><p><a target="_blank" title="关于支持全国高校区域技术转移转化中心（江苏苏州）建设的若干政策" href="/ndaservplat/Apps/psp/index.php?s=/Home/PolicySearch/policydetail/id/113063/query_value1/zone/orderway/orderway/i/3"><span class="title" style="width:270px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">关于支持全国高校区域技术转移转化中心（江苏苏州）建设的若干政策</span></a><p><span class="date">2025-06-05</span></li><li class="list-item icon-square"><p><a target="_blank" title="西部地区鼓励类产业目录(2025年本)" href="/ndaservplat/Apps/psp/index.php?s=/Home/PolicySearch/policydetail/id/112761/query_value1/zone/orderway/orderway/i/3"><span class="title" style="width:270px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">西部地区鼓励类产业目录(2025年本)</span></a><p><span class="date">2024-11-30</span></li><li class="list-item icon-square"><p><a target="_blank" title="关于印发江苏省机器人产业创新发展行动方案的通知" href="/ndaservplat/Apps/psp/index.php?s=/Home/PolicySearch/policydetail/id/112348/query_value1/zone/orderway/orderway/i/3"><span class="title" style="width:270px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">关于印发江苏省机器人产业创新发展行动方案的通知</span></a><p><span class="date">2024-04-23</span></li><li class="list-item icon-square"><p><a target="_blank" title="苏州市低空经济高质量发展实施方案（2024～2026年）" href="/ndaservplat/Apps/psp/index.php?s=/Home/PolicySearch/policydetail/id/112254/query_value1/zone/orderway/orderway/i/3"><span class="title" style="width:270px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">苏州市低空经济高质量发展实施方案（2024～2026年）</span></a><p><span class="date">2024-02-22</span></li><li class="list-item icon-square"><p><a target="_blank" title="关于印发《制造业中试创新发展实施意见》的通知" href="/ndaservplat/Apps/psp/index.php?s=/Home/PolicySearch/policydetail/id/112209/query_value1/zone/orderway/orderway/i/3"><span class="title" style="width:270px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">关于印发《制造业中试创新发展实施意见》的通知</span></a><p><span class="date">2024-01-25</span></li><li class="list-item icon-square"><p><a target="_blank" title="关于印发昆山市创新联合体建设实施意见的通知" href="/ndaservplat/Apps/psp/index.php?s=/Home/PolicySearch/policydetail/id/112189/query_value1/zone/orderway/orderway/i/3"><span class="title" style="width:270px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">关于印发昆山市创新联合体建设实施意见的通知</span></a><p><span class="date">2024-01-11</span></li><li class="list-item icon-square"><p><a target="_blank" title="苏州市推进数字经济时代产业创新集群发展指导意见" href="/ndaservplat/Apps/psp/index.php?s=/Home/PolicySearch/policydetail/id/112043/query_value1/zone/orderway/orderway/i/3"><span class="title" style="width:270px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">苏州市推进数字经济时代产业创新集群发展指导意见</span></a><p><span class="date">2023-07-18</span></li></ul></div></div><div class="clear"></div></div><!-- 相关政策原文 begin --><!-- 相关政策图解 begin --><div class="ui-box-title_left_border pt20" id="retheme"><div class="ui-box-head"><h3 class="ui-box-head-title" style="font-size:14px; float: none;">				相关政策图解
+			</h3></div><div class="ui-box-container"><div class="ui-box-content"><ul class="ui-list-title"><li class="list-item icon-square"><p><a target="_blank" title="一图读懂 | 昆山《关于推动生物医药与消费医疗产业创新集群高质量发展的实施细则》" href="/ndaservplat/Apps/psp/index.php?s=/Home/PolicySearch/graphicPolicydetail/id/113149/query_value1/zone/orderway/orderway/i/7"><span class="title" style="width:270px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">一图读懂 | 昆山《关于推动生物医药与消费医疗产业创新集群高质量发展的实施细则》</span></a><p><span class="date">2026-01-07</span></li><li class="list-item icon-square"><p><a target="_blank" title="一图读懂丨关于加快推动科技创新和产业创新融合发展的若干政策措施" href="/ndaservplat/Apps/psp/index.php?s=/Home/PolicySearch/graphicPolicydetail/id/113098/query_value1/zone/orderway/orderway/i/7"><span class="title" style="width:270px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">一图读懂丨关于加快推动科技创新和产业创新融合发展的若干政策措施</span></a><p><span class="date">2025-10-17</span></li><li class="list-item icon-square"><p><a target="_blank" title="一图读懂｜关于支持全国高校区域技术转移转化中心（江苏苏州）建设的若干政策" href="/ndaservplat/Apps/psp/index.php?s=/Home/PolicySearch/graphicPolicydetail/id/113066/query_value1/zone/orderway/orderway/i/7"><span class="title" style="width:270px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">一图读懂｜关于支持全国高校区域技术转移转化中心（江苏苏州）建设的若干政策</span></a><p><span class="date">2025-06-11</span></li><li class="list-item icon-square"><p><a target="_blank" title="一图读懂《江苏省机器人产业创新发展行动方案》" href="/ndaservplat/Apps/psp/index.php?s=/Home/PolicySearch/graphicPolicydetail/id/112349/query_value1/zone/orderway/orderway/i/7"><span class="title" style="width:270px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">一图读懂《江苏省机器人产业创新发展行动方案》</span></a><p><span class="date">2024-04-23</span></li><li class="list-item icon-square"><p><a target="_blank" title="一图读懂 |《制造业中试创新发展实施意见》" href="/ndaservplat/Apps/psp/index.php?s=/Home/PolicySearch/graphicPolicydetail/id/112210/query_value1/zone/orderway/orderway/i/7"><span class="title" style="width:270px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">一图读懂 |《制造业中试创新发展实施意见》</span></a><p><span class="date">2024-01-25</span></li></ul></div></div><div class="clear"></div></div><!-- 相关政策图解 begin --></div><!--右边end--></div><!--左边end--></div></div></div><!--页面主题内容 end--><!-- 页面底部 begin  --><div id="esppFootContainer"></div><script type="text/javascript">    //把时间格式转化成ie8识别的类型
+    //ie8不识别new Date('xxxx-xx-xx')只认识new Date(xxxx,xx,xx)!!!!!!!
+    function formatTimeForIe8(dateTime/*字符串类型*/) {
+        var strSeparator = "-";
+        var oDate;
+        oDate = dateTime.split(strSeparator);
+        var nDate = new Date(oDate[0], oDate[1] - 1, oDate[2]);
+        return nDate;
+    }
+    $(function(){
+        $.ajax({
+        url: '../../../ndaesp/apps/espp/app/index.php?s=/osss/publicpageserv.basepageframe/showBottom',
+        async: false,
+        success: function (result) {
+            $("#esppFootContainer").html(result);
+        },
+        error: function () {}
+      })
+    
+        
+    })
+    
+</script><!-- 全局js begin --><script src="/ndaservplat/Apps/kernel/Public/js/cookie/jquery.cookie.js"></script><script src="/ndaservplat/Apps/kernel/Public/js/easydropdown/jquery.easydropdown.min.js"></script><link href="/ndaservplat/Apps/kernel/Public/js/easydropdown/theme/easydropdown.css" rel="stylesheet"><script src="/ndaservplat/Apps/kernel/Public/js/sea-modules/seajs/seajs/2.2.1/sea.js"></script><script src="/ndaservplat/Apps/kernel/Public/js/sea-modules/seajs/seajs-style/1.1.0/seajs-style.js"></script><script src="/ndaservplat/Apps/kernel/Public/js/arguments.js"></script><!-- 全局js end --><!-- 公共js begin --><script src="/ndaservplat/Apps/kernel/Public/js/common.js?t=20170630"></script><!-- 公共js begin --><!-- 上传插件js begin--><script src="/ndaservplat/Apps/kernel/Public/js/upload/jquery.upload.js"></script><link rel="stylesheet" type="text/css" href="/ndaservplat/Apps/sme/Public/css/upload/upload.css"><!-- 上传插件js end--><!-- 遮罩层 begin   --><script type="text/javascript" src="/ndaservplat/Apps/kernel/Public/js/overlay.js"></script><!-- 遮罩层 end   --><!-- 正则验证js begin --><script src="/ndaservplat/Apps/kernel/Public/js/regular.js"></script><!-- 正则验证js end --><script type="text/javascript">	seajs.config({
+		base: '/ndaservplat/Apps/kernel/Public/js/sea-modules/',
+		alias: {
+			  '$': 'jquery/jquery/1.7.2/jquery',
+			  'position': 'arale/position/1.0.1/position',
+			  'validator': 'arale/validator/0.9.6/validator',
+			  'widget': 'arale/widget/1.1.1/widget',
+			  'dialog': 'arale/dialog/1.3.1/dialog',
+			  'popup': 'arale/popup/1.1.5/popup',
+			  'tip': 'arale/tip/1.2.1/tip',
+			  'tabs':'arale/switchable/1.0.2/tabs',
+			  'select':'arale/select/0.9.8/select',
+			  'placeholder':'arale/placeholder/1.1.0/placeholder',
+			  'calendar':'arale/calendar/1.0.0/calendar',
+			  'autocomplete':'arale/autocomplete/1.3.2/autocomplete'
+		}
+	});
+	
+	//全局加载
+	$(function(){
+		
+		//弹出提示，方法：在class中写入pop-tip，表示会弹出，在poptip中写入要提示的内容
+		seajs.use(['tip'], function(Tip){
+			
+			//一般提示，鼠标移动弹出
+			var t = new Tip({
+			    trigger: '.pop-tip',
+			    theme: 'white',
+			    effect: 'fade',
+			    inViewport: true,
+			    arrowPosition: 1
+			});
+			
+			t.before('show', function() {
+			    this.set('content', this.activeTrigger.attr("poptip"));
+			});
+			
+			//动态提示，直接弹出
+			var dymic_tip = new Tip({
+			    trigger: '.pop-tip-impt',
+			    effect: 'fade',
+			    inViewport: true,
+			    arrowPosition: 1
+			});
+			
+			dymic_tip.before('show', function() {
+			    this.set('content', this.activeTrigger.attr("poptip"));
+			});
+			
+			if( $(".pop-tip-impt").length >0 )
+				dymic_tip.show();
+		});
+
+		//弹出提示，方法：在class中写入pop-tip，表示会弹出，在poptip中写入要提示的内容
+		seajs.use(['tip'], function(Tip){
+			//一般提示，鼠标移动弹出
+			var t1 = new Tip({
+			    trigger: '.micro-no1',
+			    theme: 'white',
+			    effect: 'fade',
+			    content:"<img src='"+PUBLIC_RES+"/img/ms-sme-sip.png'/>",
+			    arrowPosition: 5
+			});
+			
+			//一般提示，鼠标移动弹出
+			var t2 = new Tip({
+			    trigger: '.micro-no2',
+			    theme: 'white',
+			    effect: 'fade',
+			    content:"<img src='"+PUBLIC_RES+"/img/ms-s18913131676.png'/>",
+			    arrowPosition: 5
+			});
+		});
+		
+	});
+</script><!-- 全局js end --><!-- 页面底部 end  --></body></html><script type="text/javascript">	var recordForm = "";//记录点击来源   [ policyServ 政策文件页面 ， index 政策直达页面 ]
+	var policyid = "113201";
+	var recordData = {'event_info_from':'','event_id':'sstpolicy_psp_page_click','policy_id':policyid,'policy_type':'政策文件'};//日志信息
+	if(recordForm){
+		switch (recordForm) {
+			case 'policyServ':	//政策文件
+				recordData['event_info_from'] = 'pc/政策直达/政策库/...'
+				break;
+			case 'index':	//政策直达
+				recordData['event_info_from'] = 'pc/政策直达/...'
+				break;
+		}
+		serv_log && serv_log.report('click',recordData);	}
+
+	//政策图解
+	itemHidden('img_main',1,15);
+	//相关通知
+	itemHidden('notice',2,0);
+
+	/**
+	 **className（xxx） list的ui-list-xxx
+	 **length 需要显示的长度
+	 **padding item的间距
+	 */
+	function itemHidden(className,length,padding){
+		if(!$('.ui-list-'+className)[0]){
+			return;
+		}
+		//时间节点的总长度
+		var allHeight = $('.ui-list-'+className)[0].offsetHeight;
+		//总条目
+		var noticeLength = $('.ui-list-' + className + ' .ui-list-item').length;
+		//每一行的宽度
+		// padding = padding * length;		
+		//计算之后的显示的条数的总高度
+		//因为数据可能是多行显示
+		var currentHeight = 0;
+		$.each($('.ui-list-' + className + ' .ui-list-item'),function(i){
+			var that = $(this);
+			if(i < length){
+				currentHeight += that[0].offsetHeight + padding;
+			}
+		})
+
+		if(noticeLength <= length){
+			$('.ui-box-hot-more.' + className).hide();
+			// $('.ui-box-hot-more.' + className).parents('.ui-box-hot .ui-box-content').css({
+			// 	'padding-bottom': '0px'
+			// })
+			// return;
+		}
+
+		$('.ui-list-'+className).height(currentHeight);
+
+		clickArrow(className,allHeight,currentHeight,padding);
+	}
+
+
+	//箭头点击之后
+	/**
+	 **className : 给哪个div下的按钮绑定事件
+	 **currentHeight ：展示的条数计算出的高度
+	 **allHeight ：list的原有长度
+	 ** padding ：整个list离上面的高度
+	 */
+	function clickArrow(className,allHeight,currentHeight,padding){
+		$('.ui-box-hot-more.'+className).unbind('click').bind('click',function(){
+			var timer = 800 ;//延迟时间
+			//收缩
+			if($(this).attr('class').indexOf('up') != -1){
+				$(this).removeClass('up');
+				$(this).addClass('down');
+
+				$(this).prev().animate({
+					'height':currentHeight
+				},timer);
+
+				$(this).find('span').text('加载更多');
+
+				//展开
+			}else{
+				$(this).removeClass('down');
+				$(this).addClass('up');
+				$(this).prev().animate({
+					'height':allHeight
+				},timer);
+				$(this).find('span').text('收起');
+			}
+
+		})
+	}
+	window.onload = function(){
+		$(".sst-nav li:nth-child(2)").addClass('active');
+	}
+</script>

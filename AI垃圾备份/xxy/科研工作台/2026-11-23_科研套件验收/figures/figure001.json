@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "project_id": "802582e7-0201-4854-85c5-554e8f8f51be",
+  "figure_id": "figure001",
+  "run_ids": [
+    "probe001"
+  ],
+  "caption": "软件验收模拟数据；非X5或脑电硬件实测。在任意分块、已知丢帧与损坏下，数字帧解析是否恢复同步并正确报告缺帧？",
+  "data_kinds": [
+    "simulated"
+  ],
+  "artifacts": [
+    {
+      "path": "data/first/eeg.png",
+      "sha256": "781ee2786a87ae719ee52a94b2936eb630d16ed6431dc45b44cf1ab4ba7496d8",
+      "bytes": 163361
+    },
+    {
+      "path": "data/first/signals.csv",
+      "sha256": "a79ba79338258773c05a639d44813f78de37719bda6d05583277e2c2d0e3a1a0",
+      "bytes": 122763
+    },
+    {
+      "path": "code/pilot_acceptance.py",
+      "sha256": "fb153a4d82f1148758bb260685ef59b5a2fc4abe5c7d55d93e41fd9bacf2c303",
+      "bytes": 9863
+    }
+  ],
+  "created_at": "2026-11-23T08:31:45.154547+00:00"
+}

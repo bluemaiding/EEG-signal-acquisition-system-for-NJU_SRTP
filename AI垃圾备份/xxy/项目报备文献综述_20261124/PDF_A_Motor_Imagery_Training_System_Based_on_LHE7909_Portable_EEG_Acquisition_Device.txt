@@ -1,0 +1,351 @@
+
+
+=== PDF PAGE 1 ===
+A Motor Imagery Training System Based on 
+LHE7909 Portable EEG Acquisition Device 
+Yuanxi Zhu 
+School of Electronic Science and Engineering 
+Nanjing University 
+Nanjing, China 
+e-mail: 522022230178@smail.nju.edu.cn 
+Shiqi Huang 
+School of Electronic Science and Engineering 
+Nanjing University 
+Nanjing, China 
+e-mail: 522022230034@smail.nju.edu.cn 
+Rui Yu 
+School of Electronic Science and Engineering 
+Nanjing University 
+Nanjing, China 
+e-mail: 522022230144@smail.nju.edu.cn 
+ Aijun He * 
+School of Electronic Science and Engineering 
+Nanjing University 
+Nanjing, China 
+* Corresponding author: haj@nju.edu.cn 
+Abstract—Motor imagery, as an important paradigm in brain￾computer interface research, enables control of external devices by 
+analyzing brain activity patterns that resemble actual movements. 
+Variations in sensorimotor rhythms, such as event-related 
+desynchronization/synchronization, can be used to distinguish 
+between different imagery intentions. However, challenges in this 
+field include data quality and complex experimental processes. 
+This paper presents an EEG signal acquisition system based on the 
+ESP32-S3 and LHE7909, which can transmit data to a host 
+computer via WiFi and supports customized interactive 
+experiments. This system constructs a comprehensive framework 
+for signal acquisition, processing, and analysis, offering new 
+possibilities for portable EEG acquisition and experimental 
+training. 
+Keywords-Electroencephalogram; Motor Imagination; EEG 
+Experimental Paradigms; LHE7909 
+I. INTRODUCTION
+Brain-computer interface technology establishes a channel 
+that connects brain activity with the outside world. By analyzing 
+and processing electroencephalographic (EEG) signals to 
+convert them into control commands for external devices. 
+Currently, established research paradigms in EEG-based BCI 
+technology include P300, SSVEP, motor imagery, and hybrid 
+paradigms [1][2][3]. 
+ The EEG signals generated during imaginery process are 
+similar to those produced during actual movement [4]. During 
+imagery, amplitude changes in the sensorimotor rhythm occur, 
+primarily concentrated in the μ rhythm (8-12 Hz) and β rhythm 
+(13-30 Hz), manifesting as event-related desynchronization 
+(ERD) and event-related synchronization (ERS) phenomena [5]. 
+By leveraging these patterns, intentions related to motor imagery 
+can be classified and identified through EEG signals, thereby 
+establishing a brain-peripheral devices connection to 
+accomplish tasks such as controlling mechanical arms and 
+unmanned aerial vehicles [6]. 
+A significant challenges in motor imagery research is the 
+source and quality of data, which are constrained by complex 
+experimental processes and the uniform formats of EEG data 
+that can be exported by different acquisition devices. This paper 
+presents a system that utilizes the ESP32-S3 as the main control 
+chip to drive the front-end measurement chip LHE7909 for 
+measuring and collecting raw EEG signals generated in the 
+laboratory. The signal data will be transmitted to host computer 
+software via a WiFi connection. Additionally, an interactive 
+experimental paradigm will be designed on the computer, 
+creating a comprehensive workflow that encompasses signal 
+acquisition, motor imagery training, and complete signal 
+processing at the backend. 
+II. MATERIALS AND METHODS 
+A. Data Acquisition Process 
+The overall data acquisition and processing workflow is 
+illustrated in Figure 1. First, a graphical interactive experiment 
+was designed using Psychopy to stimulate and guide participants
+in performing related imagery tasks. Participants wore an EEG 
+cap and followed prompts to complete the tasks. The EEG 
+signals were sampled by a data acquisition board, which 
+communicated with the host computer via WiFi. The host 
+computer software transmitted the EEG data stream. 
+Simultaneously, Psychopy generated event marker data streams 
+during each trial. We use the Lab Streaming Layer (LSL) 
+protocol to transmit data streams. We developed a program to 
+merge these two data streams and save them in BDF format for 
+subsequent data analysis and processing. 
+Figure 1. Data Acquisition Process 
+The EEG acquisition board used in the experiment was 
+designed by Dr. He, it utilizes the LH7909 chip from 
+Legendsemi, a company based in Suzhou, China, as the analog 
+front-end, employing SPI communication for signal acquisition. 
+It features a 24-bit high-precision ADC with a common-mode 
+rejection ratio of approximately -120 dB, which represents an 
+2024 5th International Symposium on Computer Engineering and Intelligent Communications (ISCEIC) 979-8-3315-1867-7/24/$31.00 ©2024 IEEE 70 2024 5th International Symposium on Computer Engineering and Intelligent Communications (ISCEIC) | 979-8-3315-1867-7/24/$31.00 ©2024 IEEE | DOI: 10.1109/ISCEIC63613.2024.10810249
+Authorized licensed use limited to: Nanjing University. Downloaded on September 12,2026 at 02:29:51 UTC from IEEE Xplore. Restrictions apply. 
+
+=== PDF PAGE 2 ===
+improvement of about -10 dB compared to the Texas 
+Instruments ADS1299. This acquisition board uses the ESP32-
+S3 as the main control chip and supports three communication 
+modes: serial, WiFi, and Bluetooth. LSL is an efficient data 
+streaming protocol for local area networks, allowing for 
+effective transmission of time-series data streams. Therefore, 
+The host computer for the experiment was connected to the built￾in WiFi module of the ESP32 for data communication, ensuring 
+the time synchronization of the EEG data stream and the event 
+marker data stream. 
+B. Design of experiments 
+In this study, the participants included one middle-aged male 
+and three male students aged between 23 and 25, all of whom 
+were in good health. The electrode placements of the elastic cap 
+adhered to the internationally recognized 10-20 system. The 16 
+electrode sites used in this study were: two frontal pole (Fp1,
+Fp2), two anterior temporal (F7, F8), two frontal (F3, F4), two
+mid-temporal (T3, T4), two central (C3, C4), two posterior 
+temporal (T5, T6), two parietal (P3, P4), and two occipital (O1, 
+O2). The electrode topology is shown in Figure 2. The left 
+earlobe served as the reference, and the right earlobe was used
+as the ground. According to the LHE7909 chip manual, it 
+supports data rates ranging from 250 SPS to 32,000 SPS. Given 
+that there were no special requirements for time resolution, we
+adopted a classic sampling rate of 250 Hz. 
+Figure 2. Brain Electrode Sites Distribution 
+Regarding the design of the graphical interactive experiment, 
+our first objective is to quickly verify the effectiveness of the 
+EEG signals collected through this system and data acquisition 
+process. The alpha rhythm of the EEG is often generated during 
+closed-eye states, rest, and relaxation, and it significantly 
+decreases when the brain engages in certain cognitive tasks; this 
+phenomenon is known as the Berger Effect. Due to the 
+prominence of this effect and the simplicity of the experiment,
+we aimed to quickly verify the validity of the EEG signals by 
+observing alpha rhythm suppression through an eyes-open/eyes￾closed task. 
+At the beginning of the experiment, participants were given 
+time to adjust. Once ready, they pressed any key on the keyboard 
+to start. When the screen displayed "close eyes," participants 
+closed their eyes and maintained this state until they heard an
+auditory prompt. During this time, geometric shapes would 
+appear on the screen, and participants would then open their eyes 
+and focus on the screen. Each eyes-closed and eyes-open interval 
+lasted 15 seconds, constituting one trial, and we conducted five 
+trials. 
+In the motor imagery experiment, the timeline for each trial 
+is illustrated in Figure 3. During the preparation phase, a 
+countdown timer appeared on the screen, lasting for 3 seconds. 
+In the prompt phase, the words "Imagine lift" or "relax" would 
+appear, indicating the upcoming imagery phase; this phase lasted 
+for 1 second. In the motor imagery phase, if the prompt was 
+"Imagine lift," an animation of a ball rising would be displayed. 
+Conversely, if the prompt was "relax," an animation of the ball
+descending would appear, continuing until the ball reached the 
+designated target point. The experiment consisted of a total of
+100 trials. 
+Figure 3. Experimental timeline of motion imagination 
+C. Data-processing methods 
+1) Signal Filtering: 
+Since the EEG signals associated with motor imagery 
+primarily focus on the μ rhythm and β rhythm, it is important to 
+address low-frequency drift, which can compromise the 
+independence of assumed independent sources. Therefore, it is 
+necessary to filter the low-frequency drift from the data, 
+typically using a high-pass filter to eliminate signals below 1 Hz. 
+Additionally, we must consider the interference from 50 Hz 
+power line noise in the experimental environment, for which an 
+IIR digital filter is applied to perform notch filtering on the
+original signal. 
+2) Time-frequency Analysis (TFA): 
+The core of time-frequency analysis lies in simultaneously 
+capturing the time and frequency information of a signal, which
+is particularly important for analyzing brain electrical signals 
+such as EEG or MEG data, as these signals often possess 
+complex time-varying characteristics. 
+The Morlet Wavelet Transform combines the advantages of 
+wavelet analysis and Fourier analysis by providing localized 
+information in both the time and frequency domains, effectively
+revealing the dynamic characteristics of the signal across time
+and frequency, mathematically represented as: 
+𝜓ሺ𝑡ሻ ൌ 𝜋ିଵ
+ସ𝑒௜ఠబ௧௘ష೟మ
+మ (1) 
+where 𝑡 is time, 𝜔଴ is frequency, and 𝑖 is the imaginary unit. 
+By performing convolution between the raw signal and wavelet 
+functions of different scales, the energy distribution in both the 
+time and frequency domains can be computed. Its time￾frequency representation is given by: 
+71
+Authorized licensed use limited to: Nanjing University. Downloaded on September 12,2026 at 02:29:51 UTC from IEEE Xplore. Restrictions apply. 
+
+=== PDF PAGE 3 ===
+𝑊ሺ𝑎, 𝑏ሻ ൌ න 𝑥ሺ𝑡ሻ𝜓∗ሺ
+𝑡െ𝑏
+𝑎 ሻ 𝑑𝑡
+ஶ
+ିஶ
+(2) 
+𝑥ሺ𝑡ሻ is the input signal, 𝜓∗ is the complex conjugate of the 
+Morlet wavelet function, 𝑎 is the scale parameter, and 𝑏 is the 
+time shift parameter. The output of the Morlet Wavelet 
+Transform is a complex function that represents the amplitude 
+and phase information of the signal at different time and 
+frequency levels. 
+3) Independent Component Analysis: 
+ICA primarily aims to identify and separate independent 
+source signals from the raw signals. ICA can decompose EEG 
+signals into multiple independent neural activities, with these
+source signals typically representing different physiological 
+processes of the brain or artifacts, such as eye blinks, muscle
+activity, heartbeat, or electrode movements. 
+In this experiment, we employed the ICA method from 
+MNE-Python to perform Independent Component Analysis. 
+We loaded the acquired EEG signal data, fitted the ICA model, 
+and decomposed the input EEG signal data into independent 
+components. Additionally, we applied an automatic ICA 
+labeling algorithm, which classifies components into different 
+categories: brain, eye blink, heart beat, muscle artifact, line or 
+channel noise, and other. The algorithm outputs the probability
+values for each independent component belonging to these 
+seven categories [7]. Finally, we utilized visualization tools to 
+analyze and determine which ICA components should be 
+retained or discarded. 
+III. RESULTS & DISCUSSION 
+A. Eyes-Open/Eyes-Closed Alpha Rhythm Experiment 
+In the eyes-open/eyes-closed experiment, we aimed to 
+validate the Berger Effect. We marked the start and end time 
+points of the eyes-closed and eyes-open trials, and this marking 
+information was included in the BDF file. During data 
+processing, we categorized all the eyes-closed/eyes-open trials
+to construct epochs labeled as epochs['closed'] and 
+epochs['open'], and then averaged all epochs for each category.
+We selected the O1-O2 electrode sites, where the alpha rhythm 
+is most pronounced, and employed MNE's Morlet Wavelet 
+Transform for time-frequency analysis, choosing a frequency 
+range of 4–45 Hz. The results are shown in Figure 4. 
+Based on our experimental results, we found that when the 
+participant is awake and in a closed-eye state, the alpha rhythm 
+in the 8–13 Hz range shows increased energy, while the alpha 
+rhythm is significantly suppressed when the participant's eyes 
+are open. This experiment validates the effectiveness of the 
+entire system for signal acquisition, storage, and data processing. 
+Figure 4. Time-Frequency Analysis of O1 Electrode 
+B. Weightlifting Imagination Experiment 
+As mentioned above, the experiment involved 100 trials. To 
+minimize the impact of participant fatigue over time, each task
+“imagine lift” and “relax” was performed 50 times, with an effort 
+to randomize the order. The specific event marking timeline is 
+illustrated in Figure 5. 
+Figure 5. Event Marker Timeline 
+The filtered data underwent ICA analysis, and the ICA 
+labeling algorithm was used to select artifact components, 
+Figure 6 presents the results. ICA001, depicted in Figure 6(a), is 
+located at the frontal distribution on the scalp topography, 
+exhibiting a block-like distribution in the ERP image and high 
+low-frequency energy with no peak in the power spectrum, along 
+with a relatively high data variance; this component is identified 
+as the eye blink component. ICA004, shown in Figure 6(b), is 
+distributed on both sides of the frontal scalp topography, 
+displaying a relative red-blue distribution. In the ERP image, it 
+appears as an elongated distribution with high low-frequency 
+energy and lower variance, identified as the eye movement 
+component. 
+72
+Authorized licensed use limited to: Nanjing University. Downloaded on September 12,2026 at 02:29:51 UTC from IEEE Xplore. Restrictions apply. 
+
+=== PDF PAGE 4 ===
+Figure 6. ICA Artifact Components: Eye Blink Component (a) and Eye 
+Movement Component (b) 
+The fitted ICA model was applied to the dataset to 
+reconstruct the data and remove artifacts. Based on the event 
+markers, epochs for the different tasks were constructed as 
+epochs['lift'] and epochs['relax'], and the power spectral 
+topographies for different frequency bands during the 
+weightlifting and relaxation tasks were plotted, shown in Figure 
+7. 
+In awake and relaxed adults, the alpha rhythm is the most 
+prominent wave, it’s particularly noticeable in the posterior 
+parietal and occipital regions. It can be observed that during the 
+weightlifting task, its energy is lower, while during the 
+relaxation task, energy is concentrated in the parietal and 
+posterior parietal areas. The beta rhythm is more pronounced in
+adults when they are thinking, processing external information,
+and concentrating; it reflects brain excitability. The gamma 
+rhythm is a high-frequency wave triggered by attention or 
+sensory stimulation, indicating a level of excitation even higher 
+than that of the beta waves, with its most pronounced activity 
+occurring in the frontal and central parietal regions. For the beta 
+and gamma rhythms, the highest energy levels during the 
+weightlifting task were 0.153 μV²/Hz and 0.39 μV²/Hz, 
+respectively, both higher than those during the relaxation task, 
+which were 0.14 μV²/Hz and 0.379 μV²/Hz, The experimental 
+observations align with the notion that the brain exhibits a more 
+focused and excited state during the lifting task. 
+Figure 7. Power Spectral Topographies for Weightlifting (a) and Relaxation (b) 
+Tasks 
+IV. CONCLUSIONS 
+This study validated the excellent performance of the 
+Chinese indigenous ADC LHE7909 in capturing high-quality 
+EEG signals. Through the eyes-open/eyes-closed experiment 
+and the weightlifting imagery experiment, we verified the 
+reliability of EEG signal acquisition, which supports research 
+and analysis in EEG paradigms. Additionally, this research 
+encompasses the entire process from EEG acquisition board to 
+the designed host computer program and the interactive 
+experiments in PsychoPy, allowing data flow transmission and 
+communication via the integrated Wi-Fi module on the lower 
+computer. Users can collect and analyze EEG signals even in the
+absence of a network or under poor network conditions. 
+In summary, the experiments conducted have completed the 
+full process of EEG acquisition, paradigm training, and data 
+analysis, providing greater possibilities for portable EEG 
+acquisition and experimental training. The one-stop host 
+computer software designed in this study has basic data parsing
+and analysis functions, providing a foundation for further 
+research on the classification of motor imagery signals and for
+additional EEG paradigm experiments. 
+ACKNOWLEDGMENT 
+The authors sincerely thank Prof. He for his support in the 
+hardware circuit design of the EEG acquisition board and for his 
+guidance throughout the experiment. We also express our 
+gratitude to all authors and laboratory members for their support 
+and valuable suggestions regarding this research. 
+REFERENCES 
+[1] Guger C, Daban S, Sellers E, Holzner C, Krausz G, Carabalona R,
+Gramatica F, Edlinger G. How many people are able to control a P300-
+based brain-computer interface (BCI)? Neurosci Lett. 2009 Oct 
+2;462(1):94-8. doi: 10.1016/j.neulet.2009.06.045. Epub 2009 Jun 21. 
+PMID: 19545601. 
+[2] Liu B, Wang Y, Gao X, Chen X. eldBETA: A Large Eldercare-oriented 
+Benchmark Database of SSVEP-BCI for the Aging Population. Sci Data. 
+2022 May 31;9(1):252. doi: 10.1038/s41597-022-01372-9. PMID: 
+35641547; PMCID: PMC9156785. 
+[3] Mousavi M, Krol LR, de Sa VR. Hybrid brain-computer interface with 
+motor imagery and error-related brain activity. J Neural Eng. 2020 Oct 
+30;17(5):056041. doi: 10.1088/1741-2552/abaa9d. PMID: 32726757.
+[4] McFarland DJ, Miner LA, Vaughan TM, Wolpaw JR. Mu and beta rhythm 
+topographies during motor imagery and actual movements. Brain Topogr. 
+2000 Spring;12(3):177-86. doi: 10.1023/a:1023437823106. PMID: 
+10791681. 
+[5] Pfurtscheller G, Lopes da Silva FH. Event-related EEG/MEG 
+synchronization and desynchronization: basic principles. Clin 
+Neurophysiol. 1999 Nov;110(11):1842-57. doi: 10.1016/s1388-
+2457(99)00141-8. PMID: 10576479. 
+[6] Liu Yiliang, Su Wenbin, Li Zhijun, et al Motor-imagery-based 
+teleoperation of a dual-arm robot performing manipulation tasks. IEEE 
+Trans Cogn Dev Syst. 2019;11(3):414–424. doi: 
+10.1109/TCDS.2018.2875052. 
+[7] Pion-Tonachini L, Kreutz-Delgado K, Makeig S. ICLabel: An automated 
+electroencephalographic independent component classifier, dataset, and 
+website. Neuroimage. 2019 Sep;198:181-197. doi: 
+10.1016/j.neuroimage.2019.05.026. Epub 2019 May 16. PMID: 
+31103785; PMCID: PMC6592775. 
+73
+Authorized licensed use limited to: Nanjing University. Downloaded on September 12,2026 at 02:29:51 UTC from IEEE Xplore. Restrictions apply. 

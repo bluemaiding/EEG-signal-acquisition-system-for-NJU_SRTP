@@ -1,0 +1,20 @@
+[
+  {
+    "key": "Zhao",
+    "url": "https://api.crossref.org/works?query.title=Signal%20quality%20and%20electrode-skin%20impedance%20evaluation%20in%20the%20context%20of%20wearable%20electroencephalographic%20systems&rows=1",
+    "status": "ok",
+    "bytes": 4725
+  },
+  {
+    "key": "Meng",
+    "url": "https://dl.acm.org/doi/10.1145/3711129.3711206",
+    "status": "unavailable",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "key": "Yu",
+    "url": "https://dl.acm.org/doi/10.1145/3700486.3700494",
+    "status": "unavailable",
+    "error": "HTTP Error 403: Forbidden"
+  }
+]

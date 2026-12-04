@@ -1,0 +1,3 @@
+import pathlib,json,base64
+import pypdfium2 as pdfium
+root=pathlib.Path(r'D:\Desktop\知识库\03 项目\姜乃卓大创');w=root/'GPT中间产物'/'ADS1299实现论文_20261122';s=(w/'CochlEEG_PDF传输.json').read_text(encoding='utf-8-sig');j=json.JSONDecoder().raw_decode(s.lstrip())[0];b=base64.b64decode(j['base64']);p=root/'文献调研'/'xxy'/'ADS1299实现论文'/'CochlEEG_IEEE_2019.pdf';assert b.startswith(b'%PDF');p.write_bytes(b);pdf=pdfium.PdfDocument(p);t='\n\n'.join('[PDF page %d]\n%s'%(i+1,pdf[i].get_textpage().get_text_range()) for i in range(len(pdf)));(w/'CochlEEG_IEEE_2019.txt').write_text(t,encoding='utf8');print(p.name,len(pdf),len(b));print(t[:2200])

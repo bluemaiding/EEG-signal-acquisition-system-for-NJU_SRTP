@@ -1,0 +1,65 @@
+[
+  {
+    "file": "D:\\Desktop\\知识库\\03 项目\\姜乃卓大创\\文献调研\\xxy\\政策相关\\01_关于推动未来产业创新发展的实施意见_2024.html",
+    "source": "https://www.miit.gov.cn/zwgk/zcwj/wjfb/yj/art/2024/art_ad15b0f08a714fd8888c0e31468b8c54.html",
+    "source_snapshot": "D:\\Desktop\\知识库\\03 项目\\姜乃卓大创\\GPT中间产物\\文献调研_20261122\\来源快照\\P01_国家未来产业意见.html",
+    "text_chars": 6286,
+    "bytes": 22226,
+    "sha256": "53d12aa2d9057989165de50b2f7e87ab0c4fb2d6dc5cffaa8b3bf012c242af04",
+    "note": "正文全文。"
+  },
+  {
+    "file": "D:\\Desktop\\知识库\\03 项目\\姜乃卓大创\\文献调研\\xxy\\政策相关\\02_关于推动脑机接口产业创新发展的实施意见_2025.html",
+    "source": "https://www.miit.gov.cn/jgsj/kjs/wjfb/art/2025/art_438e059801414869abc50abdb06eeac6.html",
+    "source_snapshot": "D:\\Desktop\\知识库\\03 项目\\姜乃卓大创\\GPT中间产物\\文献调研_20261122\\来源快照\\P02_国家脑机接口产业意见.html",
+    "text_chars": 4784,
+    "bytes": 18314,
+    "sha256": "e8e6efc59efda2392429f2b46277611fc2a9d049bb6ef4e728eaa8863fa2c353",
+    "note": "正文全文。"
+  },
+  {
+    "file": "D:\\Desktop\\知识库\\03 项目\\姜乃卓大创\\文献调研\\xxy\\政策相关\\03_第十五个五年规划纲要_2026.html",
+    "source": "https://www.moe.gov.cn/jyb_xwfb/xw_zt/moe_357/2026/2026_zt03/yw/202603/t20260314_1430877.html",
+    "source_snapshot": "D:\\Desktop\\知识库\\03 项目\\姜乃卓大创\\GPT中间产物\\文献调研_20261122\\来源快照\\P07.html",
+    "text_chars": 60844,
+    "bytes": 188003,
+    "sha256": "ed04ce7aacf51527c8fa675a9830d25507a2d93e717c7846a5eccb35f864ea34",
+    "note": "网页全文；可按 Ctrl+F 搜索“脑机接口”。"
+  },
+  {
+    "file": "D:\\Desktop\\知识库\\03 项目\\姜乃卓大创\\文献调研\\xxy\\政策相关\\04_江苏省脑机接口产业创新发展行动方案_2026.html",
+    "source": "https://sst.suzhou.gov.cn/ndaservplat/Apps/psp/index.php?s=/Home/PolicySearch/policydetail/id/113201/query_value1/zone/orderway/orderway/i/3",
+    "source_snapshot": "D:\\Desktop\\知识库\\03 项目\\姜乃卓大创\\GPT中间产物\\文献调研_20261122\\来源快照\\P03_江苏行动方案通知.html",
+    "text_chars": 4834,
+    "bytes": 16864,
+    "sha256": "8a240e2fedc593d5a71470b342b16ad0625146edb67fa3768866fe7fa19d7c7f",
+    "note": "转载页正文全文。"
+  },
+  {
+    "file": "D:\\Desktop\\知识库\\03 项目\\姜乃卓大创\\文献调研\\xxy\\政策相关\\05_南京市脑机接口行动方案_发文通知_2026.html",
+    "source": "https://kjj.nanjing.gov.cn/njskxjswyh/202601/t20260104_5756719.html",
+    "source_snapshot": "D:\\Desktop\\知识库\\03 项目\\姜乃卓大创\\GPT中间产物\\政策网页存档_20261122\\南京政策_原始网页.html",
+    "text_chars": 1499,
+    "bytes": 8167,
+    "sha256": "0692a06a79acda282292891dc0668d1cf38725a9af313f555cfbf5afbd7500b0",
+    "note": "本页保存官方发文通知；行动方案完整正文在原网页 DOCX 附件中，本页保留附件入口，附件未保存到本地。"
+  },
+  {
+    "file": "D:\\Desktop\\知识库\\03 项目\\姜乃卓大创\\文献调研\\xxy\\政策相关\\06_脑机接口研究伦理指引_发布页_2024.html",
+    "source": "https://www.most.gov.cn/kjbgz/202402/t20240202_189582.html",
+    "source_snapshot": "D:\\Desktop\\知识库\\03 项目\\姜乃卓大创\\GPT中间产物\\文献调研_20261122\\来源快照\\P05page.html",
+    "text_chars": 446,
+    "bytes": 3692,
+    "sha256": "54996b7c94be48dce1ea551980881342182baedef18593463ee7334ceaf283a1",
+    "note": "本页为发布通知，指引全文请打开同文件夹的本地 PDF。"
+  },
+  {
+    "file": "D:\\Desktop\\知识库\\03 项目\\姜乃卓大创\\文献调研\\xxy\\政策相关\\07_涉及人的神经技术医学研究伦理指引_发布页_2025.html",
+    "source": "https://www.most.gov.cn/kjbgz/202507/t20250723_194243.html",
+    "source_snapshot": "D:\\Desktop\\知识库\\03 项目\\姜乃卓大创\\GPT中间产物\\文献调研_20261122\\来源快照\\P06page.html",
+    "text_chars": 467,
+    "bytes": 3569,
+    "sha256": "8198b5a706d3628893505b201abafbbc22e75250eedd098360a5608a56d4a44b",
+    "note": "本页为发布通知，指引全文请打开同文件夹的本地 PDF。"
+  }
+]

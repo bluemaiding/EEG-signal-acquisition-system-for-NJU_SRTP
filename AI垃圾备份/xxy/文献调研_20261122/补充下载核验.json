@@ -1,0 +1,43 @@
+[
+  {
+    "id": "P06",
+    "url": "https://www.most.gov.cn/kjbgz/202507/P020250723532256800765.pdf",
+    "bytes": 258166,
+    "file": "涉及人的神经技术医学研究伦理指引_2025.pdf",
+    "ok": true
+  },
+  {
+    "id": "P03A",
+    "url": "https://njna.nanjing.gov.cn/cxrc/cxrczc/zcjj/202604/P020260422489333109131.pdf",
+    "error": "HTTP Error 403: Forbidden",
+    "ok": false
+  },
+  {
+    "id": "P07",
+    "url": "https://www.moe.gov.cn/jyb_xwfb/xw_zt/moe_357/2026/2026_zt03/yw/202603/t20260314_1430877.html",
+    "bytes": 204027,
+    "file": null,
+    "ok": true
+  },
+  {
+    "id": "C05",
+    "url": "https://raw.githubusercontent.com/starcat-io/hackeeg-shield/master/hackeeg-shield.pdf",
+    "bytes": 368872,
+    "file": "HackEEG原理图.pdf",
+    "ok": true
+  },
+  {
+    "id": "P06page",
+    "url": "https://www.most.gov.cn/kjbgz/202507/t20250723_194243.html",
+    "bytes": 8835,
+    "file": null,
+    "ok": true
+  },
+  {
+    "id": "P05page",
+    "url": "https://www.most.gov.cn/kjbgz/202402/t20240202_189582.html",
+    "bytes": 8988,
+    "file": null,
+    "ok": true
+  }
+]

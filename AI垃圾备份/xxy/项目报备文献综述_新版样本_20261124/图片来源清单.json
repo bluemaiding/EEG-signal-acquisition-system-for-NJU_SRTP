@@ -1,0 +1,140 @@
+[
+  {
+    "file": "01_电极与皮肤等效电路.png",
+    "source": "文献调研/静电防护/CIN2010-630649.pdf",
+    "pdf_page": 2,
+    "crop_fraction": [
+      [
+        0.085,
+        0.088,
+        0.48,
+        0.273
+      ],
+      [
+        0.51,
+        0.088,
+        0.9,
+        0.239
+      ]
+    ],
+    "pixels": [
+      1964,
+      586
+    ],
+    "arrangement": "two panels side by side"
+  },
+  {
+    "file": "02_ADS1299功能框图.png",
+    "source": "文献调研/电源模块资料/04_TI_ADS1299数据手册.pdf",
+    "pdf_page": 19,
+    "crop_fraction": [
+      0.08,
+      0.122,
+      0.92,
+      0.869
+    ],
+    "pixels": [
+      2057,
+      2366
+    ]
+  },
+  {
+    "file": "03_CochlEEG硬件结构.png",
+    "source": "文献调研/政策+ADS1299复现/ADS1299实现论文/P06_CochlEEG_可穿戴脑电系统与基准验证_2019.pdf",
+    "pdf_page": 4,
+    "crop_fraction": [
+      [
+        0.075,
+        0.084,
+        0.488,
+        0.339
+      ],
+      [
+        0.075,
+        0.38,
+        0.488,
+        0.633
+      ]
+    ],
+    "pixels": [
+      2007,
+      807
+    ],
+    "arrangement": "two panels side by side"
+  },
+  {
+    "file": "04_BEATS系统架构.png",
+    "source": "文献调研/政策+ADS1299复现/ADS1299实现论文/P04_BEATS_32通道ADS1299完整系统_开放稿.pdf",
+    "pdf_page": 2,
+    "crop_fraction": [
+      0.14,
+      0.068,
+      0.866,
+      0.373
+    ],
+    "pixels": [
+      1777,
+      966
+    ]
+  },
+  {
+    "file": "05_LH7909采集系统.png",
+    "source": "EEG系统实现方案/A Solution for EEG Acquisition Device Based on ESP32-S3 and LH7909.pdf",
+    "pdf_page": 2,
+    "crop_fraction": [
+      0.27,
+      0.103,
+      0.728,
+      0.283
+    ],
+    "pixels": [
+      1122,
+      570
+    ]
+  },
+  {
+    "file": "06_两种前端P300实验.png",
+    "source": "EEG系统实现方案/对比ADS1299和LHE7909论文——南京大学.pdf",
+    "pdf_page": 3,
+    "crop_fraction": [
+      0.135,
+      0.105,
+      0.87,
+      0.336
+    ],
+    "pixels": [
+      1799,
+      732
+    ]
+  },
+  {
+    "file": "07_数字回流耦合.png",
+    "source": "文献调研/电源模块资料/02_ADI_MT-031混合信号接地.pdf",
+    "pdf_page": 3,
+    "crop_fraction": [
+      0.263,
+      0.098,
+      0.849,
+      0.44
+    ],
+    "pixels": [
+      1435,
+      1083
+    ]
+  },
+  {
+    "file": "08_输入保护钳位结构.png",
+    "source": "文献调研/静电防护/zhcafm2.pdf",
+    "pdf_page": 5,
+    "crop_fraction": [
+      0.294,
+      0.301,
+      0.697,
+      0.579
+    ],
+    "pixels": [
+      987,
+      881
+    ]
+  }
+]

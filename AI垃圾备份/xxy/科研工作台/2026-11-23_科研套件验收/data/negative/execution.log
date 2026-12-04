@@ -1,0 +1,19 @@
+start_utc=2026-11-23T08:31:44.707134+00:00
+end_utc=2026-11-23T08:31:45.016710+00:00
+exit_code=1
+elapsed_seconds=0.313000
+command=["C:\\Users\\bluem\\AppData\\Local\\CodexResearchTools\\venv\\Scripts\\python.exe", "-X", "utf8", "code/pilot_acceptance.py", "eeg", "--config", "plans/config.json", "--out", "data/negative", "--negative-control"]
+
+STDOUT
+SOFTWARE ACCEPTANCE ONLY; data_kind=simulated
+config={"corrupted": [400, 900], "dropped": [200, 600], "frequencies": [10, 12, 15, 18, 20, 22, 25, 30], "fs": 250, "n": 2000}
+
+STDERR
+Traceback (most recent call last):
+  File "D:\Desktop\知识库\03 项目\姜乃卓大创\科研工作台\2026-11-23_科研套件验收\code\pilot_acceptance.py", line 120, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "D:\Desktop\知识库\03 项目\姜乃卓大创\科研工作台\2026-11-23_科研套件验收\code\pilot_acceptance.py", line 118, in main
+    if a.negative_control:raise RuntimeError('Intentional failed-run retention test; not a scientific experiment failure')
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: Intentional failed-run retention test; not a scientific experiment failure

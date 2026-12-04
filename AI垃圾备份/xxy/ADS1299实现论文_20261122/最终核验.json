@@ -1,0 +1,89 @@
+{
+  "word_pages": 12,
+  "paper_count": 10,
+  "pdf_pages_total": 102,
+  "docx_xml": "OK",
+  "html_local_links": "OK",
+  "papers": [
+    {
+      "id": "P01",
+      "title": "便携式多通道脑电信号采集系统",
+      "pages": 4,
+      "bytes": 2400140,
+      "sha256": "69f28c6450994a38ee4df64a99849617f32441168b0c392e9f469ab74bc72e45",
+      "file": "P01_便携式多通道脑电信号采集系统_2022.pdf"
+    },
+    {
+      "id": "P02",
+      "title": "A Real-Time Impedance Measurement System for EEG Based on Embedded System",
+      "pages": 5,
+      "bytes": 413482,
+      "sha256": "69861e689bce436be334641c9b35be9807a41158537694982297a1fdd81f4636",
+      "file": "P02_实时脑电接触阻抗_ADS1299_STM32F723_2020.pdf"
+    },
+    {
+      "id": "P03",
+      "title": "Toward Mobile Neuroimaging: Design of a Multi-Modal EEG/fNIRS Instrument for Real-Time Use",
+      "pages": 21,
+      "bytes": 3277569,
+      "sha256": "e2be5192ed8100e8c2e8fca1ed3ce17754f4b7054e3dd297425e03d9339b77d7",
+      "file": "P03_EEG_fNIRS_ADS1299_STM32H7_ESP32_2026.pdf"
+    },
+    {
+      "id": "P04",
+      "title": "BEATS: An Open-Source, High-Precision, Multi-Channel EEG Acquisition Tool System",
+      "pages": 11,
+      "bytes": 7228278,
+      "sha256": "bd6df0ac0b4a3cf32a2ab230f05bffbb353a967228a100b406ed537015361fd9",
+      "file": "P04_BEATS_32通道ADS1299完整系统_开放稿.pdf"
+    },
+    {
+      "id": "P05",
+      "title": "8 Channel Mobile EEG Measurement Device Design",
+      "pages": 4,
+      "bytes": 798609,
+      "sha256": "7428cdd9697a6ff1a5ffe1b783d70aca0978adb3aa9d5e26108668fbabd2006f",
+      "file": "P05_8通道便携无线EEG_ATmega328p_2018.pdf"
+    },
+    {
+      "id": "P06",
+      "title": "Validation and Benchmarking of a Wearable EEG Acquisition Platform for Real-World Applications",
+      "pages": 9,
+      "bytes": 3012847,
+      "sha256": "24849c03d69e0f697c1f3f83a7ee7b040ccb94c36fb3e036c2883395242c8a24",
+      "file": "P06_CochlEEG_可穿戴脑电系统与基准验证_2019.pdf"
+    },
+    {
+      "id": "P07",
+      "title": "Raspberry PI Shield - for measure EEG (PIEEG)",
+      "pages": 4,
+      "bytes": 501829,
+      "sha256": "2fad08e01c2f2f5f89c82c706d3e0764911dc6ddc0314838745a496227e89490",
+      "file": "P07_PiEEG_树莓派ADS1299采集_2021.pdf"
+    },
+    {
+      "id": "P08",
+      "title": "Reproducible testing for embedded BCIs: a demultiplexing PCB and acquisition system for EEG signal emulation",
+      "pages": 16,
+      "bytes": 8045939,
+      "sha256": "07e84a4d82bad53e429c1deb590976a03502eaf5187200915a78964010b4f899",
+      "file": "P08_DEEGMUX_EEG回放与ADS1299采集验证_2026.pdf"
+    },
+    {
+      "id": "P09",
+      "title": "An EEG Experimental Study Evaluating the Performance of Texas Instruments ADS1299",
+      "pages": 18,
+      "bytes": 2685586,
+      "sha256": "18d06e28f8623a126d56b77a169ecb6a95d4843723e0d83ae59e25d89d33befc",
+      "file": "P09_ADS1299_OpenBCI性能对照实验_2018.pdf"
+    },
+    {
+      "id": "P10",
+      "title": "Comparison of an open-hardware electroencephalography amplifier with medical grade device in brain-computer interface applications",
+      "pages": 10,
+      "bytes": 648766,
+      "sha256": "1726245ed65bab08a43e7dcaeeacafebcd07cbde0ac4599c5a7c2839ae3fa5f5",
+      "file": "P10_OpenBCI与gUSBamp对照_Frey_2016_开放稿.pdf"
+    }
+  ]
+}

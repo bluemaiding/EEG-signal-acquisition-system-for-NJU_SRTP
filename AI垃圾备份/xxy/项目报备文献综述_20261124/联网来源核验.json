@@ -1,0 +1,100 @@
+{
+  "date": "2026-11-24",
+  "scope": "existing literature verification, not systematic search",
+  "browser": "OpenCLI browser bridge unavailable; used public publisher/official HTTP endpoints",
+  "results": [
+    {
+      "key": "crossref_1",
+      "url": "https://api.crossref.org/works/10.1155%2F2010%2F630649",
+      "status": "unavailable",
+      "errors": [
+        "direct: HTTP Error 429: Too Many Requests",
+        "local_proxy: <urlopen error [WinError 10061] 由于目标计算机积极拒绝，无法连接。>"
+      ]
+    },
+    {
+      "key": "crossref_2",
+      "url": "https://api.crossref.org/works/10.1109%2FTBCAS.2022.3230500",
+      "status": "ok",
+      "mode": "direct",
+      "bytes": 7151,
+      "type": "application/json",
+      "final_url": "https://api.crossref.org/works/10.1109%2FTBCAS.2022.3230500",
+      "errors": []
+    },
+    {
+      "key": "crossref_3",
+      "url": "https://api.crossref.org/works/10.3969%2Fj.issn.1671-7104.2022.04.011",
+      "status": "unavailable",
+      "errors": [
+        "direct: HTTP Error 404: Not Found",
+        "local_proxy: <urlopen error [WinError 10061] 由于目标计算机积极拒绝，无法连接。>"
+      ]
+    },
+    {
+      "key": "crossref_4",
+      "url": "https://api.crossref.org/works/10.1145%2F3711129.3711206",
+      "status": "unavailable",
+      "errors": [
+        "direct: HTTP Error 429: Too Many Requests",
+        "local_proxy: <urlopen error [WinError 10061] 由于目标计算机积极拒绝，无法连接。>"
+      ]
+    },
+    {
+      "key": "crossref_5",
+      "url": "https://api.crossref.org/works/10.1109%2FCISP-BMEI51763.2020.9263533",
+      "status": "ok",
+      "mode": "direct",
+      "bytes": 4169,
+      "type": "application/json",
+      "final_url": "https://api.crossref.org/works/10.1109%2FCISP-BMEI51763.2020.9263533",
+      "errors": []
+    },
+    {
+      "key": "crossref_6",
+      "url": "https://api.crossref.org/works/10.1145%2F3700486.3700494",
+      "status": "unavailable",
+      "errors": [
+        "direct: HTTP Error 429: Too Many Requests",
+        "local_proxy: <urlopen error [WinError 10061] 由于目标计算机积极拒绝，无法连接。>"
+      ]
+    },
+    {
+      "key": "OpenBCI_hardware",
+      "url": "https://raw.githubusercontent.com/OpenBCI/V3_Hardware_Design_Files/master/README.md",
+      "status": "unavailable",
+      "errors": [
+        "direct: The read operation timed out",
+        "local_proxy: <urlopen error [WinError 10061] 由于目标计算机积极拒绝，无法连接。>"
+      ]
+    },
+    {
+      "key": "TI_ADS1299",
+      "url": "https://www.ti.com/product/ADS1299",
+      "status": "ok",
+      "mode": "direct",
+      "bytes": 304671,
+      "type": "text/html;charset=UTF-8",
+      "final_url": "https://www.ti.com/product/ADS1299",
+      "errors": []
+    },
+    {
+      "key": "ADI_MT031",
+      "url": "https://www.analog.com/media/en/training-seminars/tutorials/MT-031.pdf",
+      "status": "unavailable",
+      "errors": [
+        "direct: The read operation timed out",
+        "local_proxy: <urlopen error [WinError 10061] 由于目标计算机积极拒绝，无法连接。>"
+      ]
+    },
+    {
+      "key": "ADI_MT101",
+      "url": "https://www.analog.com/media/en/training-seminars/tutorials/MT-101.pdf",
+      "status": "unavailable",
+      "errors": [
+        "direct: The read operation timed out",
+        "local_proxy: <urlopen error [WinError 10061] 由于目标计算机积极拒绝，无法连接。>"
+      ]
+    }
+  ]
+}

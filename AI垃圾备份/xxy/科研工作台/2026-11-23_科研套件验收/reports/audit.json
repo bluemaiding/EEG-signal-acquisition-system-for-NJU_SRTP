@@ -1,0 +1,15 @@
+{
+  "ok": true,
+  "project_id": "802582e7-0201-4854-85c5-554e8f8f51be",
+  "counts": {
+    "runs": 3,
+    "figures": 1,
+    "claims": 1
+  },
+  "errors": [],
+  "limits": [
+    "Mechanical consistency only, not novelty, causal inference or semantic certification.",
+    "Receipts are not tamper-proof signatures; maintain backups and version control.",
+    "Simulation is software acceptance, not a real-device result."
+  ]
+}

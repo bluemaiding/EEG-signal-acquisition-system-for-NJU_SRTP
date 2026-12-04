@@ -1,0 +1,93 @@
+# 数据传输模块：方式比较、带宽估算与选型
+
+## 1. 先分清两段链路
+
+```text
+电极 → AFE（ADS1299/LHE7909） ── SPI + DRDY ──> MCU
+                                               │
+                           ┌───────────────────┼───────────────────┐
+                           │                   │                   │
+                         USB               BLE/Wi-Fi             SD 卡
+                       调试/PC            手机/PC 实时          离线 Holter
+```
+
+SPI 是 AFE 到主控的板内接口；USB、BLE、Wi-Fi、SD 是主控向外传数据的模块。不要把“芯片支持 SPI”误写成“设备能直接连手机”。
+
+## 2. ADS1299 原始带宽估算
+
+ADS1299 8 通道连续读数一帧为：24 位状态字 + 8 个 24 位通道字 = **216 bit = 27 byte**。这是未计时间戳、帧头、序号、CRC、无线/USB协议开销的原始量。
+
+| 采样率 | 8 ch 原始数据 | 8 ch 原始比特率 | 两颗 Daisy（16 ch）原始数据 |
+|---:|---:|---:|---:|
+| 250 SPS | 6.75 kB/s | 54 kb/s | 13.5 kB/s |
+| 500 SPS | 13.5 kB/s | 108 kb/s | 27 kB/s |
+| 1 kSPS | 27 kB/s | 216 kb/s | 54 kB/s |
+| 4 kSPS | 108 kB/s | 864 kb/s | 216 kB/s |
+| 16 kSPS | 432 kB/s | 3.456 Mb/s | 864 kB/s |
+
+估算式：`raw_bytes_per_second = 27 × channels/8 × sample_rate`。实际链路还要加时间戳、序号、CRC、重传/协议头，且 SPI 读数还需留出寄存器命令和 DMA 调度余量。
+
+## 3. 各传输方式对比
+
+| 方式 | 典型位置 | 优点 | 缺点/失效模式 | 本项目建议 |
+|---|---|---|---|---|
+| **SPI** | ADS1299/LHE7909→MCU；MCU→SD | 同步、开销低、速率高；`DRDY` 可精确触发；适合多片 Daisy | 只适合短 PCB 走线；没有天然电气隔离；CS、时钟边沿、Daisy 链延迟会导致错位；MCU 必须及时读完一帧 | 必选；`DRDY` 下降沿触发 DMA-SPI，先跑 250 SPS |
+| **USB** | MCU/USB 桥→PC | 有线可靠、吞吐高、调试工具多；HackEEG 证明可做 8 ch@16 kSPS | 与 PC 地相连，可能形成地环路；人体连接设备需隔离/电池；线缆降低便携性 | 台式调试、高采样率实验；人体使用先做隔离评估 |
+| **BLE** | MCU→手机/平板 | 低功耗、手机原生支持、便携；OpenBCI Cyton 已验证生态 | 有效吞吐和包长受限；连接间隔、重传和手机后台策略带来延迟/丢包；高通道×高采样率不适合 | 8 ch、250 SPS 首选；先做序号和丢包统计 |
+| **Wi-Fi** | ESP32/ESP32-S3→PC/手机 | 吞吐高、可做 TCP/WebSocket/UDP；Meower 和 LH7909 论文已实现多通道高采样率 | 功耗高、RF 发射电流耦合模拟电源；UDP 可能丢包，TCP 会产生拥塞延迟；网络配置复杂 | 需要 ≥1 kSPS 或多 AFE 时优先；模拟/数字分区必须做好 |
+| **SD/SDXC** | MCU→本地存储 | 不依赖网络，适合长时间 Holter；BDF/EDF 可直接给分析软件 | 无实时反馈；SD 写入有长尾延迟和掉电损坏风险；需文件系统和缓存 | 作为离线备份；采用预分配文件、双缓冲和掉电保护 |
+| **UART/串口** | MCU→USB 转串口/上位机 | 软件最简单、适合早期调试 | 带宽/帧校验有限；电平和地环路问题仍在；不适合作为最终高采样率链路 | 仅用于寄存器日志、低速调试 |
+
+### 3.1 SPI 细节
+
+TI ADS1299 数据手册 §9.5.2、§10.1.4：基本接口为 `DIN/DOUT/SCLK/CS`，另有低有效 `DRDY`；多片可级联或 Daisy，共用 `SCLK/DIN/CS`，后级 `DOUT` 接前级 `DAISY_IN`。Daisy 链越长，板级信号延迟和跨字节重组越难，不能只把两颗芯片的字节数相加就认为“链路一定够快”。
+
+### 3.2 BLE 细节
+
+OpenBCI Cyton 官方规格采用 ADS1299 + PIC32MX250F128B + RFduino BLE + USB dongle。官方文档明确把无线链路和串口吞吐列为高速率限制因素；因此默认 EEG 采样使用 250 Hz。Cyton+Daisy 虽然前端有两颗 ADS1299，但无线输出的通道/采样率仍受链路预算约束，汇报时应写清“AFE 采样率”和“无线有效输出率”不是同一个数。
+
+### 3.3 Wi-Fi 细节
+
+Meower 开源系统使用 `2×ADS1299 → ESP32-C3 → Wi-Fi UDP`，在 16 通道、最高 4000 Hz 场景中采用小包和缓冲管理；其代码是研究原型，不应直接当成医疗级可靠协议。南大 EITCE 2024 的 LH7909 论文使用 ESP32-S3 片内 Wi-Fi、自定义协议、环形缓冲，并实测 32 kSPS 会溢出、4 kSPS 可做到 0% 丢包；这正好说明“提高 AFE 采样率”必须同步增加缓存和链路验证。
+
+## 4. 推荐的数据包格式
+
+外部链路不要直接裸发 27 字节；建议每包至少包含：
+
+```text
+magic(2) | version(1) | type(1) | seq(4) | timestamp(8)
+| sample_rate(4) | channel_count(1) | lead_off_flags(2)
+| payload_length(2) | ADS1299 frame(s) | CRC16(2)
+```
+
+- `seq`：检测 BLE/Wi-Fi/USB 丢包、重复包和乱序；
+- `timestamp`：把无线延迟与真实采样时刻分开；
+- `lead_off_flags`：把 `LOFF_STATP/N` 或数据状态位同时传给上位机，不要只传波形；
+- `CRC16`：发现 SD/无线/串口中的静默损坏；
+- 包内可装多个 AFE 帧，但需限制最大包时延；不要为了提高吞吐把实时性完全牺牲。
+
+## 5. 缓冲和丢包策略
+
+1. `DRDY` ISR 只做“记录时间戳 + 启动 DMA + 推入无锁/短临界区队列”，不要在中断里做 Wi-Fi、文件系统或浮点运算。
+2. 采用环形缓冲，分别统计 `write_index`、`read_index`、`overflow_count`。发生溢出时，保留序号缺口并向上位机报告，不能静默覆盖。
+3. BLE：小包、固定连接间隔、丢包统计优先；不要在实时 EEG 上依赖无限重传。
+4. Wi-Fi：实时显示可用 UDP + 序号，关键数据可同时写 SD；若需要完整文件，再用 TCP/HTTP 下载离线文件。
+5. SD：预分配连续文件，批量写入；缓存满或即将掉电时先写文件头/索引。
+
+## 6. 传输方式的选型结论
+
+| 目标 | 推荐链路 | 原因 |
+|---|---|---|
+| 第一个能跑通的原型 | `AFE → SPI+DRDY → STM32/ESP32-S3 → USB` | 最容易抓包、测帧率和定位寄存器错误 |
+| 手机实时 EEG（8 ch） | `AFE → SPI → MCU → BLE`，250 SPS 起步 | 功耗和手机兼容性较好；带宽边界明确 |
+| 8 ch 高速或 16 ch 以上 | `AFE → SPI/DMA → STM32H7/ESP32-S3 → Wi-Fi` | 吞吐余量更大；需独立数字电源、环形缓冲和序号 |
+| 长时间无网络记录 | `AFE → SPI → MCU → SDXC(BDF)` | 无无线干扰；便于 EDFbrowser/MNE/EEGLAB 后处理 |
+| 台式高采样率实验 | `AFE → SPI → MCU → USB HS` | 低延迟高吞吐，但不能直接代表人体最终安全方案 |
+
+## 7. 原始资料
+
+1. Texas Instruments. *ADS1299 datasheet*, §9.5 Serial Interface、§10.1 Multiple Device Configuration。原厂：[ADS1299](https://www.ti.com/product/ADS1299)；项目内 OCR：`../2/TI ADS1299 数据手册.pdf_by_PaddleOCR-VL-1.6.md`。
+2. OpenBCI. [Cyton Specifications](https://docs.openbci.com/Cyton/CytonSpecs/)、[Cyton Data Format](https://docs.openbci.com/Cyton/CytonDataFormat/)、[EEG Setup](https://docs.openbci.com/GettingStarted/Biosensing-Setups/EEGSetup/)。官方硬件/数据格式/参考与 BIAS 接法。
+3. Starcat. [HackEEG Shield](https://www.starcat.io/products/hackeeg-shield/)。ADS1299→Arduino Due USB 2.0 HS 的高采样率实现。
+4. Meower. [GitHub repository](https://github.com/nikki-uwu/Meower)。2×ADS1299、ESP32-C3、Wi-Fi UDP 和环形/打包代码。
+5. Meng X, et al. *A Solution for EEG Acquisition Device Based on ESP32-S3 and LH7909*. **EITCE 2024**, DOI: [10.1145/3711129.3711206](https://doi.org/10.1145/3711129.3711206)。本地 OCR：`../论文汇总/A Solution for EEG Acquisition Device Based on ESP32-S3 and LH7909_translated.pdf_by_PaddleOCR-VL-1.6.md`。

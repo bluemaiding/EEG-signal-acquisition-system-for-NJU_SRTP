@@ -1,0 +1,104 @@
+[1606.02438] Comparison of an open-hardware electroencephalography amplifier with medical grade device in brain-computer interface applications
+Skip to main content
+Search arXiv
+Press Enter to search · Advanced search
+Computer Science > Human-Computer Interaction
+arXiv:1606.02438 (cs)
+[Submitted on 8 Jun 2016]
+Title:Comparison of an open-hardware electroencephalography amplifier with medical grade device in brain-computer interface applications
+Authors:Jérémy Frey (UB, Potioc)            View a PDF of the paper titled Comparison of an open-hardware electroencephalography amplifier with medical grade device in brain-computer interface applications, by J\'er\'emy Frey (UB and 1 other authors
+View PDF
+HTML (experimental)
+Abstract:Brain-computer interfaces (BCI) are promising communication devices between humans and machines. BCI based on non-invasive neuroimaging techniques such as electroencephalography (EEG) have many applications , however the dissemination of the technology is limited, in part because of the price of the hardware. In this paper we compare side by side two EEG amplifiers, the consumer grade OpenBCI and the medical grade this http URL this http URL. For this purpose, we employed an original montage, based on the simultaneous recording of the same set of electrodes. Two set of recordings were performed. During the first experiment a simple adapter with a direct connection between the amplifiers and the electrodes was used. Then, in a second experiment, we attempted to discard any possible interference that one amplifier could cause to the other by adding "ideal" diodes to the adapter. Both spectral and temporal features were tested -- the former with a workload monitoring task, the latter with an visual P300 speller task. Overall, the results suggest that the OpenBCI board -- or a similar solution based on the Texas Instrument ADS1299 chip -- could be an effective alternative to traditional EEG devices. Even though a medical grade equipment still outperforms the OpenBCI, the latter gives very close EEG readings, resulting in practice in a classification accuracy that may be suitable for popularizing BCI uses.
+Comments:
+PhyCS - International Conference on Physiological Computing Systems, Jul 2016, Lisbon, Portugal. SCITEPRESS, 2016
+Subjects:
+Human-Computer Interaction (cs.HC)
+Cite as:
+arXiv:1606.02438 [cs.HC]
+(or
+arXiv:1606.02438v1 [cs.HC] for this version)
+https://doi.org/10.48550/arXiv.1606.02438
+Focus to learn more
+arXiv-issued DOI via DataCite
+Submission history From: Jeremy Frey [view email] [via CCSD proxy]          [v1]
+Wed, 8 Jun 2016 08:07:09 UTC (279 KB)
+Full-text links:
+Access Paper:
+View a PDF of the paper titled Comparison of an open-hardware electroencephalography amplifier with medical grade device in brain-computer interface applications, by J\'er\'emy Frey (UB and 1 other authorsView PDFHTML (experimental)TeX Source
+view license
+Additional Features
+Audio Summary
+Current browse context:
+cs.HC
+< prev
+|
+next >
+new
+|
+recent
+| 2016-06
+Change to browse by:
+cs
+References & Citations
+SciXGoogle Scholar
+Semantic Scholar
+DBLP - CS Bibliography
+listing | bibtex
+Jérémy Frey
+export BibTeX citation
+Loading...
+BibTeX formatted citation
+×
+loading...
+Data provided by:
+Bookmark
+Bibliographic Tools
+Bibliographic and Citation Tools
+Bibliographic Explorer Toggle
+Bibliographic Explorer (What is the Explorer?)
+Connected Papers Toggle
+Connected Papers (What is Connected Papers?)
+Litmaps Toggle
+Litmaps (What is Litmaps?)
+scite.ai Toggle
+scite Smart Citations (What are Smart Citations?)
+Code, Data, Media
+Code, Data and Media Associated with this Article
+alphaXiv Toggle
+alphaXiv (What is alphaXiv?)
+Links to Code Toggle
+CatalyzeX Code Finder for Papers (What is CatalyzeX?)
+DagsHub Toggle
+DagsHub (What is DagsHub?)
+GotitPub Toggle
+Gotit.pub (What is GotitPub?)
+Huggingface Toggle
+Hugging Face (What is Huggingface?)
+ScienceCast Toggle
+ScienceCast (What is ScienceCast?)
+Demos
+Demos
+Replicate Toggle
+Replicate (What is Replicate?)
+Spaces Toggle
+Hugging Face Spaces (What is Spaces?)
+Spaces Toggle
+TXYZ.AI (What is TXYZ.AI?)
+Related Papers
+Recommenders and Search Tools
+Link to Influence Flower
+Influence Flower (What are Influence Flowers?)
+Core recommender toggle
+CORE Recommender (What is CORE?)
+Author
+Venue
+Institution
+Topic
+About arXivLabs
+arXivLabs: experimental projects with community collaborators
+arXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website.
+Both individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them.
+Have an idea for a project that will add value for arXiv's community? Learn more about arXivLabs.
+Which authors of this paper are endorsers? |
+Disable MathJax (What is MathJax?)

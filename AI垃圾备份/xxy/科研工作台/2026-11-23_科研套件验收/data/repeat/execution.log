@@ -1,0 +1,42 @@
+start_utc=2026-11-23T08:31:42.955683+00:00
+end_utc=2026-11-23T08:31:44.406282+00:00
+exit_code=0
+elapsed_seconds=1.453000
+command=["C:\\Users\\bluem\\AppData\\Local\\CodexResearchTools\\venv\\Scripts\\python.exe", "-X", "utf8", "code/pilot_acceptance.py", "eeg", "--config", "plans/config.json", "--out", "data/repeat"]
+
+STDOUT
+SOFTWARE ACCEPTANCE ONLY; data_kind=simulated
+config={"corrupted": [400, 900], "dropped": [200, 600], "frequencies": [10, 12, 15, 18, 20, 22, 25, 30], "fs": 250, "n": 2000}
+{
+  "clean_frames": {
+    "value": 2000,
+    "unit": "frames"
+  },
+  "damaged_valid_frames": {
+    "value": 1996,
+    "unit": "frames"
+  },
+  "missing_sequence_count": {
+    "value": 4,
+    "unit": "frames"
+  },
+  "crc_errors": {
+    "value": 2,
+    "unit": "frames"
+  },
+  "max_frequency_error": {
+    "value": 0.0,
+    "unit": "Hz"
+  },
+  "frame_bytes": {
+    "value": 42,
+    "unit": "bytes"
+  },
+  "payload_wire_rate_8N1": {
+    "value": 105000,
+    "unit": "bit/s"
+  }
+}
+Preset software assertions passed; not research validation
+
+STDERR

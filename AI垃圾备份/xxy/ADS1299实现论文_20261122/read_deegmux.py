@@ -1,0 +1,2 @@
+import pathlib,pypdfium2 as p
+w=pathlib.Path(r'D:\Desktop\知识库\03 项目\姜乃卓大创\GPT中间产物\ADS1299实现论文_20261122');f=pathlib.Path(r'D:\Desktop\知识库\03 项目\姜乃卓大创\文献调研\xxy\ADS1299实现论文\DEEGMUX_HardwareX_2026.pdf');d=p.PdfDocument(f);t='\n\n'.join('[PDF page %d]\n%s'%(i+1,d[i].get_textpage().get_text_range()) for i in range(len(d)));(w/'DEEGMUX_HardwareX_2026.txt').write_text(t,encoding='utf8');print('DEEGMUX',len(d));print(t[:2600])

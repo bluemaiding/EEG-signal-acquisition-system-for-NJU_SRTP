@@ -1,0 +1,387 @@
+
+
+=== PDF PAGE 1 ===
+ 978-1-4673-7231-2/15/$31.00 ©2015 IEEE
+EEG data acquisition circuit system 
+ Based on ADS1299EEG FE 
+Deepshikha Acharya, Student Member IEEE, Asha Rani, Shivangi Agarwal 
+Instrumentation and Control Engineering Division, 
+NSIT Sec-3 Dwarka, University of Delhi,New Delhi, India 
+deepshikha.acharya@yahoo.in, 
+ashansit@gmail.com, 
+agarwal.shivangi@gmail.com 
+Abstract— The EEG analog front end evaluation module based 
+on ADS1299 is presented in this paper. ADS1299EEG-FE is a 
+recently introduced product by Texas Instruments enabling 
+more efficient evaluation and prototyping of the EEG signals 
+than most of the devices being used today. It is an eight-channel, 
+24 bit, low power, low noise, simultaneous sampling analog front 
+end device for EEG signal acquisition and evaluation. This 
+module uses MMBO Modular EVM motherboard that connects 
+to the ADS1299EEG FE evaluation board using jumpers. This 
+device provides a compact, cost effective mode of EEG signal 
+evaluation with enhanced acquisition features enabling high 
+levels of accuracy and portability. 
+Keywords— EEG data acquisition, ADS1299, analog front end 
+evaluation module, MMBO, ADS1299EEG FE
+I. INTRODUCTION
+Electroencephalography is one of the chief methods of 
+detecting epileptic seizures, psychogenic non-epileptic 
+seizures, migraine, encephalopathy and depression. EEG 
+signals record the spontaneous electrical activity of the brain 
+along the scalp over a period of time. Thus reliable EEG data 
+acquisition is one of the chief aspects to analyse the EEG 
+signals. ADS1299EEG FE is intended for evaluating and 
+prototyping EEG FE signal using a simulator. Currently this 
+model is used for development purposes and not for end 
+equipment application. 
+The core is ADS1299 analog front end device for 
+biopotential measurements and ADS1299EEG FE gives the 
+EEG specific data acquisition module of the device. It is an 
+eight-channel, 24-bit, simultaneous sampling device with low 
+power and low noise features. It expedites the evaluation 
+process and enables system development while keeping the 
+device compact vis-à-vis size and providing a real-time 
+simulator for signal evaluation. 
+II. EXISTING EEG AFE MODELS 
+One of the existing models as suggested by Wenhui Quin et al. 
+[1] in 2014 is a CMOS based bio-potential acquisition system. 
+This device includes a capacitively coupled chopper 
+instrumentation amplifier, spike filter and a variable gain 
+amplifier. The device uses 0.35µm CMOS technology. Noise 
+is 0.85µVrms (0.5-100HZ) and has an external 80 kHz clock. 
+Another compressed sensing AFE biosensor suggested by 
+Daibashish Gangopadhyay, et al. [2] is based on 0.13µm 
+CMOS with alias-free sub-Nyquist acquisition through 
+compressed sensing. 
+Shang-Lin Wu et al. [3] proposed a fully integrated 16 
+channel AFE circuitry comprising of differential difference 
+amplifiers and DC offset rejection components. It has a noise 
+efficiency factor 2.78 and total input referred noise of 
+0.826µVrms. Also, it works in the target frequency range of 
+0.1Hz-1.0 kHz. 
+Seunghyun Lim et al. [4]suggested the use of AC coupled 
+stabilised instrumentation amplifier for low noise and a 
+capacitive impedance boosting loop for high input impedance. 
+This method leads to an input impedance of 3.5GΩ and a 
+CMRR of 139.1dB. This AFE was fabricated using a 0.18µm 
+CMOS process. The input noise was measured to be 
+0.205µVrms in the bandwidth of 0.5Hz-100Hz.
+A biopotential acquisition AFE suggested by Seunghyun Im et 
+al. [5]provides effective DC offset and ripple rejection. This 
+uses a capacitively coupled chopper instrumentation amplifier 
+to achieve low noise. Input noise is 1.6 µVrms in a bandwidth 
+from 1Hz to 100Hz. Ripple artifacts are reduced using a 
+continuous time AC coupled ripple reduction loop and DC 
+servo loop. 
+FPGA is used for devising the wireless healthcare monitor 
+system as proposed by Kuen-Chih Lin and Wai-Chi Fang [6]. 
+This highly integrated hardware design includes a biomedical 
+front end device to acquire and digitize EEG or ECG data. 
+This also includes a control interface to control front end 
+circuits. Wireless Bluetooth is used to transmit the signal 
+between processor and display platform. 
+Pavan Bhargava et al [7] designed a 262nW AFE for 
+batteryless EEG acquisition. This ‘deploy and forget’ EEG 
+system is capable of batteryless wireless transmission of 
+neural data. It uses digital feedback loop to cancel electrode 
+offset and noise pre-amplification. A dual-slope charge 
+
+=== PDF PAGE 2 ===
+ 
+sampling acquisition neural system is propo
+Lee et al [8]. This AFE uses the charge s
+for conditioning the acquired data-amplify
+sampling the data simultaneously. The PW
+into a circular shift register to produce a ps
+for wireless transmission. This system is 8-
+on 0.35µm CMOS consuming 255µW. T
+noise is 6.50µVrms in the 288-10k frequenc
+III. SYSTEM STRUCTURE AND S
+ADS1299EEG FE 
+ADS1299 (for EEG application) hardwar
+MMBO Modular EVM motherboard (as 
+interface) connected to the ADS 1299EE
+board. A universal AC to DC wall ada
+provide the +6V DC supply. 
+TABLE 1 
+Some of the features supported include￾HARDWARE FEATURES SOFT
+FEATUR
+>Configurable - 
+-bipolar/unipolar supply 
+operation 
+ -internal/external clock 
+ -DC coupled inputs 
+ -reference electrode 
+ -bias electrode 
+>External bias electrode 
+drive 
+>External shield drive 
+amplifier 
+>virtu
+FFT, 
+analysis 
+>enab
+for data 
+Fig2:ADS1299EEG FE schematic
+osed by Seung Bae 
+sampling technique 
+fying, filtering and 
+WM output is input 
+eudo-digital output 
+channel, fabricated 
+The input referred 
+cy range. 
+CHEME OF
+re consists of the 
+the digital control 
+EG FE evaluation 
+apter is present to 
+TWARE 
+RES 
+ual oscilloscope, 
+histogram for 
+ble data exporting 
+post processing 
+Fig1: ADS1299EEG FE and the MM
+Figure 1 gives the ADS129
+with the MMBO control board. 
+is further connected to the co
+analysis of the data.Figure 2 gi
+the ADS circuit board. 
+MBO circuit boards. 
+99EEG FE circuit board along 
+This evaluation module (EVM) 
+mputer using a USB port for 
+ives the schematic diagram for 
+
+=== PDF PAGE 3 ===
+ 
+IV.HARDWARE DESIGN AND COMPONENTS 
+The ADS1299EEG FE board is configured (Fig.3) to be used 
+with MMBO data converter. 
+Fig3: ADS 1299 EEG functional block diagram [8] 
+ 
+External support circuitry provided for testing includes 
+external references, clocks, lead-off resistors and shield drive 
+amplifiers. Some of the hardware components are- 
+- Power Supply: The main power supplies for the 
+front-end board are supplied by MMBO through 
+jumper J4. ADS1299EEG FE is set for a default 
+unipolar analog supply of +5V and +1.8V or +3V 
+digital supply. 
+- Clock: ADS1299 has an on-chip oscillator 
+circuit with a frequency of 2.048 ± 5% MHz powered 
+by +1.8V or +3V digital supply. The provision of 
+attaching an external clock is also present for higher 
+accuracy needs. 
+- Reference: There is an on-chip reference circuit 
+which provides reference voltages. External 
+reference can be provided using U3 generator and 
+driver buffer. 
+- Analog inputs: The device board is designed for 8 
+channel input. It works on 2 modes￾1) Differential Input Mode 
+2) Single Ended Inputs 
+Apart from these hardware features, some of the other 
+system on chip features are- 
+- On-chip bias amplifier and oscillator 
+- Programmable MUX to enable setting of reference 
+and bias electrode. 
+- DC/AC lead off detection 
+- Low channel noise (1µVpp for 65Hz bandwidth) 
+- Eight integrated INAs and eight 24-bit ADCs 
+- Data rates of 250 to 16,000 samples per second 
+V. SOFTWARE PACKAGE GUI AND CHANNEL
+REGISTERS 
+The ADS1299EEG FE evaluation module GUI has the 
+following features: 
+- ADC register: This tab includes all the control 
+registers (channel registers, LOFF and BIAS, GPIO 
+and other registers, register map) in a series of tabs 
+- Analysis: This tab provides different ways to 
+interpret the acquired data in a series of related tabs 
+(Scope, FFT, Histogram) 
+- Apart from these, there is an ‘About tab’ and ‘Save 
+tab’ for providing information about the EVM and 
+saving the data respectively. 
+Registers: The following are the ADC registers and their 
+functions (as present in ADS1299EEG FE)- 
+- Global channel Register: 
+This allows the user to manipulate the device configuration 
+such as MRB/Daisy-chain mode, clock connection, data rate, 
+internal test source amplitude and frequency, reference 
+voltage, bias drive and the lead-off registers. 
+- Channel Control Registers: 
+This enables the user to configure the front end MUX 
+globally or individually. 
+- GPIO and Other Registers: 
+This controls the four general purpose I/O pins, SRB1 
+control, pulse mode control and lead off comparators. 
+- Lead-Off and BIAS Registers: 
+This includes controls for lead-off detection, lead-off status 
+register, bias voltage and internal bias drive amplifier. 
+- Register Map: 
+This allows the user to view the state of all the internal 
+registers. 
+Analysis: This measures the exact amplitude of the input 
+signals from each channel. Also, noise, sampling rate, PGA 
+gain can also be evaluated. 
+- Waveform examination tool: This helps zoom in the 
+waveform for selective analysis. 
+- Histogram tool: This gives the bin separation of 
+different amplitudes of the EEG waveform 
+harmonics in the form of histograms. 
+FFT tool: This allows the user to examine the channel 
+specific spectrum and also evaluate SNR, THD, CMRR, etc. 
+VI.SYSTEM CHARACTERISTICS 
+Following are some of the electrical characteristics of the 
+ADS1299 that makes it superior to some of its counterparts. 
+- Input referred noise- 1µVpp for a frequency range of 
+0.01-70Hz 
+- Offset error- 60µV 
+- Gain error- 0.1% of full scale 
+
+=== PDF PAGE 4 ===
+ 
+- Common mode rejection ratio- (-)
+and 60Hz] 
+- Total Harmonic Distortion- (-)99d
+݂ூே=10Hz] 
+Some of the characteristic plots of the electr
+of ADS1299 [10] 
+)120dB [݂஼ெ=50Hz 
+dB [ܸூே=-0.5dBFs, 
+rical characteristics 
+VII. EVM T
+(a) On-Chip Input Short 
+This test gives the chann
+To conduct this test, the
+setting the input MUX o
+registers are set such th
+channel input shorted an
+(b) External Input Short 
+Here the positive and ne
+to a common voltage v
+used to determine the inp
+the bias current appears 
+input 5k impedance. 
+(c) Common Reference on 
+Here all negative inputs
+reference. Consequently
+setting is used to check 
+this test includes the cha
+5kΩ resistors. 
+(d) Buffered Common Refe
+The previous test yields 
+3.2nA for a 16 chan
+progressively with incre
+To avoid this, the comm
+connecting all negativ
+current however has a t
+introduced by an addition
+(e) Test Signal and Other M
+The internally generated
+signal integrity while t
+supply voltage, temperat
+(f) Arbitrary Input Signal 
+Any arbitrary input sign
+corresponding results ob
+either using the differen
+ended input method. 
+VIII. CO
+ADS1299EEG analog front e
+improvement in the existing 
+simultaneous sampling device p
+TEST OPTIONS 
+nel noise present and the offset. 
+e input is internally shorted by 
+of each channel to 001. Control 
+hat gain is 24, SRB2 is open, 
+nd power-down is normal. 
+egative input channels are tied 
+via a 5kΩ resistor. This test is 
+put bias current on noise. Here, 
+as a DC offset because of the 
+Negative Inputs 
+s are connected to a common 
+y an on-board test using this 
+the noise present. The noise in 
+annel noise and that of the two 
+erence Input 
+leakage current of the order of 
+nnel system which increases 
+ase in the number of channels. 
+mon reference is buffered before 
+ve inputs. Reduced leakage 
+trade-off with increased noise 
+nal op-amp (buffer). 
+MUX inputs 
+d test signal is used to check 
+the MUX is used to measure 
+ture, etc. 
+nal can be fed via J6 and the 
+btained. This can be done by 
+ntial input method or the single 
+ONCLUSION
+end module provides an overall 
+technologies. This 8 channel 
+provides low noise, low power 
+
+=== PDF PAGE 5 ===
+ 
+data acquisition. Apart from these, it has a host of hardware 
+programmable features which makes it user friendly. The 
+software provides a host of features for data analysis and 
+evaluation thus giving signal processors an apt simulation 
+platform. 
+ACKNOWLEDGMENT
+Special thanks for all the facility, the support and 
+encouragement which was received by me from the members 
+of the Research Lab of the Instrumentation & Control 
+Engineering Division, Netaji Subhas Institute of Technology, 
+New Delhi. 
+REFERENCES
+[1] W Qin; K Ke; Y Wang; Y Qin; T Yi; Z Hong, "A low power 
+analog front-end for portable biopotential acquisition 
+systems," Solid-State and Integrated Circuit Technology 
+(ICSICT), 2014 12th IEEE International Conference on , vol., 
+no., pp.1,3, 28-31 Oct. 2014 
+[2] D.Gangopadhyay, .; E G Allstot, .; AMR Dixon, .; K 
+Natarajan, ; S Gupta,.; D.J Allstot,., "Compressed Sensing 
+Analog Front-End for Bio-Sensor Applications," Solid-State 
+Circuits, IEEE Journal of , vol.49, no.2, pp.426,438, Feb. 2014 
+[3] S L Wu1, P-T Huang, T C Huang, K N Chen, J C Chiou, K H 
+Chen, C-T Chiu, HM Tong, C T Chuang and W Hwang, 
+Energy-Efficient Low-Noise 16-Channel AnalogFront-End 
+Circuit for Bio-potential Acquisition
+[4] S Lim; C Seok; H H Kim; H Song; H Ko, "A fully integrated 
+electroencephalogram (EEG) analog front-end IC with 
+capacitive input impedance boosting loop," Custom Integrated 
+Circuits Conference (CICC), 2014 IEEE Proceedings of the , 
+vol., no., pp.1,4, 15-17 Sept. 2014 
+[5] S Im; C Seok; H H Kim; H Song; H Ko; D D Cho, "A 
+versatile biopotential acquisition analog front end IC with 
+effective DC offset and ripple rejection," Integrated Circuits 
+(ISIC), 2014 14th International Symposium on , vol., no., 
+pp.504,507, 10-12 Dec. 2014 
+[6] KC Lin; W C Fang, "A highly integrated hardware design 
+implemented on FPGA for a wireless healthcare monitoring 
+system," Consumer Electronics - Taiwan (ICCE-TW), 2014 
+IEEE International Conference on , vol., no., pp.187,188, 26-
+28 May 2014 
+[7] Bhargava, P.; Hairston, W.D.; Proie, R.M., "A 262nW analog 
+front end with a digitally-assisted low noise amplifier for 
+batteryless EEG acquisition," SOI-3D-Subthreshold 
+Microelectronics Technology Unified Conference (S3S), 2014 
+IEEE , vol., no., pp.1,2, 6-9 Oct. 2014 
+[8] Lee SB, Lee B, Gosselin B, Ghovanloo M. A Dual Slope 
+Charge Sampling Analog Front-End for a Wireless Neural 
+Recording System. Conference proceedings: . Annual 
+International Conference of the IEEE Engineering in Medicine 
+and Biology Society IEEE Engineering in Medicine and 
+Biology Society Annual Conference. 2014;2014:3134-3137. 
+[9] EEG Front-End Performance Demonstration Kit, User's Guide 
+ SLAU443A–May 2012–Revised October 2014 
+[10] Low-Noise, 8-Channel, 24-Bit Analog Front-End for 
+Biopotential Measurements, SBAS499A –July 2012–Revised 
+August 2012 

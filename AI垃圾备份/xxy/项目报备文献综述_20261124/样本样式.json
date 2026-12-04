@@ -1,0 +1,2398 @@
+{
+  "sections": [
+    {
+      "page_width": 21.00086111111111,
+      "page_height": 29.70036111111111,
+      "top_margin": 2.54,
+      "bottom_margin": 2.54,
+      "left_margin": 3.175,
+      "right_margin": 3.175
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "文献综述",
+      "style": "Normal (Web)",
+      "alignment": "CENTER (1)",
+      "first_indent": "None",
+      "line_spacing": "None",
+      "runs": [
+        {
+          "text": "文献综述",
+          "font": "Segoe UI",
+          "size": 18.0,
+          "bold": null,
+          "east": "<w:r xmlns:w=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\" xmlns:wpc=\"http://schemas.microsoft.com/office/word/2010/wordprocessingCanvas\" xmlns:cx=\"http://schemas.microsoft.com/office/drawing/2014/chartex\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:o=\"urn:schemas-microsoft-com:office:office\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:m=\"http://schemas.openxmlformats.org/officeDocument/2006/math\" xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:wp14=\"http://schemas.microsoft.com/office/word/2010/wordprocessingDrawing\" xmlns:wp=\"http://schemas.openxmlformats.org/drawingml/2006/wordprocessingDrawing\" xmlns:w10=\"urn:schemas-microsoft-com:office:word\" xmlns:w14=\"http://schemas.microsoft.com/office/word/2010/wordml\" xmlns:w15=\"http://schemas.microsoft.com/office/word/2012/wordml\" xmlns:w16se=\"http://schemas.microsoft.com/office/word/2015/wordml/symex\" xmlns:wpg=\"http://schemas.microsoft.com/office/word/2010/wordprocessingGroup\" xmlns:wpi=\"http://schemas.microsoft.com/office/word/2010/wordprocessingInk\" xmlns:wne=\"http://schemas.microsoft.com/office/word/2006/wordml\" xmlns:wps=\"http://schemas.microsoft.com/office/word/2010/wordprocessingShape\" w:rsidRPr=\"00DA1B8B\">\n  <w:rPr>\n    <w:rStyle w:val=\"a4\"/>\n    <w:rFonts w:ascii=\"Segoe UI\" w:hAnsi=\"Segoe UI\" w:cs=\"Segoe UI\" w:hint=\"eastAsia\"/>\n    <w:sz w:val=\"36\"/>\n    <w:szCs w:val=\"36\"/>\n  </w:rPr>\n  <w:t>文献综述</w:t>\n</w:r>\n"
+        }
+      ]
+    },
+    {
+      "text": "屏蔽技术，作为一种重要的降噪与信号处理技术，在现代科技与工业的迅速发展中占据了举足轻重的地位。该技术通过有效抑制或阻挡干扰信号，优化信号传输路径，从而广泛应用于多个领域。随着科技的不断进步，屏蔽技术不仅在传统声学领域持续深化发展，而且在气动技术和通信干扰等新兴领域也展现出了前所未有的潜力和广泛应用的前景。",
+      "style": "Normal (Web)",
+      "alignment": "None",
+      "first_indent": "304800",
+      "line_spacing": "None",
+      "runs": [
+        {
+          "text": "屏蔽技术，作为一种重要的降噪与信号处理技术，在现代科技与工业的迅速发展中占据了举足轻重的地位。该技术通过有效抑制或阻挡干",
+          "font": "Segoe UI",
+          "size": null,
+          "bold": false,
+          "east": ""
+        }
+      ]
+    },
+    {
+      "text": "近年来，屏蔽技术的研究领域和应用场景逐步扩展。它在声学噪声控制中解决了水声通信中的干扰问题，在气动技术中帮助减轻了高噪声环境对人类和设备的损害，同时在通信领域为信息安全提供了有效保障。本文旨在全面综述屏蔽技术在这些领域的最新研究成果与应用现状，并探讨其未来发展方向，以期为相关领域的研究人员和工程实践者提供启发与参考。",
+      "style": "Normal (Web)",
+      "alignment": "None",
+      "first_indent": "304800",
+      "line_spacing": "None",
+      "runs": [
+        {
+          "text": "近年来，屏蔽技术的研究领域和应用场景逐步扩展。它在声学噪声控制中解决了水声通信中的干扰问题，在气动技术中帮助减轻了高噪声",
+          "font": "Segoe UI",
+          "size": null,
+          "bold": false,
+          "east": ""
+        }
+      ]
+    },
+    {
+      "text": "在声学领域，屏蔽技术主要应用于噪声控制和信号增强。这一技术的核心在于通过隔离和抑制干扰噪声，优化目标信号的传播路径，从而实现更高效的信息传递和环境噪声的降低。",
+      "style": "Normal (Web)",
+      "alignment": "None",
+      "first_indent": "304800",
+      "line_spacing": "None",
+      "runs": [
+        {
+          "text": "在声学领域，屏蔽技术主要应用于噪声控制和信号增强。这一技术的核心在于通过隔离和抑制干扰噪声，优化目标信号的传播路径，从而",
+          "font": "Segoe UI",
+          "size": null,
+          "bold": false,
+          "east": ""
+        }
+      ]
+    },
+    {
+      "text": "例如，《多途信道中声屏蔽及声聚焦》一文中，惠俊英等人提出了一种基于多途信道的声屏蔽技术。通过设计特定的滤波器，研究人员成功地在频域内屏蔽干扰信号，同时聚焦目标信号，从而实现了抗干扰和信号增强的双重效果。这种技术在水声工程领域具有显著的应用价值，尤其是在复杂环境下的抗拖船干扰中表现出色。此外，该研究还系统地分析了声屏蔽及",
+      "style": "Normal (Web)",
+      "alignment": "None",
+      "first_indent": "304800",
+      "line_spacing": "None",
+      "runs": [
+        {
+          "text": "例如，《多途信道中声屏蔽及声聚焦》一文中，",
+          "font": "Segoe UI",
+          "size": null,
+          "bold": false,
+          "east": ""
+        },
+        {
+          "text": "惠俊英",
+          "font": "Segoe UI",
+          "size": null,
+          "bold": false,
+          "east": ""
+        },
+        {
+          "text": "等人提出了一种基于多途信道的声屏蔽技术。通过设计特定的滤波器，研究人员成功地在频域内屏蔽干扰信号，同时聚焦目标信号，从而",
+          "font": "Segoe UI",
+          "size": null,
+          "bold": false,
+          "east": ""
+        }
+      ]
+    },
+    {
+      "text": "此外，针对气动技术领域的冲击射流噪声，《一种超声速气体冲击射流噪声的屏蔽抑制方法》提出了一种创新的喷嘴屏蔽方法。这一方法通过有效阻隔反馈声波，使其无法到达喷嘴唇口，同时避免屏蔽物与射流的直接接触，从而显著降低噪声水平。实验数据表明，这种方法的降噪效果可达5dB以上，同时对设备运行效率和环境适应性的提升也具有积极作用。该",
+      "style": "Normal (Web)",
+      "alignment": "None",
+      "first_indent": "304800",
+      "line_spacing": "None",
+      "runs": [
+        {
+          "text": "此外，针对气动技术领域的冲击射流噪声，《一种超声速气体冲击射流噪声的屏蔽抑制方法》提出了一种创新的喷嘴屏蔽方法。这一方法",
+          "font": "Segoe UI",
+          "size": null,
+          "bold": false,
+          "east": ""
+        },
+        {
+          "text": "5dB",
+          "font": "Segoe UI",
+          "size": null,
+          "bold": false,
+          "east": ""
+        },
+        {
+          "text": "以上，同时对设备运行效率和环境适应性的提升也具有积极作用。该研究不仅拓宽了屏蔽技术在降噪领域的应用范围，也为航空、工业生",
+          "font": "Segoe UI",
+          "size": null,
+          "bold": false,
+          "east": ""
+        }
+      ]
+    },
+    {
+      "text": "气动技术中的屏蔽技术研究以解决高噪声环境对设备和人类的影响为重点。噪声作为航空航天和工业制造中长期存在的难题，不仅影响工作环境的舒适度，还可能对设备的运行稳定性造成不利影响。",
+      "style": "Normal (Web)",
+      "alignment": "None",
+      "first_indent": "304800",
+      "line_spacing": "None",
+      "runs": [
+        {
+          "text": "气动技术中的屏蔽技术研究以解决高噪声环境对设备和人类的影响为重点。噪声作为航空航天和工业制造中长期存在的难题，不仅影响工",
+          "font": "Segoe UI",
+          "size": null,
+          "bold": false,
+          "east": ""
+        }
+      ]
+    },
+    {
+      "text": "例如，在《一种超声速气体冲击射流噪声的屏蔽抑制方法》中，韩标等人深入研究了冲击射流的离散频率噪声产生机理，并基于此提出了一种创新性的屏蔽降噪方法。通过破坏反馈环的形成，该方法有效抑制了离散频率噪声的产生。实验结果显示，这一技术的降噪效果显著，不仅降低了噪声强度，还提高了气动设备的工作效率与可靠性。",
+      "style": "Normal (Web)",
+      "alignment": "None",
+      "first_indent": "304800",
+      "line_spacing": "None",
+      "runs": [
+        {
+          "text": "例如，在《一种超声速气体冲击射流噪声的屏蔽抑制方法》中，",
+          "font": "Segoe UI",
+          "size": null,
+          "bold": false,
+          "east": ""
+        },
+        {
+          "text": "韩标等人",
+          "font": "Segoe UI",
+          "size": null,
+          "bold": false,
+          "east": ""
+        },
+        {
+          "text": "深入研究了冲击射流的离散频率噪声产生机理，并基于此提出了一种创新性的屏蔽降噪方法。通过破坏反馈环的形成，该方法有效抑制了",
+          "font": "Segoe UI",
+          "size": null,
+          "bold": false,
+          "east": ""
+        }
+      ]
+    },
+    {
+      "text": "此外，屏蔽技术的应用还为气动效率的提升提供了助力。例如，通过调整屏蔽物的形状和材质，研究人员能够进一步优化流体的动态特性，从而减少湍流噪声的产生。这种研究成果在航空发动机、风力发电机组等领域均具有广泛的应用潜力，不仅推动了气动技术的发展，也为相关行业的技术升级奠定了基础。",
+      "style": "Normal (Web)",
+      "alignment": "None",
+      "first_indent": "304800",
+      "line_spacing": "None",
+      "runs": [
+        {
+          "text": "此外，屏蔽技术的应用还为气动效率的提升提供了助力。例如，通过调整屏蔽物的形状和材质，研究人员能够进一步优化流体的动态特性",
+          "font": "Segoe UI",
+          "size": null,
+          "bold": false,
+          "east": ""
+        }
+      ]
+    },
+    {
+      "text": "通信干扰领域的屏蔽技术主要集中于保护信息安全和优化通信设备性能。随着无线通信的普及和数据安全需求的提升，屏蔽技术在信息保密与通信管理中的地位愈发重要。",
+      "style": "Normal (Web)",
+      "alignment": "None",
+      "first_indent": "304800",
+      "line_spacing": "None",
+      "runs": [
+        {
+          "text": "通信干扰领域的屏蔽技术主要集中于保护信息安全和优化通信设备性能。随着无线通信的普及和数据安全需求的提升，屏蔽技术在信息保",
+          "font": "Segoe UI",
+          "size": null,
+          "bold": false,
+          "east": ""
+        }
+      ]
+    },
+    {
+      "text": "在《噪声阻塞式手机干扰机设计》一文中，张晓发等人提出了一种基于噪声调频的射频干扰装置设计方案。该装置利用VCO技术生成宽带射频噪声，对GSM和CDMA网络的关键频段进行有效屏蔽，从而实现了通信设备功能的精准干扰。这一成果在军事保密、会议安全和商业竞争等场景中展现了重要价值，为通信干扰技术的发展提供了有力支持。",
+      "style": "Normal (Web)",
+      "alignment": "None",
+      "first_indent": "304800",
+      "line_spacing": "None",
+      "runs": [
+        {
+          "text": "在《噪声阻塞式手机干扰机设计》一文中，",
+          "font": "Segoe UI",
+          "size": null,
+          "bold": false,
+          "east": ""
+        },
+        {
+          "text": "张晓发等人",
+          "font": "Segoe UI",
+          "size": null,
+          "bold": false,
+          "east": ""
+        },
+        {
+          "text": "提出了一种基于噪声调频的射频干扰装置设计方案。该装置利用",
+          "font": "Segoe UI",
+          "size": null,
+          "bold": false,
+          "east": ""
+        }
+      ]
+    },
+    {
+      "text": "与此同时，屏蔽技术在抗干扰设备中的应用也逐渐多元化。例如，一些研究通过结合射频屏蔽和信号加密技术，不仅阻止了外部信号的侵入，还优化了内部信号的传输路径，从而提升了设备的抗干扰能力。这些研究成果为无线通信技术的可持续发展和安全升级提供了重要保障。",
+      "style": "Normal (Web)",
+      "alignment": "None",
+      "first_indent": "304800",
+      "line_spacing": "None",
+      "runs": [
+        {
+          "text": "与此同时，屏蔽技术在抗干扰设备中的应用也逐渐多元化。例如，一些研究通过结合射频屏蔽和信号加密技术，不仅阻止了外部信号的侵",
+          "font": "Segoe UI",
+          "size": null,
+          "bold": false,
+          "east": ""
+        }
+      ]
+    },
+    {
+      "text": "在现代电子战和隐私保护领域，超声波屏蔽技术的研究显得尤为重要。随着技术的发展，传统的录音设备和智能手机等便携设备可能成为信息泄露的隐患。为了应对这一挑战，研究者们提出了多种超声波屏蔽技术，旨在保护隐私不受非法录音的侵犯。本文综述了三篇关键文献，探讨了超声波屏蔽技术的最新进展。",
+      "style": "Normal (Web)",
+      "alignment": "None",
+      "first_indent": "304800",
+      "line_spacing": "None",
+      "runs": [
+        {
+          "text": "在现代电子战和隐私保护领域，超声波屏蔽技术的研究显得尤为重要。随着技术的发展，传统的录音设备和智能手机等便携设备可能成为",
+          "font": "Segoe UI",
+          "size": null,
+          "bold": null,
+          "east": ""
+        }
+      ]
+    },
+    {
+      "text": "《You Can Hear But You Cannot Record: Privacy Protection by Jamming Audio Recording》提出了一种名为UltraArray的超声波屏蔽技术。该技术基于声学参数阵列理论，通过双频带（DSB）调制将可听频率波转换为超声波频率，实现了对智能手机等设",
+      "style": "Normal (Web)",
+      "alignment": "None",
+      "first_indent": "304800",
+      "line_spacing": "None",
+      "runs": [
+        {
+          "text": "《",
+          "font": "Segoe UI",
+          "size": null,
+          "bold": null,
+          "east": ""
+        },
+        {
+          "text": "You Can Hear But You Cannot Record: Privacy Protection by Ja",
+          "font": "Segoe UI",
+          "size": null,
+          "bold": null,
+          "east": ""
+        },
+        {
+          "text": "》提出了一种名为",
+          "font": "Segoe UI",
+          "size": null,
+          "bold": null,
+          "east": ""
+        }
+      ]
+    },
+    {
+      "text": "其次，《基于深度学习的超声波通信噪声消除方法研究》通过深度学习技术，特别是全卷积时域音频分离网络（Conv-TasNet）和双路径循环神经网络（DPRNN），显著提高了通信信号的信噪比。",
+      "style": "Normal (Web)",
+      "alignment": "None",
+      "first_indent": "304800",
+      "line_spacing": "None",
+      "runs": [
+        {
+          "text": "其次，《基于深度学习的超声波通信噪声消除方法研究》通过深度学习技术，特别是全卷积时域音频分离网络（",
+          "font": "Segoe UI",
+          "size": null,
+          "bold": null,
+          "east": ""
+        },
+        {
+          "text": "Conv-TasNet",
+          "font": "Segoe UI",
+          "size": null,
+          "bold": null,
+          "east": ""
+        },
+        {
+          "text": "）和双路径循环神经网络（",
+          "font": "Segoe UI",
+          "size": null,
+          "bold": null,
+          "east": ""
+        }
+      ]
+    },
+    {
+      "text": "超声通信系统框图",
+      "style": "Normal (Web)",
+      "alignment": "CENTER (1)",
+      "first_indent": "None",
+      "line_spacing": "None",
+      "runs": [
+        {
+          "text": "超声通信系统框图",
+          "font": "Segoe UI",
+          "size": null,
+          "bold": null,
+          "east": "<w:r xmlns:w=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\" xmlns:wpc=\"http://schemas.microsoft.com/office/word/2010/wordprocessingCanvas\" xmlns:cx=\"http://schemas.microsoft.com/office/drawing/2014/chartex\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:o=\"urn:schemas-microsoft-com:office:office\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:m=\"http://schemas.openxmlformats.org/officeDocument/2006/math\" xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:wp14=\"http://schemas.microsoft.com/office/word/2010/wordprocessingDrawing\" xmlns:wp=\"http://schemas.openxmlformats.org/drawingml/2006/wordprocessingDrawing\" xmlns:w10=\"urn:schemas-microsoft-com:office:word\" xmlns:w14=\"http://schemas.microsoft.com/office/word/2010/wordml\" xmlns:w15=\"http://schemas.microsoft.com/office/word/2012/wordml\" xmlns:w16se=\"http://schemas.microsoft.com/office/word/2015/wordml/symex\" xmlns:wpg=\"http://schemas.microsoft.com/office/word/2010/wordprocessingGroup\" xmlns:wpi=\"http://schemas.microsoft.com/office/word/2010/wordprocessingInk\" xmlns:wne=\"http://schemas.microsoft.com/office/word/2006/wordml\" xmlns:wps=\"http://schemas.microsoft.com/office/word/2010/wordprocessingShape\" w:rsidRPr=\"004A4AC3\">\n  <w:rPr>\n    <w:rFonts w:ascii=\"Segoe UI\" w:hAnsi=\"Segoe UI\" w:cs=\"Segoe UI\" w:hint=\"eastAsia\"/>\n    <w:bCs/>\n  </w:rPr>\n  <w:t>超声通信系统框图</w:t>\n</w:r>\n"
+        }
+      ]
+    },
+    {
+      "text": "Conv-TasNet模型在1Mbps通信速率下实现了20.51dB的SDR提升量和46.52dB的SI-SNR提升量，而DPRNN模型进一步提升性能，实现了24.39dB的SDR提升量和103.11dB的SI-SNR提升量。这些成果表明，深度学习技术在提高超声波通信质量方面具有巨大潜力，为超声波屏蔽技术的发展提供了新",
+      "style": "Normal (Web)",
+      "alignment": "None",
+      "first_indent": "304800",
+      "line_spacing": "None",
+      "runs": [
+        {
+          "text": "Conv-TasNet",
+          "font": "Segoe UI",
+          "size": null,
+          "bold": null,
+          "east": ""
+        },
+        {
+          "text": "模型在",
+          "font": "Segoe UI",
+          "size": null,
+          "bold": null,
+          "east": ""
+        },
+        {
+          "text": "1Mbps",
+          "font": "Segoe UI",
+          "size": null,
+          "bold": null,
+          "east": ""
+        }
+      ]
+    },
+    {
+      "text": "自适应滤波器干扰消除模型",
+      "style": "Normal (Web)",
+      "alignment": "CENTER (1)",
+      "first_indent": "None",
+      "line_spacing": "None",
+      "runs": [
+        {
+          "text": "自适应滤波器干扰消除模型",
+          "font": "Segoe UI",
+          "size": null,
+          "bold": null,
+          "east": "<w:r xmlns:w=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\" xmlns:wpc=\"http://schemas.microsoft.com/office/word/2010/wordprocessingCanvas\" xmlns:cx=\"http://schemas.microsoft.com/office/drawing/2014/chartex\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:o=\"urn:schemas-microsoft-com:office:office\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:m=\"http://schemas.openxmlformats.org/officeDocument/2006/math\" xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:wp14=\"http://schemas.microsoft.com/office/word/2010/wordprocessingDrawing\" xmlns:wp=\"http://schemas.openxmlformats.org/drawingml/2006/wordprocessingDrawing\" xmlns:w10=\"urn:schemas-microsoft-com:office:word\" xmlns:w14=\"http://schemas.microsoft.com/office/word/2010/wordml\" xmlns:w15=\"http://schemas.microsoft.com/office/word/2012/wordml\" xmlns:w16se=\"http://schemas.microsoft.com/office/word/2015/wordml/symex\" xmlns:wpg=\"http://schemas.microsoft.com/office/word/2010/wordprocessingGroup\" xmlns:wpi=\"http://schemas.microsoft.com/office/word/2010/wordprocessingInk\" xmlns:wne=\"http://schemas.microsoft.com/office/word/2006/wordml\" xmlns:wps=\"http://schemas.microsoft.com/office/word/2010/wordprocessingShape\" w:rsidRPr=\"004A4AC3\">\n  <w:rPr>\n    <w:rFonts w:ascii=\"Segoe UI\" w:hAnsi=\"Segoe UI\" w:cs=\"Segoe UI\" w:hint=\"eastAsia\"/>\n    <w:bCs/>\n  </w:rPr>\n  <w:t>自适应滤波器干扰消除模型</w:t>\n</w:r>\n"
+        }
+      ]
+    },
+    {
+      "text": "最后，《雷达和干扰机一体化信号的波形设计》从雷达和干扰机一体化的角度，探讨了信号波形设计的重要性。文中介绍了混沌调制雷达波形和线性调频-相位编码（PC-LFM）复合波形设计，分析了这些波形的探测和干扰性能。",
+      "style": "Normal (Web)",
+      "alignment": "None",
+      "first_indent": "304800",
+      "line_spacing": "None",
+      "runs": [
+        {
+          "text": "最后，《雷达和干扰机一体化信号的波形设计》从雷达和干扰机一体化的角度，探讨了信号波形设计的重要性。文中介绍了混沌调制雷达",
+          "font": "Segoe UI",
+          "size": null,
+          "bold": null,
+          "east": ""
+        },
+        {
+          "text": "-",
+          "font": "Segoe UI",
+          "size": null,
+          "bold": null,
+          "east": ""
+        },
+        {
+          "text": "相位编码（",
+          "font": "Segoe UI",
+          "size": null,
+          "bold": null,
+          "east": ""
+        }
+      ]
+    },
+    {
+      "text": "LFM 信号一个脉冲周期的时域波形",
+      "style": "Normal (Web)",
+      "alignment": "CENTER (1)",
+      "first_indent": "None",
+      "line_spacing": "None",
+      "runs": [
+        {
+          "text": "LFM ",
+          "font": "Segoe UI",
+          "size": null,
+          "bold": null,
+          "east": "<w:r xmlns:w=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\" xmlns:wpc=\"http://schemas.microsoft.com/office/word/2010/wordprocessingCanvas\" xmlns:cx=\"http://schemas.microsoft.com/office/drawing/2014/chartex\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:o=\"urn:schemas-microsoft-com:office:office\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:m=\"http://schemas.openxmlformats.org/officeDocument/2006/math\" xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:wp14=\"http://schemas.microsoft.com/office/word/2010/wordprocessingDrawing\" xmlns:wp=\"http://schemas.openxmlformats.org/drawingml/2006/wordprocessingDrawing\" xmlns:w10=\"urn:schemas-microsoft-com:office:word\" xmlns:w14=\"http://schemas.microsoft.com/office/word/2010/wordml\" xmlns:w15=\"http://schemas.microsoft.com/office/word/2012/wordml\" xmlns:w16se=\"http://schemas.microsoft.com/office/word/2015/wordml/symex\" xmlns:wpg=\"http://schemas.microsoft.com/office/word/2010/wordprocessingGroup\" xmlns:wpi=\"http://schemas.microsoft.com/office/word/2010/wordprocessingInk\" xmlns:wne=\"http://schemas.microsoft.com/office/word/2006/wordml\" xmlns:wps=\"http://schemas.microsoft.com/office/word/2010/wordprocessingShape\" w:rsidRPr=\"004A4AC3\">\n  <w:rPr>\n    <w:rFonts w:ascii=\"Segoe UI\" w:hAnsi=\"Segoe UI\" w:cs=\"Segoe UI\" w:hint=\"eastAsia\"/>\n    <w:bCs/>\n  </w:rPr>\n  <w:t xml:space=\"preserve\">LFM </w:t>\n</w:r>\n"
+        },
+        {
+          "text": "信号一个脉冲周期的时域波形",
+          "font": "Segoe UI",
+          "size": null,
+          "bold": null,
+          "east": "<w:r xmlns:w=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\" xmlns:wpc=\"http://schemas.microsoft.com/office/word/2010/wordprocessingCanvas\" xmlns:cx=\"http://schemas.microsoft.com/office/drawing/2014/chartex\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:o=\"urn:schemas-microsoft-com:office:office\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:m=\"http://schemas.openxmlformats.org/officeDocument/2006/math\" xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:wp14=\"http://schemas.microsoft.com/office/word/2010/wordprocessingDrawing\" xmlns:wp=\"http://schemas.openxmlformats.org/drawingml/2006/wordprocessingDrawing\" xmlns:w10=\"urn:schemas-microsoft-com:office:word\" xmlns:w14=\"http://schemas.microsoft.com/office/word/2010/wordml\" xmlns:w15=\"http://schemas.microsoft.com/office/word/2012/wordml\" xmlns:w16se=\"http://schemas.microsoft.com/office/word/2015/wordml/symex\" xmlns:wpg=\"http://schemas.microsoft.com/office/word/2010/wordprocessingGroup\" xmlns:wpi=\"http://schemas.microsoft.com/office/word/2010/wordprocessingInk\" xmlns:wne=\"http://schemas.microsoft.com/office/word/2006/wordml\" xmlns:wps=\"http://schemas.microsoft.com/office/word/2010/wordprocessingShape\" w:rsidRPr=\"004A4AC3\">\n  <w:rPr>\n    <w:rFonts w:ascii=\"Segoe UI\" w:hAnsi=\"Segoe UI\" w:cs=\"Segoe UI\" w:hint=\"eastAsia\"/>\n    <w:bCs/>\n  </w:rPr>\n  <w:t>信号一个脉冲周期的时域波形</w:t>\n</w:r>\n"
+        }
+      ]
+    },
+    {
+      "text": "LFM 信号幅度、相角和频率",
+      "style": "Normal (Web)",
+      "alignment": "CENTER (1)",
+      "first_indent": "None",
+      "line_spacing": "None",
+      "runs": [
+        {
+          "text": "LFM ",
+          "font": "Segoe UI",
+          "size": null,
+          "bold": null,
+          "east": "<w:r xmlns:w=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\" xmlns:wpc=\"http://schemas.microsoft.com/office/word/2010/wordprocessingCanvas\" xmlns:cx=\"http://schemas.microsoft.com/office/drawing/2014/chartex\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:o=\"urn:schemas-microsoft-com:office:office\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:m=\"http://schemas.openxmlformats.org/officeDocument/2006/math\" xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:wp14=\"http://schemas.microsoft.com/office/word/2010/wordprocessingDrawing\" xmlns:wp=\"http://schemas.openxmlformats.org/drawingml/2006/wordprocessingDrawing\" xmlns:w10=\"urn:schemas-microsoft-com:office:word\" xmlns:w14=\"http://schemas.microsoft.com/office/word/2010/wordml\" xmlns:w15=\"http://schemas.microsoft.com/office/word/2012/wordml\" xmlns:w16se=\"http://schemas.microsoft.com/office/word/2015/wordml/symex\" xmlns:wpg=\"http://schemas.microsoft.com/office/word/2010/wordprocessingGroup\" xmlns:wpi=\"http://schemas.microsoft.com/office/word/2010/wordprocessingInk\" xmlns:wne=\"http://schemas.microsoft.com/office/word/2006/wordml\" xmlns:wps=\"http://schemas.microsoft.com/office/word/2010/wordprocessingShape\" w:rsidRPr=\"004A4AC3\">\n  <w:rPr>\n    <w:rFonts w:ascii=\"Segoe UI\" w:hAnsi=\"Segoe UI\" w:cs=\"Segoe UI\" w:hint=\"eastAsia\"/>\n    <w:bCs/>\n  </w:rPr>\n  <w:t xml:space=\"preserve\">LFM </w:t>\n</w:r>\n"
+        },
+        {
+          "text": "信号幅度、相角和频率",
+          "font": "Segoe UI",
+          "size": null,
+          "bold": null,
+          "east": "<w:r xmlns:w=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\" xmlns:wpc=\"http://schemas.microsoft.com/office/word/2010/wordprocessingCanvas\" xmlns:cx=\"http://schemas.microsoft.com/office/drawing/2014/chartex\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:o=\"urn:schemas-microsoft-com:office:office\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:m=\"http://schemas.openxmlformats.org/officeDocument/2006/math\" xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:wp14=\"http://schemas.microsoft.com/office/word/2010/wordprocessingDrawing\" xmlns:wp=\"http://schemas.openxmlformats.org/drawingml/2006/wordprocessingDrawing\" xmlns:w10=\"urn:schemas-microsoft-com:office:word\" xmlns:w14=\"http://schemas.microsoft.com/office/word/2010/wordml\" xmlns:w15=\"http://schemas.microsoft.com/office/word/2012/wordml\" xmlns:w16se=\"http://schemas.microsoft.com/office/word/2015/wordml/symex\" xmlns:wpg=\"http://schemas.microsoft.com/office/word/2010/wordprocessingGroup\" xmlns:wpi=\"http://schemas.microsoft.com/office/word/2010/wordprocessingInk\" xmlns:wne=\"http://schemas.microsoft.com/office/word/2006/wordml\" xmlns:wps=\"http://schemas.microsoft.com/office/word/2010/wordprocessingShape\" w:rsidRPr=\"004A4AC3\">\n  <w:rPr>\n    <w:rFonts w:ascii=\"Segoe UI\" w:hAnsi=\"Segoe UI\" w:cs=\"Segoe UI\" w:hint=\"eastAsia\"/>\n    <w:bCs/>\n  </w:rPr>\n  <w:t>信号幅度、相角和频率</w:t>\n</w:r>\n"
+        }
+      ]
+    },
+    {
+      "text": "LFM 信号的模糊函数三维图",
+      "style": "Normal (Web)",
+      "alignment": "CENTER (1)",
+      "first_indent": "None",
+      "line_spacing": "None",
+      "runs": [
+        {
+          "text": "LFM ",
+          "font": "Segoe UI",
+          "size": null,
+          "bold": null,
+          "east": "<w:r xmlns:w=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\" xmlns:wpc=\"http://schemas.microsoft.com/office/word/2010/wordprocessingCanvas\" xmlns:cx=\"http://schemas.microsoft.com/office/drawing/2014/chartex\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:o=\"urn:schemas-microsoft-com:office:office\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:m=\"http://schemas.openxmlformats.org/officeDocument/2006/math\" xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:wp14=\"http://schemas.microsoft.com/office/word/2010/wordprocessingDrawing\" xmlns:wp=\"http://schemas.openxmlformats.org/drawingml/2006/wordprocessingDrawing\" xmlns:w10=\"urn:schemas-microsoft-com:office:word\" xmlns:w14=\"http://schemas.microsoft.com/office/word/2010/wordml\" xmlns:w15=\"http://schemas.microsoft.com/office/word/2012/wordml\" xmlns:w16se=\"http://schemas.microsoft.com/office/word/2015/wordml/symex\" xmlns:wpg=\"http://schemas.microsoft.com/office/word/2010/wordprocessingGroup\" xmlns:wpi=\"http://schemas.microsoft.com/office/word/2010/wordprocessingInk\" xmlns:wne=\"http://schemas.microsoft.com/office/word/2006/wordml\" xmlns:wps=\"http://schemas.microsoft.com/office/word/2010/wordprocessingShape\" w:rsidRPr=\"004A4AC3\">\n  <w:rPr>\n    <w:rFonts w:ascii=\"Segoe UI\" w:hAnsi=\"Segoe UI\" w:cs=\"Segoe UI\" w:hint=\"eastAsia\"/>\n    <w:bCs/>\n  </w:rPr>\n  <w:t xml:space=\"preserve\">LFM </w:t>\n</w:r>\n"
+        },
+        {
+          "text": "信号的模糊函数三维图",
+          "font": "Segoe UI",
+          "size": null,
+          "bold": null,
+          "east": "<w:r xmlns:w=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\" xmlns:wpc=\"http://schemas.microsoft.com/office/word/2010/wordprocessingCanvas\" xmlns:cx=\"http://schemas.microsoft.com/office/drawing/2014/chartex\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:o=\"urn:schemas-microsoft-com:office:office\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:m=\"http://schemas.openxmlformats.org/officeDocument/2006/math\" xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:wp14=\"http://schemas.microsoft.com/office/word/2010/wordprocessingDrawing\" xmlns:wp=\"http://schemas.openxmlformats.org/drawingml/2006/wordprocessingDrawing\" xmlns:w10=\"urn:schemas-microsoft-com:office:word\" xmlns:w14=\"http://schemas.microsoft.com/office/word/2010/wordml\" xmlns:w15=\"http://schemas.microsoft.com/office/word/2012/wordml\" xmlns:w16se=\"http://schemas.microsoft.com/office/word/2015/wordml/symex\" xmlns:wpg=\"http://schemas.microsoft.com/office/word/2010/wordprocessingGroup\" xmlns:wpi=\"http://schemas.microsoft.com/office/word/2010/wordprocessingInk\" xmlns:wne=\"http://schemas.microsoft.com/office/word/2006/wordml\" xmlns:wps=\"http://schemas.microsoft.com/office/word/2010/wordprocessingShape\" w:rsidRPr=\"004A4AC3\">\n  <w:rPr>\n    <w:rFonts w:ascii=\"Segoe UI\" w:hAnsi=\"Segoe UI\" w:cs=\"Segoe UI\" w:hint=\"eastAsia\"/>\n    <w:bCs/>\n  </w:rPr>\n  <w:t>信号的模糊函数三维图</w:t>\n</w:r>\n"
+        }
+      ]
+    },
+    {
+      "text": "混沌调制波形因其不可预测性和宽带特性，展现出良好的干扰效果，而PC-LFM波形则在保持探测能力的同时，增强了信号的抗干扰能力。",
+      "style": "Normal (Web)",
+      "alignment": "None",
+      "first_indent": "304800",
+      "line_spacing": "None",
+      "runs": [
+        {
+          "text": "混沌调制波形因其不可预测性和宽带特性，展现出良好的干扰效果，而",
+          "font": "Segoe UI",
+          "size": null,
+          "bold": null,
+          "east": ""
+        },
+        {
+          "text": "PC-LFM",
+          "font": "Segoe UI",
+          "size": null,
+          "bold": null,
+          "east": ""
+        },
+        {
+          "text": "波形则在保持探测能力的同时，增强了信号的抗干扰能力。",
+          "font": "Segoe UI",
+          "size": null,
+          "bold": null,
+          "east": ""
+        }
+      ]
+    },
+    {
+      "text": "混沌体制下的一体化系统",
+      "style": "Normal (Web)",
+      "alignment": "CENTER (1)",
+      "first_indent": "None",
+      "line_spacing": "None",
+      "runs": [
+        {
+          "text": "混沌体制下的一体化系统",
+          "font": "Segoe UI",
+          "size": null,
+          "bold": null,
+          "east": "<w:r xmlns:w=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\" xmlns:wpc=\"http://schemas.microsoft.com/office/word/2010/wordprocessingCanvas\" xmlns:cx=\"http://schemas.microsoft.com/office/drawing/2014/chartex\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:o=\"urn:schemas-microsoft-com:office:office\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:m=\"http://schemas.openxmlformats.org/officeDocument/2006/math\" xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:wp14=\"http://schemas.microsoft.com/office/word/2010/wordprocessingDrawing\" xmlns:wp=\"http://schemas.openxmlformats.org/drawingml/2006/wordprocessingDrawing\" xmlns:w10=\"urn:schemas-microsoft-com:office:word\" xmlns:w14=\"http://schemas.microsoft.com/office/word/2010/wordml\" xmlns:w15=\"http://schemas.microsoft.com/office/word/2012/wordml\" xmlns:w16se=\"http://schemas.microsoft.com/office/word/2015/wordml/symex\" xmlns:wpg=\"http://schemas.microsoft.com/office/word/2010/wordprocessingGroup\" xmlns:wpi=\"http://schemas.microsoft.com/office/word/2010/wordprocessingInk\" xmlns:wne=\"http://schemas.microsoft.com/office/word/2006/wordml\" xmlns:wps=\"http://schemas.microsoft.com/office/word/2010/wordprocessingShape\" w:rsidRPr=\"004A4AC3\">\n  <w:rPr>\n    <w:rFonts w:ascii=\"Segoe UI\" w:hAnsi=\"Segoe UI\" w:cs=\"Segoe UI\" w:hint=\"eastAsia\"/>\n    <w:bCs/>\n  </w:rPr>\n  <w:t>混沌体制下的一体化系统</w:t>\n</w:r>\n"
+        }
+      ]
+    },
+    {
+      "text": "这篇文章还研究了其数学形式、时域、频域特性，给出了一体化信号的瞬时相位和瞬时频率。推导了 PC-LFM 一体化信号的模糊函数数学表达式，仿真分析了模糊函数图，研究了 PC-LFM 回波信号的计算方法。根据模糊函数和信号功率谱，对PC-LFM 一体化信号的探测和干扰性能进行了横向对比和分析。最后得到结论：所设计的线性调频",
+      "style": "Normal (Web)",
+      "alignment": "None",
+      "first_indent": "304800",
+      "line_spacing": "None",
+      "runs": [
+        {
+          "text": "这篇文章还研究了其数学形式、时域、频域特性，给出了一体化信号的瞬时相位和瞬时频率。推导了",
+          "font": "Segoe UI",
+          "size": null,
+          "bold": null,
+          "east": ""
+        },
+        {
+          "text": " ",
+          "font": "Segoe UI",
+          "size": null,
+          "bold": null,
+          "east": ""
+        },
+        {
+          "text": "PC-LFM ",
+          "font": "Segoe UI",
+          "size": null,
+          "bold": null,
+          "east": ""
+        }
+      ]
+    },
+    {
+      "text": "PC-LFM 一体化信号模糊函数；图(a)为三维图，图(b)为轮廓图",
+      "style": "Normal (Web)",
+      "alignment": "None",
+      "first_indent": "304800",
+      "line_spacing": "None",
+      "runs": [
+        {
+          "text": "PC-LFM ",
+          "font": "Segoe UI",
+          "size": null,
+          "bold": null,
+          "east": ""
+        },
+        {
+          "text": "一体化信号模糊函数；图",
+          "font": "Segoe UI",
+          "size": null,
+          "bold": null,
+          "east": ""
+        },
+        {
+          "text": "(a)",
+          "font": "Segoe UI",
+          "size": null,
+          "bold": null,
+          "east": ""
+        }
+      ]
+    },
+    {
+      "text": "这些研究成果为超声波屏蔽装置的设计提供了理论支持，特别是在如何设计能够有效干扰特定频率的信号方面。",
+      "style": "Normal (Web)",
+      "alignment": "None",
+      "first_indent": "304800",
+      "line_spacing": "None",
+      "runs": [
+        {
+          "text": "这些研究成果为超声波屏蔽装置的设计提供了理论支持，特别是在如何设计能够有效干扰特定频率的信号方面。",
+          "font": "Segoe UI",
+          "size": null,
+          "bold": null,
+          "east": ""
+        }
+      ]
+    },
+    {
+      "text": "随着智能设备的快速发展，利用一些录音设备诸如智能手机、录音笔等窃取信息的手段显得更为方便和隐蔽，这对于个人、企业和政府都存在着不小的隐患． 目前常见的对于录音设备的防窃听方式有: 音频屏蔽方式，播放一些背景噪声来湮没语音信号，显然这种方式很受环境条件的制约，且会给人带来极大的打扰和不便; 电磁波屏蔽方式，通过发射大功率",
+      "style": "Normal (Web)",
+      "alignment": "None",
+      "first_indent": "None",
+      "line_spacing": "None",
+      "runs": [
+        {
+          "text": "随着智能设备的快速发展，利用一些录音设备诸如智能手机、录音笔等窃取信息的手段显得更为方便和隐蔽，这对于个人、企业和政府都",
+          "font": "Segoe UI",
+          "size": null,
+          "bold": null,
+          "east": ""
+        },
+        {
+          "text": " ",
+          "font": "Segoe UI",
+          "size": null,
+          "bold": null,
+          "east": ""
+        },
+        {
+          "text": "目前常见的对于录音设备的防窃听方式有",
+          "font": "Segoe UI",
+          "size": null,
+          "bold": null,
+          "east": ""
+        }
+      ]
+    },
+    {
+      "text": "《基于声学参量阵理论的超声波防录音屏蔽研究与实现》一文提到：声学 Berktay 宽带参量阵理论模型指出将宽带信号对高频声波调制后进入非线性系统会发生解调并产生低频噪声，可以对录入手机内部的正常语音形成屏蔽，它为设计一种防录音窃听方案提供了一种全新的思路．基于参量阵理论，此文提出一种使用超声波对录音进行屏蔽的方案，并对",
+      "style": "Normal (Web)",
+      "alignment": "None",
+      "first_indent": "None",
+      "line_spacing": "None",
+      "runs": [
+        {
+          "text": "《基于声学参量阵理论的超声波防录音屏蔽研究与实现》一文提到：声学",
+          "font": "Segoe UI",
+          "size": null,
+          "bold": null,
+          "east": ""
+        },
+        {
+          "text": " ",
+          "font": "Segoe UI",
+          "size": null,
+          "bold": null,
+          "east": ""
+        },
+        {
+          "text": "Berktay",
+          "font": "Segoe UI",
+          "size": null,
+          "bold": null,
+          "east": ""
+        }
+      ]
+    },
+    {
+      "text": "此文主要贡献包括: ",
+      "style": "Normal (Web)",
+      "alignment": "None",
+      "first_indent": "None",
+      "line_spacing": "None",
+      "runs": [
+        {
+          "text": "此文主要贡献包括",
+          "font": "Segoe UI",
+          "size": null,
+          "bold": null,
+          "east": "<w:r xmlns:w=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\" xmlns:wpc=\"http://schemas.microsoft.com/office/word/2010/wordprocessingCanvas\" xmlns:cx=\"http://schemas.microsoft.com/office/drawing/2014/chartex\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:o=\"urn:schemas-microsoft-com:office:office\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:m=\"http://schemas.openxmlformats.org/officeDocument/2006/math\" xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:wp14=\"http://schemas.microsoft.com/office/word/2010/wordprocessingDrawing\" xmlns:wp=\"http://schemas.openxmlformats.org/drawingml/2006/wordprocessingDrawing\" xmlns:w10=\"urn:schemas-microsoft-com:office:word\" xmlns:w14=\"http://schemas.microsoft.com/office/word/2010/wordml\" xmlns:w15=\"http://schemas.microsoft.com/office/word/2012/wordml\" xmlns:w16se=\"http://schemas.microsoft.com/office/word/2015/wordml/symex\" xmlns:wpg=\"http://schemas.microsoft.com/office/word/2010/wordprocessingGroup\" xmlns:wpi=\"http://schemas.microsoft.com/office/word/2010/wordprocessingInk\" xmlns:wne=\"http://schemas.microsoft.com/office/word/2006/wordml\" xmlns:wps=\"http://schemas.microsoft.com/office/word/2010/wordprocessingShape\" w:rsidRPr=\"004A4AC3\">\n  <w:rPr>\n    <w:rFonts w:ascii=\"Segoe UI\" w:hAnsi=\"Segoe UI\" w:cs=\"Segoe UI\" w:hint=\"eastAsia\"/>\n    <w:bCs/>\n  </w:rPr>\n  <w:t>此文主要贡献包括</w:t>\n</w:r>\n"
+        },
+        {
+          "text": ": ",
+          "font": "Segoe UI",
+          "size": null,
+          "bold": null,
+          "east": "<w:r xmlns:w=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\" xmlns:wpc=\"http://schemas.microsoft.com/office/word/2010/wordprocessingCanvas\" xmlns:cx=\"http://schemas.microsoft.com/office/drawing/2014/chartex\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:o=\"urn:schemas-microsoft-com:office:office\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:m=\"http://schemas.openxmlformats.org/officeDocument/2006/math\" xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:wp14=\"http://schemas.microsoft.com/office/word/2010/wordprocessingDrawing\" xmlns:wp=\"http://schemas.openxmlformats.org/drawingml/2006/wordprocessingDrawing\" xmlns:w10=\"urn:schemas-microsoft-com:office:word\" xmlns:w14=\"http://schemas.microsoft.com/office/word/2010/wordml\" xmlns:w15=\"http://schemas.microsoft.com/office/word/2012/wordml\" xmlns:w16se=\"http://schemas.microsoft.com/office/word/2015/wordml/symex\" xmlns:wpg=\"http://schemas.microsoft.com/office/word/2010/wordprocessingGroup\" xmlns:wpi=\"http://schemas.microsoft.com/office/word/2010/wordprocessingInk\" xmlns:wne=\"http://schemas.microsoft.com/office/word/2006/wordml\" xmlns:wps=\"http://schemas.microsoft.com/office/word/2010/wordprocessingShape\" w:rsidRPr=\"004A4AC3\">\n  <w:rPr>\n    <w:rFonts w:ascii=\"Segoe UI\" w:hAnsi=\"Segoe UI\" w:cs=\"Segoe UI\" w:hint=\"eastAsia\"/>\n    <w:bCs/>\n  </w:rPr>\n  <w:t xml:space=\"preserve\">: </w:t>\n</w:r>\n"
+        }
+      ]
+    },
+    {
+      "text": "①针对现有录音屏蔽方案不能同时拥有良好的屏蔽效果与隐蔽性的问题，设计了一种由超声波进行屏蔽的方案．首先生成一组经过加密的原始二进制信号序列; 接着对其进行直接序列扩频; 最后进行 BASK 调制将其频率提升至超声波频段．对产生的超声波信号进行功率放大，由换能器发射向目标设备． ",
+      "style": "Normal (Web)",
+      "alignment": "None",
+      "first_indent": "None",
+      "line_spacing": "None",
+      "runs": [
+        {
+          "text": "①针对现有录音屏蔽方案不能同时拥有良好的屏蔽效果与隐蔽性的问题，设计了一种由超声波进行屏蔽的方案．首先生成一组经过加密的",
+          "font": "Segoe UI",
+          "size": null,
+          "bold": null,
+          "east": ""
+        },
+        {
+          "text": "; ",
+          "font": "Segoe UI",
+          "size": null,
+          "bold": null,
+          "east": ""
+        },
+        {
+          "text": "接着对其进行直接序列扩频",
+          "font": "Segoe UI",
+          "size": null,
+          "bold": null,
+          "east": ""
+        }
+      ]
+    },
+    {
+      "text": "②基于提出的屏蔽方案，搭建出实际的屏蔽系统，设计测试实验方案，对屏蔽系统进行测试和评估，进行实验的设备包括苹果、华为等品牌的智能手机．",
+      "style": "Normal (Web)",
+      "alignment": "None",
+      "first_indent": "None",
+      "line_spacing": "None",
+      "runs": [
+        {
+          "text": "②基于提出的屏蔽方案，搭建出实际的屏蔽系统，设计测试实验方案，对屏蔽系统进行测试和评估，进行实验的设备包括苹果、华为等品",
+          "font": "Segoe UI",
+          "size": null,
+          "bold": null,
+          "east": ""
+        }
+      ]
+    },
+    {
+      "text": "此文提出的系统主要实现了在隐蔽情况下向手机麦克风发送携带有噪声的超声信号，在手机内部非线性系统的解调作用下重新生成低频噪声屏蔽信号，完成对录音中的有效语音信息覆盖，保护说话人的说话内容不会被通信设备记录．系统主要由 3 个单元组成: 低频宽带噪声生成单元、超声屏蔽信号生成单元和超声波发射单元．",
+      "style": "Normal (Web)",
+      "alignment": "None",
+      "first_indent": "304800",
+      "line_spacing": "None",
+      "runs": [
+        {
+          "text": "此文提出的系统主要实现了在隐蔽情况下向手机麦克风发送携带有噪声的超声信号，在手机内部非线性系统的解调作用下重新生成低频噪",
+          "font": "Segoe UI",
+          "size": null,
+          "bold": null,
+          "east": ""
+        },
+        {
+          "text": "系统主要由",
+          "font": "Segoe UI",
+          "size": null,
+          "bold": null,
+          "east": ""
+        },
+        {
+          "text": " 3 ",
+          "font": "Segoe UI",
+          "size": null,
+          "bold": null,
+          "east": ""
+        }
+      ]
+    },
+    {
+      "text": "系统主要设计方案如下: ",
+      "style": "Normal (Web)",
+      "alignment": "None",
+      "first_indent": "None",
+      "line_spacing": "None",
+      "runs": [
+        {
+          "text": "系统主要设计方案如下",
+          "font": "Segoe UI",
+          "size": null,
+          "bold": null,
+          "east": "<w:r xmlns:w=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\" xmlns:wpc=\"http://schemas.microsoft.com/office/word/2010/wordprocessingCanvas\" xmlns:cx=\"http://schemas.microsoft.com/office/drawing/2014/chartex\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:o=\"urn:schemas-microsoft-com:office:office\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:m=\"http://schemas.openxmlformats.org/officeDocument/2006/math\" xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:wp14=\"http://schemas.microsoft.com/office/word/2010/wordprocessingDrawing\" xmlns:wp=\"http://schemas.openxmlformats.org/drawingml/2006/wordprocessingDrawing\" xmlns:w10=\"urn:schemas-microsoft-com:office:word\" xmlns:w14=\"http://schemas.microsoft.com/office/word/2010/wordml\" xmlns:w15=\"http://schemas.microsoft.com/office/word/2012/wordml\" xmlns:w16se=\"http://schemas.microsoft.com/office/word/2015/wordml/symex\" xmlns:wpg=\"http://schemas.microsoft.com/office/word/2010/wordprocessingGroup\" xmlns:wpi=\"http://schemas.microsoft.com/office/word/2010/wordprocessingInk\" xmlns:wne=\"http://schemas.microsoft.com/office/word/2006/wordml\" xmlns:wps=\"http://schemas.microsoft.com/office/word/2010/wordprocessingShape\" w:rsidRPr=\"004A4AC3\">\n  <w:rPr>\n    <w:rFonts w:ascii=\"Segoe UI\" w:hAnsi=\"Segoe UI\" w:cs=\"Segoe UI\"/>\n    <w:bCs/>\n  </w:rPr>\n  <w:t>系统主要设计方案如下</w:t>\n</w:r>\n"
+        },
+        {
+          "text": ": ",
+          "font": "Segoe UI",
+          "size": null,
+          "bold": null,
+          "east": "<w:r xmlns:w=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\" xmlns:wpc=\"http://schemas.microsoft.com/office/word/2010/wordprocessingCanvas\" xmlns:cx=\"http://schemas.microsoft.com/office/drawing/2014/chartex\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:o=\"urn:schemas-microsoft-com:office:office\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:m=\"http://schemas.openxmlformats.org/officeDocument/2006/math\" xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:wp14=\"http://schemas.microsoft.com/office/word/2010/wordprocessingDrawing\" xmlns:wp=\"http://schemas.openxmlformats.org/drawingml/2006/wordprocessingDrawing\" xmlns:w10=\"urn:schemas-microsoft-com:office:word\" xmlns:w14=\"http://schemas.microsoft.com/office/word/2010/wordml\" xmlns:w15=\"http://schemas.microsoft.com/office/word/2012/wordml\" xmlns:w16se=\"http://schemas.microsoft.com/office/word/2015/wordml/symex\" xmlns:wpg=\"http://schemas.microsoft.com/office/word/2010/wordprocessingGroup\" xmlns:wpi=\"http://schemas.microsoft.com/office/word/2010/wordprocessingInk\" xmlns:wne=\"http://schemas.microsoft.com/office/word/2006/wordml\" xmlns:wps=\"http://schemas.microsoft.com/office/word/2010/wordprocessingShape\" w:rsidRPr=\"004A4AC3\">\n  <w:rPr>\n    <w:rFonts w:ascii=\"Segoe UI\" w:hAnsi=\"Segoe UI\" w:cs=\"Segoe UI\"/>\n    <w:bCs/>\n  </w:rPr>\n  <w:t xml:space=\"preserve\">: </w:t>\n</w:r>\n"
+        }
+      ]
+    },
+    {
+      "text": "1.在低频宽带噪声生成单元，主要工作包括: ",
+      "style": "Normal (Web)",
+      "alignment": "None",
+      "first_indent": "None",
+      "line_spacing": "None",
+      "runs": [
+        {
+          "text": "1.",
+          "font": "Segoe UI",
+          "size": null,
+          "bold": null,
+          "east": "<w:r xmlns:w=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\" xmlns:wpc=\"http://schemas.microsoft.com/office/word/2010/wordprocessingCanvas\" xmlns:cx=\"http://schemas.microsoft.com/office/drawing/2014/chartex\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:o=\"urn:schemas-microsoft-com:office:office\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:m=\"http://schemas.openxmlformats.org/officeDocument/2006/math\" xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:wp14=\"http://schemas.microsoft.com/office/word/2010/wordprocessingDrawing\" xmlns:wp=\"http://schemas.openxmlformats.org/drawingml/2006/wordprocessingDrawing\" xmlns:w10=\"urn:schemas-microsoft-com:office:word\" xmlns:w14=\"http://schemas.microsoft.com/office/word/2010/wordml\" xmlns:w15=\"http://schemas.microsoft.com/office/word/2012/wordml\" xmlns:w16se=\"http://schemas.microsoft.com/office/word/2015/wordml/symex\" xmlns:wpg=\"http://schemas.microsoft.com/office/word/2010/wordprocessingGroup\" xmlns:wpi=\"http://schemas.microsoft.com/office/word/2010/wordprocessingInk\" xmlns:wne=\"http://schemas.microsoft.com/office/word/2006/wordml\" xmlns:wps=\"http://schemas.microsoft.com/office/word/2010/wordprocessingShape\" w:rsidRPr=\"004A4AC3\">\n  <w:rPr>\n    <w:rFonts w:ascii=\"Segoe UI\" w:hAnsi=\"Segoe UI\" w:cs=\"Segoe UI\" w:hint=\"eastAsia\"/>\n    <w:bCs/>\n  </w:rPr>\n  <w:t>1.</w:t>\n</w:r>\n"
+        },
+        {
+          "text": "在低频宽带噪声生成单元，主要工作包括",
+          "font": "Segoe UI",
+          "size": null,
+          "bold": null,
+          "east": "<w:r xmlns:w=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\" xmlns:wpc=\"http://schemas.microsoft.com/office/word/2010/wordprocessingCanvas\" xmlns:cx=\"http://schemas.microsoft.com/office/drawing/2014/chartex\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:o=\"urn:schemas-microsoft-com:office:office\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:m=\"http://schemas.openxmlformats.org/officeDocument/2006/math\" xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:wp14=\"http://schemas.microsoft.com/office/word/2010/wordprocessingDrawing\" xmlns:wp=\"http://schemas.openxmlformats.org/drawingml/2006/wordprocessingDrawing\" xmlns:w10=\"urn:schemas-microsoft-com:office:word\" xmlns:w14=\"http://schemas.microsoft.com/office/word/2010/wordml\" xmlns:w15=\"http://schemas.microsoft.com/office/word/2012/wordml\" xmlns:w16se=\"http://schemas.microsoft.com/office/word/2015/wordml/symex\" xmlns:wpg=\"http://schemas.microsoft.com/office/word/2010/wordprocessingGroup\" xmlns:wpi=\"http://schemas.microsoft.com/office/word/2010/wordprocessingInk\" xmlns:wne=\"http://schemas.microsoft.com/office/word/2006/wordml\" xmlns:wps=\"http://schemas.microsoft.com/office/word/2010/wordprocessingShape\" w:rsidRPr=\"004A4AC3\">\n  <w:rPr>\n    <w:rFonts w:ascii=\"Segoe UI\" w:hAnsi=\"Segoe UI\" w:cs=\"Segoe UI\"/>\n    <w:bCs/>\n  </w:rPr>\n  <w:t>在低频宽带噪声生成单元，主要工作包括</w:t>\n</w:r>\n"
+        },
+        {
+          "text": ": ",
+          "font": "Segoe UI",
+          "size": null,
+          "bold": null,
+          "east": "<w:r xmlns:w=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\" xmlns:wpc=\"http://schemas.microsoft.com/office/word/2010/wordprocessingCanvas\" xmlns:cx=\"http://schemas.microsoft.com/office/drawing/2014/chartex\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:o=\"urn:schemas-microsoft-com:office:office\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:m=\"http://schemas.openxmlformats.org/officeDocument/2006/math\" xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:wp14=\"http://schemas.microsoft.com/office/word/2010/wordprocessingDrawing\" xmlns:wp=\"http://schemas.openxmlformats.org/drawingml/2006/wordprocessingDrawing\" xmlns:w10=\"urn:schemas-microsoft-com:office:word\" xmlns:w14=\"http://schemas.microsoft.com/office/word/2010/wordml\" xmlns:w15=\"http://schemas.microsoft.com/office/word/2012/wordml\" xmlns:w16se=\"http://schemas.microsoft.com/office/word/2015/wordml/symex\" xmlns:wpg=\"http://schemas.microsoft.com/office/word/2010/wordprocessingGroup\" xmlns:wpi=\"http://schemas.microsoft.com/office/word/2010/wordprocessingInk\" xmlns:wne=\"http://schemas.microsoft.com/office/word/2006/wordml\" xmlns:wps=\"http://schemas.microsoft.com/office/word/2010/wordprocessingShape\" w:rsidRPr=\"004A4AC3\">\n  <w:rPr>\n    <w:rFonts w:ascii=\"Segoe UI\" w:hAnsi=\"Segoe UI\" w:cs=\"Segoe UI\"/>\n    <w:bCs/>\n  </w:rPr>\n  <w:t xml:space=\"preserve\">: </w:t>\n</w:r>\n"
+        }
+      ]
+    },
+    {
+      "text": "Ⅰ) 随机数的生成和加密: 利用随机数生成算法生成一组随机数并对其使用国密算法加密以增强其随机性，生成一组用于扩频调制的 PN 码． ",
+      "style": "Normal (Web)",
+      "alignment": "None",
+      "first_indent": "None",
+      "line_spacing": "None",
+      "runs": [
+        {
+          "text": "Ⅰ",
+          "font": "微软雅黑",
+          "size": null,
+          "bold": null,
+          "east": ""
+        },
+        {
+          "text": ") ",
+          "font": "Segoe UI",
+          "size": null,
+          "bold": null,
+          "east": ""
+        },
+        {
+          "text": "随机数的生成和加密",
+          "font": "Segoe UI",
+          "size": null,
+          "bold": null,
+          "east": ""
+        }
+      ]
+    },
+    {
+      "text": "Ⅱ) 扩频调制: 利用直接序列扩频技术对原始二进制序列信号进行扩频调制，生成低频宽带噪声． ",
+      "style": "Normal (Web)",
+      "alignment": "None",
+      "first_indent": "None",
+      "line_spacing": "None",
+      "runs": [
+        {
+          "text": "Ⅱ",
+          "font": "微软雅黑",
+          "size": null,
+          "bold": null,
+          "east": ""
+        },
+        {
+          "text": ") ",
+          "font": "Segoe UI",
+          "size": null,
+          "bold": null,
+          "east": ""
+        },
+        {
+          "text": "扩频调制",
+          "font": "Segoe UI",
+          "size": null,
+          "bold": null,
+          "east": ""
+        }
+      ]
+    },
+    {
+      "text": "2.在超声屏蔽信号生成单元，主要工作包括: ",
+      "style": "Normal (Web)",
+      "alignment": "None",
+      "first_indent": "None",
+      "line_spacing": "None",
+      "runs": [
+        {
+          "text": "2.",
+          "font": "Segoe UI",
+          "size": null,
+          "bold": null,
+          "east": "<w:r xmlns:w=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\" xmlns:wpc=\"http://schemas.microsoft.com/office/word/2010/wordprocessingCanvas\" xmlns:cx=\"http://schemas.microsoft.com/office/drawing/2014/chartex\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:o=\"urn:schemas-microsoft-com:office:office\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:m=\"http://schemas.openxmlformats.org/officeDocument/2006/math\" xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:wp14=\"http://schemas.microsoft.com/office/word/2010/wordprocessingDrawing\" xmlns:wp=\"http://schemas.openxmlformats.org/drawingml/2006/wordprocessingDrawing\" xmlns:w10=\"urn:schemas-microsoft-com:office:word\" xmlns:w14=\"http://schemas.microsoft.com/office/word/2010/wordml\" xmlns:w15=\"http://schemas.microsoft.com/office/word/2012/wordml\" xmlns:w16se=\"http://schemas.microsoft.com/office/word/2015/wordml/symex\" xmlns:wpg=\"http://schemas.microsoft.com/office/word/2010/wordprocessingGroup\" xmlns:wpi=\"http://schemas.microsoft.com/office/word/2010/wordprocessingInk\" xmlns:wne=\"http://schemas.microsoft.com/office/word/2006/wordml\" xmlns:wps=\"http://schemas.microsoft.com/office/word/2010/wordprocessingShape\" w:rsidRPr=\"004A4AC3\">\n  <w:rPr>\n    <w:rFonts w:ascii=\"Segoe UI\" w:hAnsi=\"Segoe UI\" w:cs=\"Segoe UI\" w:hint=\"eastAsia\"/>\n    <w:bCs/>\n  </w:rPr>\n  <w:t>2.</w:t>\n</w:r>\n"
+        },
+        {
+          "text": "在超声屏蔽信号生成单元，主要工作包括",
+          "font": "Segoe UI",
+          "size": null,
+          "bold": null,
+          "east": "<w:r xmlns:w=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\" xmlns:wpc=\"http://schemas.microsoft.com/office/word/2010/wordprocessingCanvas\" xmlns:cx=\"http://schemas.microsoft.com/office/drawing/2014/chartex\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:o=\"urn:schemas-microsoft-com:office:office\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:m=\"http://schemas.openxmlformats.org/officeDocument/2006/math\" xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:wp14=\"http://schemas.microsoft.com/office/word/2010/wordprocessingDrawing\" xmlns:wp=\"http://schemas.openxmlformats.org/drawingml/2006/wordprocessingDrawing\" xmlns:w10=\"urn:schemas-microsoft-com:office:word\" xmlns:w14=\"http://schemas.microsoft.com/office/word/2010/wordml\" xmlns:w15=\"http://schemas.microsoft.com/office/word/2012/wordml\" xmlns:w16se=\"http://schemas.microsoft.com/office/word/2015/wordml/symex\" xmlns:wpg=\"http://schemas.microsoft.com/office/word/2010/wordprocessingGroup\" xmlns:wpi=\"http://schemas.microsoft.com/office/word/2010/wordprocessingInk\" xmlns:wne=\"http://schemas.microsoft.com/office/word/2006/wordml\" xmlns:wps=\"http://schemas.microsoft.com/office/word/2010/wordprocessingShape\" w:rsidRPr=\"004A4AC3\">\n  <w:rPr>\n    <w:rFonts w:ascii=\"Segoe UI\" w:hAnsi=\"Segoe UI\" w:cs=\"Segoe UI\"/>\n    <w:bCs/>\n  </w:rPr>\n  <w:t>在超声屏蔽信号生成单元，主要工作包括</w:t>\n</w:r>\n"
+        },
+        {
+          "text": ": ",
+          "font": "Segoe UI",
+          "size": null,
+          "bold": null,
+          "east": "<w:r xmlns:w=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\" xmlns:wpc=\"http://schemas.microsoft.com/office/word/2010/wordprocessingCanvas\" xmlns:cx=\"http://schemas.microsoft.com/office/drawing/2014/chartex\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:o=\"urn:schemas-microsoft-com:office:office\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:m=\"http://schemas.openxmlformats.org/officeDocument/2006/math\" xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:wp14=\"http://schemas.microsoft.com/office/word/2010/wordprocessingDrawing\" xmlns:wp=\"http://schemas.openxmlformats.org/drawingml/2006/wordprocessingDrawing\" xmlns:w10=\"urn:schemas-microsoft-com:office:word\" xmlns:w14=\"http://schemas.microsoft.com/office/word/2010/wordml\" xmlns:w15=\"http://schemas.microsoft.com/office/word/2012/wordml\" xmlns:w16se=\"http://schemas.microsoft.com/office/word/2015/wordml/symex\" xmlns:wpg=\"http://schemas.microsoft.com/office/word/2010/wordprocessingGroup\" xmlns:wpi=\"http://schemas.microsoft.com/office/word/2010/wordprocessingInk\" xmlns:wne=\"http://schemas.microsoft.com/office/word/2006/wordml\" xmlns:wps=\"http://schemas.microsoft.com/office/word/2010/wordprocessingShape\" w:rsidRPr=\"004A4AC3\">\n  <w:rPr>\n    <w:rFonts w:ascii=\"Segoe UI\" w:hAnsi=\"Segoe UI\" w:cs=\"Segoe UI\"/>\n    <w:bCs/>\n  </w:rPr>\n  <w:t xml:space=\"preserve\">: </w:t>\n</w:r>\n"
+        }
+      ]
+    },
+    {
+      "text": "Ⅰ) 超声载波的生成和存储: 通过外部的正弦波发生模块产生高频超声波用作载波，并通过开关子模块控制载波的通断; ",
+      "style": "Normal (Web)",
+      "alignment": "None",
+      "first_indent": "None",
+      "line_spacing": "None",
+      "runs": [
+        {
+          "text": "Ⅰ",
+          "font": "微软雅黑",
+          "size": null,
+          "bold": null,
+          "east": ""
+        },
+        {
+          "text": ") ",
+          "font": "Segoe UI",
+          "size": null,
+          "bold": null,
+          "east": ""
+        },
+        {
+          "text": "超声载波的生成和存储",
+          "font": "Segoe UI",
+          "size": null,
+          "bold": null,
+          "east": ""
+        }
+      ]
+    },
+    {
+      "text": "Ⅱ) 对扩频信号的调制: 分别以不同频率的超声波为载波，采用 BASK 调制方法，利用单片机配以 ADC 信号采样，DAC 信号生成等模块，实现了对扩频信号采样、生成与幅度调制，以及超声屏蔽信号的多路生成与输出.",
+      "style": "Normal (Web)",
+      "alignment": "None",
+      "first_indent": "None",
+      "line_spacing": "None",
+      "runs": [
+        {
+          "text": "Ⅱ",
+          "font": "微软雅黑",
+          "size": null,
+          "bold": null,
+          "east": ""
+        },
+        {
+          "text": ") ",
+          "font": "Segoe UI",
+          "size": null,
+          "bold": null,
+          "east": ""
+        },
+        {
+          "text": "对扩频信号的调制",
+          "font": "Segoe UI",
+          "size": null,
+          "bold": null,
+          "east": ""
+        }
+      ]
+    },
+    {
+      "text": "3.在超声波发射单元，主要工作包括:对超声波信号进行功率放大，再通过换能器将其发射向目标录音设备.",
+      "style": "Normal (Web)",
+      "alignment": "None",
+      "first_indent": "None",
+      "line_spacing": "None",
+      "runs": [
+        {
+          "text": "3.",
+          "font": "Segoe UI",
+          "size": null,
+          "bold": null,
+          "east": ""
+        },
+        {
+          "text": "在超声波发射单元，主要工作包括",
+          "font": "Segoe UI",
+          "size": null,
+          "bold": null,
+          "east": ""
+        },
+        {
+          "text": ":",
+          "font": "Segoe UI",
+          "size": null,
+          "bold": null,
+          "east": ""
+        }
+      ]
+    },
+    {
+      "text": "经过上面3个单元的处理之后，换能器发出的超声波信号将通过手机的麦克风进入手机内部，由于手机的麦克风对超声波信号具有较强的非线性的作用，基于参量阵理论，不同频率的超声波在非线性系统的作用下将会产生自解调效应，噪声信号由此被解调出来，通过手机内部滤波器之后，高频分量全部被滤除，低频的噪音分量得以保留，与说话人的语音混杂，完",
+      "style": "Normal (Web)",
+      "alignment": "None",
+      "first_indent": "None",
+      "line_spacing": "None",
+      "runs": [
+        {
+          "text": "经过上面",
+          "font": "Segoe UI",
+          "size": null,
+          "bold": null,
+          "east": ""
+        },
+        {
+          "text": "3",
+          "font": "Segoe UI",
+          "size": null,
+          "bold": null,
+          "east": ""
+        },
+        {
+          "text": "个单元的处理之后，换能器发出的超声波信号将通过手机的麦克风进入手机内部，由于手机的麦克风对超声波信号具有较强的非线性的作",
+          "font": "Segoe UI",
+          "size": null,
+          "bold": null,
+          "east": ""
+        }
+      ]
+    },
+    {
+      "text": "《面向语音隐私保护的选择性超声波干扰方法》一文指出：麦克风是一种能够将声波转换为电信号的设备，主要分为电容式和电磁式两种。电磁式麦克风主要利用电磁感应原理，由一个永磁铁和一个线圈组成，线圈固定在一个薄 膜上。当声波作用于薄膜时，薄膜会随着声波的振动而移动，带动线圈在磁铁的磁场中 切割磁场线。通过测量线圈中的感应电动势的",
+      "style": "Normal (Web)",
+      "alignment": "None",
+      "first_indent": "304800",
+      "line_spacing": "None",
+      "runs": [
+        {
+          "text": "《面向语音隐私保护的选择性超声波干扰方法》一文指出：麦克风是一种能够将声波转换为电信号的设备，主要分为电容式和电磁式两种",
+          "font": "Segoe UI",
+          "size": null,
+          "bold": null,
+          "east": ""
+        },
+        {
+          "text": " ",
+          "font": "Segoe UI",
+          "size": null,
+          "bold": null,
+          "east": ""
+        },
+        {
+          "text": "膜上。当声波作用于薄膜时，薄膜会随着声波的振动而移动，带动线圈在磁铁的磁场中",
+          "font": "Segoe UI",
+          "size": null,
+          "bold": null,
+          "east": ""
+        }
+      ]
+    },
+    {
+      "text": "《一种无线电信号的模拟调制参数测量系统设计》一文给出的调制类型识别模块可判断待测无线电信号的调制类型，且当输入为调频／调幅波时，测量出对应的载波频率。",
+      "style": "Normal (Web)",
+      "alignment": "None",
+      "first_indent": "None",
+      "line_spacing": "None",
+      "runs": [
+        {
+          "text": "《一种无线电信号的模拟调制参数测量系统设计》一文给出的调制类型识别模块可判断待测无线电信号的调制类型，且当输入为调频／调",
+          "font": "Segoe UI",
+          "size": null,
+          "bold": null,
+          "east": ""
+        }
+      ]
+    },
+    {
+      "text": "１）调幅波类型判断的工作原理",
+      "style": "Normal (Web)",
+      "alignment": "None",
+      "first_indent": "None",
+      "line_spacing": "None",
+      "runs": [
+        {
+          "text": "１）调幅",
+          "font": "Segoe UI",
+          "size": null,
+          "bold": null,
+          "east": "<w:r xmlns:w=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\" xmlns:wpc=\"http://schemas.microsoft.com/office/word/2010/wordprocessingCanvas\" xmlns:cx=\"http://schemas.microsoft.com/office/drawing/2014/chartex\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:o=\"urn:schemas-microsoft-com:office:office\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:m=\"http://schemas.openxmlformats.org/officeDocument/2006/math\" xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:wp14=\"http://schemas.microsoft.com/office/word/2010/wordprocessingDrawing\" xmlns:wp=\"http://schemas.openxmlformats.org/drawingml/2006/wordprocessingDrawing\" xmlns:w10=\"urn:schemas-microsoft-com:office:word\" xmlns:w14=\"http://schemas.microsoft.com/office/word/2010/wordml\" xmlns:w15=\"http://schemas.microsoft.com/office/word/2012/wordml\" xmlns:w16se=\"http://schemas.microsoft.com/office/word/2015/wordml/symex\" xmlns:wpg=\"http://schemas.microsoft.com/office/word/2010/wordprocessingGroup\" xmlns:wpi=\"http://schemas.microsoft.com/office/word/2010/wordprocessingInk\" xmlns:wne=\"http://schemas.microsoft.com/office/word/2006/wordml\" xmlns:wps=\"http://schemas.microsoft.com/office/word/2010/wordprocessingShape\" w:rsidRPr=\"004A4AC3\">\n  <w:rPr>\n    <w:rFonts w:ascii=\"Segoe UI\" w:hAnsi=\"Segoe UI\" w:cs=\"Segoe UI\" w:hint=\"eastAsia\"/>\n    <w:bCs/>\n  </w:rPr>\n  <w:t>１）调幅</w:t>\n</w:r>\n"
+        },
+        {
+          "text": "波类型",
+          "font": "Segoe UI",
+          "size": null,
+          "bold": null,
+          "east": "<w:r xmlns:w=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\" xmlns:wpc=\"http://schemas.microsoft.com/office/word/2010/wordprocessingCanvas\" xmlns:cx=\"http://schemas.microsoft.com/office/drawing/2014/chartex\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:o=\"urn:schemas-microsoft-com:office:office\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:m=\"http://schemas.openxmlformats.org/officeDocument/2006/math\" xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:wp14=\"http://schemas.microsoft.com/office/word/2010/wordprocessingDrawing\" xmlns:wp=\"http://schemas.openxmlformats.org/drawingml/2006/wordprocessingDrawing\" xmlns:w10=\"urn:schemas-microsoft-com:office:word\" xmlns:w14=\"http://schemas.microsoft.com/office/word/2010/wordml\" xmlns:w15=\"http://schemas.microsoft.com/office/word/2012/wordml\" xmlns:w16se=\"http://schemas.microsoft.com/office/word/2015/wordml/symex\" xmlns:wpg=\"http://schemas.microsoft.com/office/word/2010/wordprocessingGroup\" xmlns:wpi=\"http://schemas.microsoft.com/office/word/2010/wordprocessingInk\" xmlns:wne=\"http://schemas.microsoft.com/office/word/2006/wordml\" xmlns:wps=\"http://schemas.microsoft.com/office/word/2010/wordprocessingShape\" w:rsidRPr=\"004A4AC3\">\n  <w:rPr>\n    <w:rFonts w:ascii=\"Segoe UI\" w:hAnsi=\"Segoe UI\" w:cs=\"Segoe UI\" w:hint=\"eastAsia\"/>\n    <w:bCs/>\n  </w:rPr>\n  <w:t>波类型</w:t>\n</w:r>\n"
+        },
+        {
+          "text": "判断的工作原理",
+          "font": "Segoe UI",
+          "size": null,
+          "bold": null,
+          "east": "<w:r xmlns:w=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\" xmlns:wpc=\"http://schemas.microsoft.com/office/word/2010/wordprocessingCanvas\" xmlns:cx=\"http://schemas.microsoft.com/office/drawing/2014/chartex\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:o=\"urn:schemas-microsoft-com:office:office\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:m=\"http://schemas.openxmlformats.org/officeDocument/2006/math\" xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:wp14=\"http://schemas.microsoft.com/office/word/2010/wordprocessingDrawing\" xmlns:wp=\"http://schemas.openxmlformats.org/drawingml/2006/wordprocessingDrawing\" xmlns:w10=\"urn:schemas-microsoft-com:office:word\" xmlns:w14=\"http://schemas.microsoft.com/office/word/2010/wordml\" xmlns:w15=\"http://schemas.microsoft.com/office/word/2012/wordml\" xmlns:w16se=\"http://schemas.microsoft.com/office/word/2015/wordml/symex\" xmlns:wpg=\"http://schemas.microsoft.com/office/word/2010/wordprocessingGroup\" xmlns:wpi=\"http://schemas.microsoft.com/office/word/2010/wordprocessingInk\" xmlns:wne=\"http://schemas.microsoft.com/office/word/2006/wordml\" xmlns:wps=\"http://schemas.microsoft.com/office/word/2010/wordprocessingShape\" w:rsidRPr=\"004A4AC3\">\n  <w:rPr>\n    <w:rFonts w:ascii=\"Segoe UI\" w:hAnsi=\"Segoe UI\" w:cs=\"Segoe UI\" w:hint=\"eastAsia\"/>\n    <w:bCs/>\n  </w:rPr>\n  <w:t>判断的工作原理</w:t>\n</w:r>\n"
+        }
+      ]
+    },
+    {
+      "text": "输入待测无线电信号后，单片机先控制继电器使调幅波解调模块的 输 出 导 通，调频波解调模块的输出此时断开。待测信号先输入自动增益控制（ａｕｔｏｍａｔｉｃｇａｉｎｃｏｎ－ｔｒｏｌ，ＡＧＣ）电路稳定输出幅度并使幅度达到检波电平的要求，然后进入包络检波电路，输出的解调信号经低频电压放大后送入单片机进行采样，同时计算解调信号的",
+      "style": "Normal (Web)",
+      "alignment": "None",
+      "first_indent": "None",
+      "line_spacing": "None",
+      "runs": [
+        {
+          "text": "输入待测无线电信号后，单片机先控制继电器使调幅波解调模块的",
+          "font": "Segoe UI",
+          "size": null,
+          "bold": null,
+          "east": ""
+        },
+        {
+          "text": " ",
+          "font": "Segoe UI",
+          "size": null,
+          "bold": null,
+          "east": ""
+        },
+        {
+          "text": "输",
+          "font": "Segoe UI",
+          "size": null,
+          "bold": null,
+          "east": ""
+        }
+      ]
+    },
+    {
+      "text": "２）载波频率测量的工作原理",
+      "style": "Normal (Web)",
+      "alignment": "None",
+      "first_indent": "None",
+      "line_spacing": "None",
+      "runs": [
+        {
+          "text": "２）载波频率测量的工作原理",
+          "font": "Segoe UI",
+          "size": null,
+          "bold": null,
+          "east": "<w:r xmlns:w=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\" xmlns:wpc=\"http://schemas.microsoft.com/office/word/2010/wordprocessingCanvas\" xmlns:cx=\"http://schemas.microsoft.com/office/drawing/2014/chartex\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:o=\"urn:schemas-microsoft-com:office:office\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:m=\"http://schemas.openxmlformats.org/officeDocument/2006/math\" xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:wp14=\"http://schemas.microsoft.com/office/word/2010/wordprocessingDrawing\" xmlns:wp=\"http://schemas.openxmlformats.org/drawingml/2006/wordprocessingDrawing\" xmlns:w10=\"urn:schemas-microsoft-com:office:word\" xmlns:w14=\"http://schemas.microsoft.com/office/word/2010/wordml\" xmlns:w15=\"http://schemas.microsoft.com/office/word/2012/wordml\" xmlns:w16se=\"http://schemas.microsoft.com/office/word/2015/wordml/symex\" xmlns:wpg=\"http://schemas.microsoft.com/office/word/2010/wordprocessingGroup\" xmlns:wpi=\"http://schemas.microsoft.com/office/word/2010/wordprocessingInk\" xmlns:wne=\"http://schemas.microsoft.com/office/word/2006/wordml\" xmlns:wps=\"http://schemas.microsoft.com/office/word/2010/wordprocessingShape\" w:rsidRPr=\"004A4AC3\">\n  <w:rPr>\n    <w:rFonts w:ascii=\"Segoe UI\" w:hAnsi=\"Segoe UI\" w:cs=\"Segoe UI\" w:hint=\"eastAsia\"/>\n    <w:bCs/>\n  </w:rPr>\n  <w:t>２）载波频率测量的工作原理</w:t>\n</w:r>\n"
+        }
+      ]
+    },
+    {
+      "text": "本文创新性地使用本振信号大步长扫频和锁相环载波跟踪提取相结合的方案，配合现场可编程门阵列（ｆｉｅｌｄｐｒｏｇｒａｍｍａｂｌｅｇａｔｅａｒｒａｙ，ＦＰＧＡ）的 数 字 频 率 计 功 能，可以快速测定 ＡＭ 或 ＦＭ 信 号 的 载 波 频 率，无 需 使 用 鉴 频电路。单片机控制本振信号源输出扫频信号输入混频器１，与",
+      "style": "Normal (Web)",
+      "alignment": "None",
+      "first_indent": "None",
+      "line_spacing": "None",
+      "runs": [
+        {
+          "text": "本文创新性地使用本振信号大步长扫频和锁相环载波跟踪提取相结合的方案，配合现场可编程门阵列（ｆｉｅｌｄｐｒｏｇｒａｍｍａｂ",
+          "font": "Segoe UI",
+          "size": null,
+          "bold": null,
+          "east": ""
+        },
+        {
+          "text": " ",
+          "font": "Segoe UI",
+          "size": null,
+          "bold": null,
+          "east": ""
+        },
+        {
+          "text": "数",
+          "font": "Segoe UI",
+          "size": null,
+          "bold": null,
+          "east": ""
+        }
+      ]
+    },
+    {
+      "text": "３）调频波类型判断的工作原理",
+      "style": "Normal (Web)",
+      "alignment": "None",
+      "first_indent": "None",
+      "line_spacing": "None",
+      "runs": [
+        {
+          "text": "３）调频",
+          "font": "Segoe UI",
+          "size": null,
+          "bold": null,
+          "east": "<w:r xmlns:w=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\" xmlns:wpc=\"http://schemas.microsoft.com/office/word/2010/wordprocessingCanvas\" xmlns:cx=\"http://schemas.microsoft.com/office/drawing/2014/chartex\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:o=\"urn:schemas-microsoft-com:office:office\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:m=\"http://schemas.openxmlformats.org/officeDocument/2006/math\" xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:wp14=\"http://schemas.microsoft.com/office/word/2010/wordprocessingDrawing\" xmlns:wp=\"http://schemas.openxmlformats.org/drawingml/2006/wordprocessingDrawing\" xmlns:w10=\"urn:schemas-microsoft-com:office:word\" xmlns:w14=\"http://schemas.microsoft.com/office/word/2010/wordml\" xmlns:w15=\"http://schemas.microsoft.com/office/word/2012/wordml\" xmlns:w16se=\"http://schemas.microsoft.com/office/word/2015/wordml/symex\" xmlns:wpg=\"http://schemas.microsoft.com/office/word/2010/wordprocessingGroup\" xmlns:wpi=\"http://schemas.microsoft.com/office/word/2010/wordprocessingInk\" xmlns:wne=\"http://schemas.microsoft.com/office/word/2006/wordml\" xmlns:wps=\"http://schemas.microsoft.com/office/word/2010/wordprocessingShape\" w:rsidRPr=\"004A4AC3\">\n  <w:rPr>\n    <w:rFonts w:ascii=\"Segoe UI\" w:hAnsi=\"Segoe UI\" w:cs=\"Segoe UI\" w:hint=\"eastAsia\"/>\n    <w:bCs/>\n  </w:rPr>\n  <w:t>３）调频</w:t>\n</w:r>\n"
+        },
+        {
+          "text": "波类型",
+          "font": "Segoe UI",
+          "size": null,
+          "bold": null,
+          "east": "<w:r xmlns:w=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\" xmlns:wpc=\"http://schemas.microsoft.com/office/word/2010/wordprocessingCanvas\" xmlns:cx=\"http://schemas.microsoft.com/office/drawing/2014/chartex\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:o=\"urn:schemas-microsoft-com:office:office\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:m=\"http://schemas.openxmlformats.org/officeDocument/2006/math\" xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:wp14=\"http://schemas.microsoft.com/office/word/2010/wordprocessingDrawing\" xmlns:wp=\"http://schemas.openxmlformats.org/drawingml/2006/wordprocessingDrawing\" xmlns:w10=\"urn:schemas-microsoft-com:office:word\" xmlns:w14=\"http://schemas.microsoft.com/office/word/2010/wordml\" xmlns:w15=\"http://schemas.microsoft.com/office/word/2012/wordml\" xmlns:w16se=\"http://schemas.microsoft.com/office/word/2015/wordml/symex\" xmlns:wpg=\"http://schemas.microsoft.com/office/word/2010/wordprocessingGroup\" xmlns:wpi=\"http://schemas.microsoft.com/office/word/2010/wordprocessingInk\" xmlns:wne=\"http://schemas.microsoft.com/office/word/2006/wordml\" xmlns:wps=\"http://schemas.microsoft.com/office/word/2010/wordprocessingShape\" w:rsidRPr=\"004A4AC3\">\n  <w:rPr>\n    <w:rFonts w:ascii=\"Segoe UI\" w:hAnsi=\"Segoe UI\" w:cs=\"Segoe UI\" w:hint=\"eastAsia\"/>\n    <w:bCs/>\n  </w:rPr>\n  <w:t>波类型</w:t>\n</w:r>\n"
+        },
+        {
+          "text": "判断的工作原理",
+          "font": "Segoe UI",
+          "size": null,
+          "bold": null,
+          "east": "<w:r xmlns:w=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\" xmlns:wpc=\"http://schemas.microsoft.com/office/word/2010/wordprocessingCanvas\" xmlns:cx=\"http://schemas.microsoft.com/office/drawing/2014/chartex\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:o=\"urn:schemas-microsoft-com:office:office\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:m=\"http://schemas.openxmlformats.org/officeDocument/2006/math\" xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:wp14=\"http://schemas.microsoft.com/office/word/2010/wordprocessingDrawing\" xmlns:wp=\"http://schemas.openxmlformats.org/drawingml/2006/wordprocessingDrawing\" xmlns:w10=\"urn:schemas-microsoft-com:office:word\" xmlns:w14=\"http://schemas.microsoft.com/office/word/2010/wordml\" xmlns:w15=\"http://schemas.microsoft.com/office/word/2012/wordml\" xmlns:w16se=\"http://schemas.microsoft.com/office/word/2015/wordml/symex\" xmlns:wpg=\"http://schemas.microsoft.com/office/word/2010/wordprocessingGroup\" xmlns:wpi=\"http://schemas.microsoft.com/office/word/2010/wordprocessingInk\" xmlns:wne=\"http://schemas.microsoft.com/office/word/2006/wordml\" xmlns:wps=\"http://schemas.microsoft.com/office/word/2010/wordprocessingShape\" w:rsidRPr=\"004A4AC3\">\n  <w:rPr>\n    <w:rFonts w:ascii=\"Segoe UI\" w:hAnsi=\"Segoe UI\" w:cs=\"Segoe UI\" w:hint=\"eastAsia\"/>\n    <w:bCs/>\n  </w:rPr>\n  <w:t>判断的工作原理</w:t>\n</w:r>\n"
+        }
+      ]
+    },
+    {
+      "text": "测定载波频率ｆ０ 后，单片机控制本振信号源输出频率为ｆ０＋９０ＭＨｚ的信号作为混频器２的本振信号，混频器２的输出经 截 止 频 率 为９０ＭＨｚ的 ＬＣ 无 源 低 通 滤 波器，将待测信号的载波频率搬移到固定的９０ＭＨｚ，送入鉴频器进行解调，最后经过低通滤波和电压放大后得到解调信号。单片机采样解调信号并判断波形，若为",
+      "style": "Normal (Web)",
+      "alignment": "None",
+      "first_indent": "None",
+      "line_spacing": "None",
+      "runs": [
+        {
+          "text": "测定载波频率ｆ０",
+          "font": "Segoe UI",
+          "size": null,
+          "bold": null,
+          "east": ""
+        },
+        {
+          "text": " ",
+          "font": "Segoe UI",
+          "size": null,
+          "bold": null,
+          "east": ""
+        },
+        {
+          "text": "后，单片机控制本振信号源输出频率为ｆ０＋９０ＭＨｚ的信号作为混频器２的本振信号，混频器２的输出经",
+          "font": "Segoe UI",
+          "size": null,
+          "bold": null,
+          "east": ""
+        }
+      ]
+    },
+    {
+      "text": "随着智能设备的普及，如智能手机和语音助手（VA），未经授权的录音和窃听行为对个人隐私和安全构成了严重威胁。为了应对这一问题，研究人员提出了多种技术来防止未经授权的录音。",
+      "style": "Normal (Web)",
+      "alignment": "None",
+      "first_indent": "304800",
+      "line_spacing": "None",
+      "runs": [
+        {
+          "text": "随着智能设备的普及，如智能手机和语音助手（",
+          "font": "Segoe UI",
+          "size": null,
+          "bold": null,
+          "east": ""
+        },
+        {
+          "text": "VA",
+          "font": "Segoe UI",
+          "size": null,
+          "bold": null,
+          "east": ""
+        },
+        {
+          "text": "），未经授权的录音和窃听行为对个人隐私和安全构成了严重威胁。为了应对这一问题，研究人员提出了多种技术来防止未经授权的录音",
+          "font": "Segoe UI",
+          "size": null,
+          "bold": null,
+          "east": ""
+        }
+      ]
+    },
+    {
+      "text": "超声波录音屏蔽系统利用麦克风电路的非线性效应，将超声波信号转换为低频噪声，从而干扰录音设备对语音信号的捕捉。Chen等人在《Implement of a secure selective ultrasonic microphone jammer》中详细介绍了麦克风电路的非线性效应，并提出了利用超声波信号进行录音屏蔽的方",
+      "style": "Normal (Web)",
+      "alignment": "None",
+      "first_indent": "304800",
+      "line_spacing": "None",
+      "runs": [
+        {
+          "text": "超声波录音屏蔽系统利用麦克风电路的非线性效应，将超声波信号转换为低频噪声，从而干扰录音设备对语音信号的捕捉。",
+          "font": "Segoe UI",
+          "size": null,
+          "bold": null,
+          "east": ""
+        },
+        {
+          "text": "Chen",
+          "font": "Segoe UI",
+          "size": null,
+          "bold": null,
+          "east": ""
+        },
+        {
+          "text": "等人在《",
+          "font": "Segoe UI",
+          "size": null,
+          "bold": null,
+          "east": ""
+        }
+      ]
+    },
+    {
+      "text": "具体来说，麦克风电路在正常工作频率范围内可以视为线性系统，但当输入信号频率超出其工作频率范围时，麦克风放大器和振膜会表现出非线性特性。这种非线性特性可以用以下公式表示：",
+      "style": "Normal (Web)",
+      "alignment": "None",
+      "first_indent": "304800",
+      "line_spacing": "None",
+      "runs": [
+        {
+          "text": "具体来说，麦克风电路在正常工作频率范围内可以视为线性系统，但当输入信号频率超出其工作频率范围时，麦克风放大器和",
+          "font": "Segoe UI",
+          "size": null,
+          "bold": null,
+          "east": ""
+        },
+        {
+          "text": "振膜",
+          "font": "Segoe UI",
+          "size": null,
+          "bold": null,
+          "east": ""
+        },
+        {
+          "text": "会表现出非线性特性。这种非线性特性可以用以下公式表示：",
+          "font": "Segoe UI",
+          "size": null,
+          "bold": null,
+          "east": ""
+        }
+      ]
+    },
+    {
+      "text": "其中，是输入信号，是输出信号，是增益系数。在超声波录音屏蔽系统中，输入信号由高频音调和低频噪声信号组成。通过麦克风电路的非线性效应，这些信号会产生新的频谱成分，其中差频信号可能会落在低通滤波器的通带内，从而被记录下来。",
+      "style": "Normal (Web)",
+      "alignment": "None",
+      "first_indent": "304800",
+      "line_spacing": "None",
+      "runs": [
+        {
+          "text": "其中，",
+          "font": "Segoe UI",
+          "size": null,
+          "bold": null,
+          "east": ""
+        },
+        {
+          "text": "是输入信号，",
+          "font": "Segoe UI",
+          "size": null,
+          "bold": null,
+          "east": ""
+        },
+        {
+          "text": "是输出信号，",
+          "font": "Segoe UI",
+          "size": null,
+          "bold": null,
+          "east": ""
+        }
+      ]
+    },
+    {
+      "text": "在实现超声波录音屏蔽系统时，研究人员面临的主要挑战是如何确保系统的选择性和安全性。Chen等人提出了一种安全的选择性超声波麦克风屏蔽系统，该系统通过无线通信通道将干扰噪声传输到授权设备，授权设备可以使用自适应噪声滤波器去除噪声。他们还设计了多种宽带干扰信号，以提高系统的安全性，并防御几种典型的音频恢复方法。",
+      "style": "Normal (Web)",
+      "alignment": "None",
+      "first_indent": "304800",
+      "line_spacing": "None",
+      "runs": [
+        {
+          "text": "在实现超声波录音屏蔽系统时，研究人员面临的主要挑战是如何确保系统的选择性和安全性。",
+          "font": "Segoe UI",
+          "size": null,
+          "bold": null,
+          "east": ""
+        },
+        {
+          "text": "Chen",
+          "font": "Segoe UI",
+          "size": null,
+          "bold": null,
+          "east": ""
+        },
+        {
+          "text": "等人提出了一种安全的选择性超声波麦克风屏蔽系统，该系统通过无线通信通道将干扰噪声传输到授权设备，授权设备可以使用自适应噪",
+          "font": "Segoe UI",
+          "size": null,
+          "bold": null,
+          "east": ""
+        }
+      ]
+    },
+    {
+      "text": "具体来说，Chen等人的系统包括两个主要部分：麦克风干扰系统和授权接收设备。麦克风干扰系统包括超声波信号换能器和无线通信单元。超声波信号换能器发送高频噪声，这些噪声的频率与人类语音频率相同。同时，无线通信单元将噪声波形通过确定的协议发送到授权设备。授权接收设备应能够记录声音并接收有关干扰噪声的无线信号。通过了解录音和干",
+      "style": "Normal (Web)",
+      "alignment": "None",
+      "first_indent": "304800",
+      "line_spacing": "None",
+      "runs": [
+        {
+          "text": "具体来说，",
+          "font": "Segoe UI",
+          "size": null,
+          "bold": null,
+          "east": ""
+        },
+        {
+          "text": "Chen",
+          "font": "Segoe UI",
+          "size": null,
+          "bold": null,
+          "east": ""
+        },
+        {
+          "text": "等人的系统包括两个主要部分：麦克风干扰系统和授权接收设备。麦克风干扰系统包括超声波信号换能器和无线通信单元。超声波信号换",
+          "font": "Segoe UI",
+          "size": null,
+          "bold": null,
+          "east": ""
+        }
+      ]
+    },
+    {
+      "text": "Gombots等人在《Sound source localization – state of the art and new inverse scheme》中提出了一种基于有限元方法的逆向方案，通过求解Helmholtz方程并结合Tikhonov正则化方法，实现了对声源的精确定位和屏蔽。该方法考虑了实际环境中的几何和",
+      "style": "Normal (Web)",
+      "alignment": "None",
+      "first_indent": "304800",
+      "line_spacing": "None",
+      "runs": [
+        {
+          "text": "Gombots",
+          "font": "Segoe UI",
+          "size": null,
+          "bold": null,
+          "east": ""
+        },
+        {
+          "text": "等人在《",
+          "font": "Segoe UI",
+          "size": null,
+          "bold": null,
+          "east": ""
+        },
+        {
+          "text": "Sound source localization – state of the art and new inverse",
+          "font": "Segoe UI",
+          "size": null,
+          "bold": null,
+          "east": ""
+        }
+      ]
+    },
+    {
+      "text": "具体来说，Gombots等人的逆向方案通过最小化Tikhonov泛函来匹配测量到的麦克风信号和模拟信号。该方法基于求解Helmholtz方程，考虑了实际几何和边界条件，并使用有限元方法进行求解。通过这种方式，可以更准确地识别声源的位置和强度，从而实现更有效的屏蔽。",
+      "style": "Normal (Web)",
+      "alignment": "None",
+      "first_indent": "304800",
+      "line_spacing": "None",
+      "runs": [
+        {
+          "text": "具体来说，",
+          "font": "Segoe UI",
+          "size": null,
+          "bold": null,
+          "east": ""
+        },
+        {
+          "text": "Gombots",
+          "font": "Segoe UI",
+          "size": null,
+          "bold": null,
+          "east": ""
+        },
+        {
+          "text": "等人的逆向方案通过最小化",
+          "font": "Segoe UI",
+          "size": null,
+          "bold": null,
+          "east": ""
+        }
+      ]
+    },
+    {
+      "text": "Han等人在《UltraJam: Ultrasonic adaptive jammer based on nonlinearity effect of microphone circuits》中设计了一种轻量级且安全的自适应超声波麦克风屏蔽系统UltraJam。该系统利用白高斯噪声（WGN）作为主要干扰信号，并通过差分",
+      "style": "Normal (Web)",
+      "alignment": "None",
+      "first_indent": "304800",
+      "line_spacing": "None",
+      "runs": [
+        {
+          "text": "Han",
+          "font": "Segoe UI",
+          "size": null,
+          "bold": null,
+          "east": ""
+        },
+        {
+          "text": "等人在《",
+          "font": "Segoe UI",
+          "size": null,
+          "bold": null,
+          "east": ""
+        },
+        {
+          "text": "UltraJam",
+          "font": "Segoe UI",
+          "size": null,
+          "bold": null,
+          "east": ""
+        }
+      ]
+    },
+    {
+      "text": "具体来说，UltraJam系统包括两个主要部分：干扰信号生成和发射器。干扰信号生成部分生成多个不同频带的白高斯噪声，并通过差分增益控制机制根据麦克风的频率响应特性和距离自适应调整每个频带信号的增益系数。发射器部分通过超声波换能器阵列发送这些干扰信号。此外，系统还添加了三个单频信号（25 kHz、32 kHz和40 kH",
+      "style": "Normal (Web)",
+      "alignment": "None",
+      "first_indent": "304800",
+      "line_spacing": "None",
+      "runs": [
+        {
+          "text": "具体来说，",
+          "font": "Segoe UI",
+          "size": null,
+          "bold": null,
+          "east": ""
+        },
+        {
+          "text": "UltraJam",
+          "font": "Segoe UI",
+          "size": null,
+          "bold": null,
+          "east": ""
+        },
+        {
+          "text": "系统包括两个主要部分：干扰信号生成和发射器。干扰信号生成部分生成多个不同频带的白高斯噪声，并通过差分增益控制机制根据麦克",
+          "font": "Segoe UI",
+          "size": null,
+          "bold": null,
+          "east": ""
+        }
+      ]
+    },
+    {
+      "text": "为了验证超声波录音屏蔽系统的有效性，研究人员进行了多项实验。Chen等人的实验结果表明，未经授权的录音中仅有不到1%的单词可以被识别，即使在使用了音频恢复方法后，仍有95.9%的单词无法被识别。",
+      "style": "Normal (Web)",
+      "alignment": "None",
+      "first_indent": "304800",
+      "line_spacing": "None",
+      "runs": [
+        {
+          "text": "为了验证超声波录音屏蔽系统的有效性，研究人员进行了多项实验。",
+          "font": "Segoe UI",
+          "size": null,
+          "bold": null,
+          "east": ""
+        },
+        {
+          "text": "Chen",
+          "font": "Segoe UI",
+          "size": null,
+          "bold": null,
+          "east": ""
+        },
+        {
+          "text": "等人的实验结果表明，未经授权的录音中仅有不到",
+          "font": "Segoe UI",
+          "size": null,
+          "bold": null,
+          "east": ""
+        }
+      ]
+    },
+    {
+      "text": "具体来说，Chen等人的实验包括以下几个方面： - 未经授权的录音效果：实验结果显示，未经授权的录音中仅有不到1%的单词可以被识别，即使在使用了音频恢复方法后，仍有95.9%的单词无法被识别。 - 授权录音效果：授权录音的音频质量有显著提升，超过92%的单词可以被正确识别。 - 安全性评估：系统能够有效抵抗三种典型的音",
+      "style": "Normal (Web)",
+      "alignment": "None",
+      "first_indent": "304800",
+      "line_spacing": "None",
+      "runs": [
+        {
+          "text": "具体来说，",
+          "font": "Segoe UI",
+          "size": null,
+          "bold": null,
+          "east": ""
+        },
+        {
+          "text": "Chen",
+          "font": "Segoe UI",
+          "size": null,
+          "bold": null,
+          "east": ""
+        },
+        {
+          "text": "等人的实验包括以下几个方面：",
+          "font": "Segoe UI",
+          "size": null,
+          "bold": null,
+          "east": ""
+        }
+      ]
+    },
+    {
+      "text": "Gombots等人的实验结果显示，他们的逆向方案在低频声源定位和屏蔽方面表现出色，能够有效防止未经授权的录音。具体来说，实验结果包括以下几个方面：",
+      "style": "Normal (Web)",
+      "alignment": "None",
+      "first_indent": "304800",
+      "line_spacing": "None",
+      "runs": [
+        {
+          "text": "Gombots",
+          "font": "Segoe UI",
+          "size": null,
+          "bold": null,
+          "east": ""
+        },
+        {
+          "text": "等人的实验结果显示，他们的逆向方案在低频声源定位和屏蔽方面表现出色，能够有效防止未经授权的录音。具体来说，实验结果包括以",
+          "font": "Segoe UI",
+          "size": null,
+          "bold": null,
+          "east": ""
+        }
+      ]
+    },
+    {
+      "text": "声源定位效果：逆向方案能够准确识别声源的位置和强度。",
+      "style": "Normal (Web)",
+      "alignment": "None",
+      "first_indent": "304800",
+      "line_spacing": "None",
+      "runs": [
+        {
+          "text": "声源定位效果：逆向方案能够准确识别声源的位置和强度。",
+          "font": "Segoe UI",
+          "size": null,
+          "bold": null,
+          "east": "<w:r xmlns:w=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\" xmlns:wpc=\"http://schemas.microsoft.com/office/word/2010/wordprocessingCanvas\" xmlns:cx=\"http://schemas.microsoft.com/office/drawing/2014/chartex\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:o=\"urn:schemas-microsoft-com:office:office\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:m=\"http://schemas.openxmlformats.org/officeDocument/2006/math\" xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:wp14=\"http://schemas.microsoft.com/office/word/2010/wordprocessingDrawing\" xmlns:wp=\"http://schemas.openxmlformats.org/drawingml/2006/wordprocessingDrawing\" xmlns:w10=\"urn:schemas-microsoft-com:office:word\" xmlns:w14=\"http://schemas.microsoft.com/office/word/2010/wordml\" xmlns:w15=\"http://schemas.microsoft.com/office/word/2012/wordml\" xmlns:w16se=\"http://schemas.microsoft.com/office/word/2015/wordml/symex\" xmlns:wpg=\"http://schemas.microsoft.com/office/word/2010/wordprocessingGroup\" xmlns:wpi=\"http://schemas.microsoft.com/office/word/2010/wordprocessingInk\" xmlns:wne=\"http://schemas.microsoft.com/office/word/2006/wordml\" xmlns:wps=\"http://schemas.microsoft.com/office/word/2010/wordprocessingShape\" w:rsidRPr=\"004A4AC3\">\n  <w:rPr>\n    <w:rFonts w:ascii=\"Segoe UI\" w:hAnsi=\"Segoe UI\" w:cs=\"Segoe UI\"/>\n    <w:bCs/>\n  </w:rPr>\n  <w:t>声源定位效果：逆向方案能够准确识别声源的位置和强度。</w:t>\n</w:r>\n"
+        }
+      ]
+    },
+    {
+      "text": "声场重建效果：通过逆向方案识别的声源分布可以用于重建声场，重建的声场与实际声场非常接近。",
+      "style": "Normal (Web)",
+      "alignment": "None",
+      "first_indent": "304800",
+      "line_spacing": "None",
+      "runs": [
+        {
+          "text": "声场重建效果：通过逆向方案识别的声源分布可以用于重建声场，重建的声场与实际声场非常接近。",
+          "font": "Segoe UI",
+          "size": null,
+          "bold": null,
+          "east": ""
+        }
+      ]
+    },
+    {
+      "text": "安全性评估：逆向方案能够有效抵抗多种音频恢复方法。",
+      "style": "Normal (Web)",
+      "alignment": "None",
+      "first_indent": "304800",
+      "line_spacing": "None",
+      "runs": [
+        {
+          "text": "安全性评估：逆向方案能够有效抵抗多种音频恢复方法。",
+          "font": "Segoe UI",
+          "size": null,
+          "bold": null,
+          "east": "<w:r xmlns:w=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\" xmlns:wpc=\"http://schemas.microsoft.com/office/word/2010/wordprocessingCanvas\" xmlns:cx=\"http://schemas.microsoft.com/office/drawing/2014/chartex\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:o=\"urn:schemas-microsoft-com:office:office\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:m=\"http://schemas.openxmlformats.org/officeDocument/2006/math\" xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:wp14=\"http://schemas.microsoft.com/office/word/2010/wordprocessingDrawing\" xmlns:wp=\"http://schemas.openxmlformats.org/drawingml/2006/wordprocessingDrawing\" xmlns:w10=\"urn:schemas-microsoft-com:office:word\" xmlns:w14=\"http://schemas.microsoft.com/office/word/2010/wordml\" xmlns:w15=\"http://schemas.microsoft.com/office/word/2012/wordml\" xmlns:w16se=\"http://schemas.microsoft.com/office/word/2015/wordml/symex\" xmlns:wpg=\"http://schemas.microsoft.com/office/word/2010/wordprocessingGroup\" xmlns:wpi=\"http://schemas.microsoft.com/office/word/2010/wordprocessingInk\" xmlns:wne=\"http://schemas.microsoft.com/office/word/2006/wordml\" xmlns:wps=\"http://schemas.microsoft.com/office/word/2010/wordprocessingShape\" w:rsidRPr=\"004A4AC3\">\n  <w:rPr>\n    <w:rFonts w:ascii=\"Segoe UI\" w:hAnsi=\"Segoe UI\" w:cs=\"Segoe UI\"/>\n    <w:bCs/>\n  </w:rPr>\n  <w:t>安全性评估：逆向方案能够有效抵抗多种音频恢复方法。</w:t>\n</w:r>\n"
+        }
+      ]
+    },
+    {
+      "text": "Han等人的实验结果表明，UltraJam系统在不同语言、距离、角度和设备上的干扰效果均表现良好，且能够有效抵抗两种音频恢复方法的攻击。具体来说，实验结果包括以下几个方面：",
+      "style": "Normal (Web)",
+      "alignment": "None",
+      "first_indent": "304800",
+      "line_spacing": "None",
+      "runs": [
+        {
+          "text": "Han",
+          "font": "Segoe UI",
+          "size": null,
+          "bold": null,
+          "east": ""
+        },
+        {
+          "text": "等人的实验结果表明，",
+          "font": "Segoe UI",
+          "size": null,
+          "bold": null,
+          "east": ""
+        },
+        {
+          "text": "UltraJam",
+          "font": "Segoe UI",
+          "size": null,
+          "bold": null,
+          "east": ""
+        }
+      ]
+    },
+    {
+      "text": "不同语言的干扰效果：UltraJam系统在不同语言的语音命令和对话中均表现出色，PESQ和STOI值均较低，WER值接近100%。",
+      "style": "Normal (Web)",
+      "alignment": "None",
+      "first_indent": "304800",
+      "line_spacing": "None",
+      "runs": [
+        {
+          "text": "不同语言的干扰效果：",
+          "font": "Segoe UI",
+          "size": null,
+          "bold": null,
+          "east": ""
+        },
+        {
+          "text": "UltraJam",
+          "font": "Segoe UI",
+          "size": null,
+          "bold": null,
+          "east": ""
+        },
+        {
+          "text": "系统在不同语言的语音命令和对话中均表现出色，",
+          "font": "Segoe UI",
+          "size": null,
+          "bold": null,
+          "east": ""
+        }
+      ]
+    },
+    {
+      "text": "不同距离的干扰效果：随着距离的增加，PESQ和STOI值逐渐增加，但在3米范围内仍能有效降低语音的可理解性。",
+      "style": "Normal (Web)",
+      "alignment": "None",
+      "first_indent": "304800",
+      "line_spacing": "None",
+      "runs": [
+        {
+          "text": "不同距离的干扰效果：随着距离的增加，",
+          "font": "Segoe UI",
+          "size": null,
+          "bold": null,
+          "east": ""
+        },
+        {
+          "text": "PESQ",
+          "font": "Segoe UI",
+          "size": null,
+          "bold": null,
+          "east": ""
+        },
+        {
+          "text": "和",
+          "font": "Segoe UI",
+          "size": null,
+          "bold": null,
+          "east": ""
+        }
+      ]
+    },
+    {
+      "text": "不同角度的干扰效果：在不同角度下，PESQ和STOI值变化不大，表明UltraJam系统在不同角度下均能有效干扰。",
+      "style": "Normal (Web)",
+      "alignment": "None",
+      "first_indent": "304800",
+      "line_spacing": "None",
+      "runs": [
+        {
+          "text": "不同角度的干扰效果：在不同角度下，",
+          "font": "Segoe UI",
+          "size": null,
+          "bold": null,
+          "east": ""
+        },
+        {
+          "text": "PESQ",
+          "font": "Segoe UI",
+          "size": null,
+          "bold": null,
+          "east": ""
+        },
+        {
+          "text": "和",
+          "font": "Segoe UI",
+          "size": null,
+          "bold": null,
+          "east": ""
+        }
+      ]
+    },
+    {
+      "text": "不同设备的干扰效果：UltraJam系统在不同智能手机上的干扰效果均表现良好，PESQ和STOI值均较低，WER值接近100%。",
+      "style": "Normal (Web)",
+      "alignment": "None",
+      "first_indent": "304800",
+      "line_spacing": "None",
+      "runs": [
+        {
+          "text": "不同设备的干扰效果：",
+          "font": "Segoe UI",
+          "size": null,
+          "bold": null,
+          "east": ""
+        },
+        {
+          "text": "UltraJam",
+          "font": "Segoe UI",
+          "size": null,
+          "bold": null,
+          "east": ""
+        },
+        {
+          "text": "系统在不同智能手机上的干扰效果均表现良好，",
+          "font": "Segoe UI",
+          "size": null,
+          "bold": null,
+          "east": ""
+        }
+      ]
+    },
+    {
+      "text": "安全性评估：UltraJam系统能够有效抵抗两种音频恢复方法（DPCRN和SOX），恢复后的音频PESQ和STOI值均较低，WER值接近100%。",
+      "style": "Normal (Web)",
+      "alignment": "None",
+      "first_indent": "304800",
+      "line_spacing": "None",
+      "runs": [
+        {
+          "text": "安全性评估：",
+          "font": "Segoe UI",
+          "size": null,
+          "bold": null,
+          "east": ""
+        },
+        {
+          "text": "UltraJam",
+          "font": "Segoe UI",
+          "size": null,
+          "bold": null,
+          "east": ""
+        },
+        {
+          "text": "系统能够有效抵抗两种音频恢复方法（",
+          "font": "Segoe UI",
+          "size": null,
+          "bold": null,
+          "east": ""
+        }
+      ]
+    },
+    {
+      "text": "三篇论文的研究结果表明，超声波录音屏蔽系统在防止未经授权的录音方面具有显著效果。Chen等人的系统在选择性和安全性方面表现出色，Gombots等人的逆向方案在考虑实际环境因素方面具有优势，而Han等人的UltraJam系统则在自适应性和轻量级方面具有优势。未来的研究可以进一步探索如何在确保授权设备正常录音的同时，防止未",
+      "style": "Normal (Web)",
+      "alignment": "None",
+      "first_indent": "304800",
+      "line_spacing": "None",
+      "runs": [
+        {
+          "text": "三篇论文的研究结果表明，超声波录音屏蔽系统在防止未经授权的录音方面具有显著效果。",
+          "font": "Segoe UI",
+          "size": null,
+          "bold": null,
+          "east": ""
+        },
+        {
+          "text": "Chen",
+          "font": "Segoe UI",
+          "size": null,
+          "bold": null,
+          "east": ""
+        },
+        {
+          "text": "等人的系统在选择性和安全性方面表现出色，",
+          "font": "Segoe UI",
+          "size": null,
+          "bold": null,
+          "east": ""
+        }
+      ]
+    },
+    {
+      "text": "具体来说，未来的研究可以考虑以下几个方面： ",
+      "style": "Normal (Web)",
+      "alignment": "None",
+      "first_indent": "304800",
+      "line_spacing": "None",
+      "runs": [
+        {
+          "text": "具体来说，未来的研究可以考虑以下几个方面：",
+          "font": "Segoe UI",
+          "size": null,
+          "bold": null,
+          "east": "<w:r xmlns:w=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\" xmlns:wpc=\"http://schemas.microsoft.com/office/word/2010/wordprocessingCanvas\" xmlns:cx=\"http://schemas.microsoft.com/office/drawing/2014/chartex\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:o=\"urn:schemas-microsoft-com:office:office\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:m=\"http://schemas.openxmlformats.org/officeDocument/2006/math\" xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:wp14=\"http://schemas.microsoft.com/office/word/2010/wordprocessingDrawing\" xmlns:wp=\"http://schemas.openxmlformats.org/drawingml/2006/wordprocessingDrawing\" xmlns:w10=\"urn:schemas-microsoft-com:office:word\" xmlns:w14=\"http://schemas.microsoft.com/office/word/2010/wordml\" xmlns:w15=\"http://schemas.microsoft.com/office/word/2012/wordml\" xmlns:w16se=\"http://schemas.microsoft.com/office/word/2015/wordml/symex\" xmlns:wpg=\"http://schemas.microsoft.com/office/word/2010/wordprocessingGroup\" xmlns:wpi=\"http://schemas.microsoft.com/office/word/2010/wordprocessingInk\" xmlns:wne=\"http://schemas.microsoft.com/office/word/2006/wordml\" xmlns:wps=\"http://schemas.microsoft.com/office/word/2010/wordprocessingShape\" w:rsidRPr=\"004A4AC3\">\n  <w:rPr>\n    <w:rFonts w:ascii=\"Segoe UI\" w:hAnsi=\"Segoe UI\" w:cs=\"Segoe UI\"/>\n    <w:bCs/>\n  </w:rPr>\n  <w:t>具体来说，未来的研究可以考虑以下几个方面：</w:t>\n</w:r>\n"
+        },
+        {
+          "text": " ",
+          "font": "Segoe UI",
+          "size": null,
+          "bold": null,
+          "east": "<w:r xmlns:w=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\" xmlns:wpc=\"http://schemas.microsoft.com/office/word/2010/wordprocessingCanvas\" xmlns:cx=\"http://schemas.microsoft.com/office/drawing/2014/chartex\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:o=\"urn:schemas-microsoft-com:office:office\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:m=\"http://schemas.openxmlformats.org/officeDocument/2006/math\" xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:wp14=\"http://schemas.microsoft.com/office/word/2010/wordprocessingDrawing\" xmlns:wp=\"http://schemas.openxmlformats.org/drawingml/2006/wordprocessingDrawing\" xmlns:w10=\"urn:schemas-microsoft-com:office:word\" xmlns:w14=\"http://schemas.microsoft.com/office/word/2010/wordml\" xmlns:w15=\"http://schemas.microsoft.com/office/word/2012/wordml\" xmlns:w16se=\"http://schemas.microsoft.com/office/word/2015/wordml/symex\" xmlns:wpg=\"http://schemas.microsoft.com/office/word/2010/wordprocessingGroup\" xmlns:wpi=\"http://schemas.microsoft.com/office/word/2010/wordprocessingInk\" xmlns:wne=\"http://schemas.microsoft.com/office/word/2006/wordml\" xmlns:wps=\"http://schemas.microsoft.com/office/word/2010/wordprocessingShape\" w:rsidRPr=\"004A4AC3\">\n  <w:rPr>\n    <w:rFonts w:ascii=\"Segoe UI\" w:hAnsi=\"Segoe UI\" w:cs=\"Segoe UI\"/>\n    <w:bCs/>\n  </w:rPr>\n  <w:t xml:space=\"preserve\"> </w:t>\n</w:r>\n"
+        }
+      ]
+    },
+    {
+      "text": "选择性录音屏蔽：在确保授权设备正常录音的同时，防止未经授权的录音。 ",
+      "style": "Normal (Web)",
+      "alignment": "None",
+      "first_indent": "304800",
+      "line_spacing": "None",
+      "runs": [
+        {
+          "text": "选择性录音屏蔽：在确保授权设备正常录音的同时，防止未经授权的录音。",
+          "font": "Segoe UI",
+          "size": null,
+          "bold": null,
+          "east": ""
+        },
+        {
+          "text": " ",
+          "font": "Segoe UI",
+          "size": null,
+          "bold": null,
+          "east": ""
+        }
+      ]
+    },
+    {
+      "text": "环境适应性：提高系统在不同环境（如不同温度、湿度和障碍物）下的适应性和鲁棒性。",
+      "style": "Normal (Web)",
+      "alignment": "None",
+      "first_indent": "304800",
+      "line_spacing": "None",
+      "runs": [
+        {
+          "text": "环境适应性：提高系统在不同环境（如不同温度、湿度和障碍物）下的适应性和鲁棒性。",
+          "font": "Segoe UI",
+          "size": null,
+          "bold": null,
+          "east": ""
+        }
+      ]
+    },
+    {
+      "text": "多声源干扰：研究如何在多个声源同时存在的情况下，有效干扰未经授权的录音。",
+      "style": "Normal (Web)",
+      "alignment": "None",
+      "first_indent": "304800",
+      "line_spacing": "None",
+      "runs": [
+        {
+          "text": "多声源干扰：研究如何在多个声源同时存在的情况下，有效干扰未经授权的录音。",
+          "font": "Segoe UI",
+          "size": null,
+          "bold": null,
+          "east": ""
+        }
+      ]
+    },
+    {
+      "text": " 实时性：提高系统的实时性，使其能够在实时对话中有效干扰未经授权的录音。",
+      "style": "Normal (Web)",
+      "alignment": "None",
+      "first_indent": "304800",
+      "line_spacing": "None",
+      "runs": [
+        {
+          "text": " ",
+          "font": "Segoe UI",
+          "size": null,
+          "bold": null,
+          "east": ""
+        },
+        {
+          "text": "实时性：提高系统的实时性，使其能够在实时对话中有效干扰未经授权的录音。",
+          "font": "Segoe UI",
+          "size": null,
+          "bold": null,
+          "east": ""
+        }
+      ]
+    },
+    {
+      "text": "综上所述，屏蔽技术在声学、气动技术以及通信干扰领域展现了强大的应用潜力和广阔的发展前景。在声学领域，屏蔽技术通过降噪和信号增强，有效提升了通信质量和环境舒适度；在气动技术中，其通过抑制噪声和优化设备性能，推动了航空与工业领域的进步；在通信领域，屏蔽技术则通过保障信息安全，为社会的稳定和发展提供了重要支持。超声波屏蔽技术",
+      "style": "Normal (Web)",
+      "alignment": "None",
+      "first_indent": "304800",
+      "line_spacing": "None",
+      "runs": [
+        {
+          "text": "综上所述，屏蔽技术在声学、气动技术以及通信干扰领域展现了强大的应用潜力和广阔的发展前景。在声学领域，屏蔽技术通过降噪和信",
+          "font": "Segoe UI",
+          "size": null,
+          "bold": false,
+          "east": ""
+        },
+        {
+          "text": "超声波屏蔽技术的研究正朝着提高隐私保护效率和通信质量的方向发展。通过结合声学参数阵列、深度学习技术和先进的信号波形设计，",
+          "font": null,
+          "size": null,
+          "bold": null,
+          "east": ""
+        }
+      ]
+    },
+    {
+      "text": "未来，随着科技的不断进步，屏蔽技术有望在更多新兴领域实现突破，例如智能制造、无人驾驶、物联网等。同时，为了进一步提升屏蔽技术的应用效果，跨学科合作与技术集成将成为重要趋势。通过理论研究与实践应用的深度融合，屏蔽技术将为人类社会创造更加安全、便捷和高效的生活与工作方式，助力科技创新与产业发展迈上新的台阶。",
+      "style": "Normal (Web)",
+      "alignment": "None",
+      "first_indent": "304800",
+      "line_spacing": "None",
+      "runs": [
+        {
+          "text": "未来，随着科技的不断进步，屏蔽技术有望在更多新兴领域实现突破，例如智能制造、无人驾驶、物联网等。同时，为了进一步提升屏蔽",
+          "font": "Segoe UI",
+          "size": null,
+          "bold": false,
+          "east": ""
+        }
+      ]
+    },
+    {
+      "text": "参考文献：",
+      "style": "Normal",
+      "alignment": "None",
+      "first_indent": "None",
+      "line_spacing": "None",
+      "runs": [
+        {
+          "text": "参考文献：",
+          "font": null,
+          "size": null,
+          "bold": null,
+          "east": "<w:r xmlns:w=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\" xmlns:wpc=\"http://schemas.microsoft.com/office/word/2010/wordprocessingCanvas\" xmlns:cx=\"http://schemas.microsoft.com/office/drawing/2014/chartex\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:o=\"urn:schemas-microsoft-com:office:office\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:m=\"http://schemas.openxmlformats.org/officeDocument/2006/math\" xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:wp14=\"http://schemas.microsoft.com/office/word/2010/wordprocessingDrawing\" xmlns:wp=\"http://schemas.openxmlformats.org/drawingml/2006/wordprocessingDrawing\" xmlns:w10=\"urn:schemas-microsoft-com:office:word\" xmlns:w14=\"http://schemas.microsoft.com/office/word/2010/wordml\" xmlns:w15=\"http://schemas.microsoft.com/office/word/2012/wordml\" xmlns:w16se=\"http://schemas.microsoft.com/office/word/2015/wordml/symex\" xmlns:wpg=\"http://schemas.microsoft.com/office/word/2010/wordprocessingGroup\" xmlns:wpi=\"http://schemas.microsoft.com/office/word/2010/wordprocessingInk\" xmlns:wne=\"http://schemas.microsoft.com/office/word/2006/wordml\" xmlns:wps=\"http://schemas.microsoft.com/office/word/2010/wordprocessingShape\">\n  <w:rPr>\n    <w:rFonts w:hint=\"eastAsia\"/>\n  </w:rPr>\n  <w:lastRenderedPageBreak/>\n  <w:t>参考文献：</w:t>\n</w:r>\n"
+        }
+      ]
+    },
+    {
+      "text": "[1]张晓发,袁乃昌,万志坤.噪声阻塞式手机干扰机设计[C]//中国电子学会.2003'全国微波毫米波会议论文集.国防科技大学四院微波中心;江南遥感应用研究所;,2003:3.",
+      "style": "Normal",
+      "alignment": "None",
+      "first_indent": "None",
+      "line_spacing": "None",
+      "runs": [
+        {
+          "text": "[1]张晓发,袁乃昌,",
+          "font": null,
+          "size": null,
+          "bold": null,
+          "east": ""
+        },
+        {
+          "text": "万志坤",
+          "font": null,
+          "size": null,
+          "bold": null,
+          "east": ""
+        },
+        {
+          "text": ".噪声阻塞式手机干扰机设计[C]//中国电子学会.2003'全国微波毫米波会议论文集.国防科技大学四院微波中心;江南遥感",
+          "font": null,
+          "size": null,
+          "bold": null,
+          "east": ""
+        }
+      ]
+    },
+    {
+      "text": "[2]韩标,姚朝晖,许宏庆.一种超声速气体冲击射流噪声的屏蔽抑制方法[J].环境科学学报,2002,(06):759-763.DOI:10.13671/j.hjkxxb.2002.06.014.",
+      "style": "Normal",
+      "alignment": "None",
+      "first_indent": "None",
+      "line_spacing": "None",
+      "runs": [
+        {
+          "text": "[2]韩标,姚朝晖,许宏庆.一种超声速气体冲击射流噪声的屏蔽抑制方法[J].环境科学学报,2002,(06):",
+          "font": null,
+          "size": null,
+          "bold": null,
+          "east": ""
+        },
+        {
+          "text": "759-763.DOI:10.13671/j.hjkxxb",
+          "font": null,
+          "size": null,
+          "bold": null,
+          "east": ""
+        },
+        {
+          "text": ".2002.06.014.",
+          "font": null,
+          "size": null,
+          "bold": null,
+          "east": ""
+        }
+      ]
+    },
+    {
+      "text": "[3]惠俊英,余赟,惠娟,等.多途信道中声屏蔽及声聚焦[J].哈尔滨工程大学学报,2009,30(03):299-306.",
+      "style": "Normal",
+      "alignment": "None",
+      "first_indent": "None",
+      "line_spacing": "None",
+      "runs": [
+        {
+          "text": "[3]惠俊英,余赟,惠娟,等.多途信道中声屏蔽及声聚焦[J].哈尔滨工程大学学报,2009,30(03):299-306",
+          "font": null,
+          "size": null,
+          "bold": null,
+          "east": ""
+        }
+      ]
+    },
+    {
+      "text": "[4]朱晓雨.基于深度学习的超声波通信噪声消除方法研究[D].南京邮电大学,2023.DOI:10.27251/d.cnki.gnjdc.2023.001829.",
+      "style": "Normal",
+      "alignment": "None",
+      "first_indent": "None",
+      "line_spacing": "None",
+      "runs": [
+        {
+          "text": "[",
+          "font": null,
+          "size": null,
+          "bold": null,
+          "east": ""
+        },
+        {
+          "text": "4",
+          "font": null,
+          "size": null,
+          "bold": null,
+          "east": ""
+        },
+        {
+          "text": "]朱晓雨.基于深度学习的超声波通信噪声消除方法研究[D].南京邮电大学,2023.",
+          "font": null,
+          "size": null,
+          "bold": null,
+          "east": ""
+        }
+      ]
+    },
+    {
+      "text": "[5]Ma, Xiaosong, et al. \"You Can Hear but You Cannot Record: Privacy Protection by Jamming Audio Recording.\" Proceedings of the ACM on Interactive, Mobile, Wear",
+      "style": "Normal",
+      "alignment": "None",
+      "first_indent": "None",
+      "line_spacing": "None",
+      "runs": [
+        {
+          "text": "[",
+          "font": null,
+          "size": null,
+          "bold": null,
+          "east": ""
+        },
+        {
+          "text": "5",
+          "font": null,
+          "size": null,
+          "bold": null,
+          "east": ""
+        },
+        {
+          "text": "]Ma",
+          "font": null,
+          "size": null,
+          "bold": null,
+          "east": ""
+        }
+      ]
+    },
+    {
+      "text": "[6]贲道波.雷达和干扰机一体化信号的波形设计[D].中国电子科技集团公司电子科学研究院,2022.DOI:10.27728/d.cnki.gdzkx.2022.000161.",
+      "style": "Normal",
+      "alignment": "None",
+      "first_indent": "None",
+      "line_spacing": "None",
+      "runs": [
+        {
+          "text": "[",
+          "font": null,
+          "size": null,
+          "bold": null,
+          "east": ""
+        },
+        {
+          "text": "6",
+          "font": null,
+          "size": null,
+          "bold": null,
+          "east": ""
+        },
+        {
+          "text": "]",
+          "font": null,
+          "size": null,
+          "bold": null,
+          "east": ""
+        }
+      ]
+    },
+    {
+      "text": "[7]宋宇波,马小松,陶祎航,等. 基于声学参量阵理论的超声波防录音屏蔽研究与实现 [J]. 北京理工大学学报, 2020, 40 (12): 1282-1288. DOI:10.15918/j.tbit1001-0645.2019.252.",
+      "style": "Normal",
+      "alignment": "None",
+      "first_indent": "None",
+      "line_spacing": "None",
+      "runs": [
+        {
+          "text": "[",
+          "font": null,
+          "size": null,
+          "bold": null,
+          "east": ""
+        },
+        {
+          "text": "7",
+          "font": null,
+          "size": null,
+          "bold": null,
+          "east": ""
+        },
+        {
+          "text": "]",
+          "font": null,
+          "size": null,
+          "bold": null,
+          "east": ""
+        }
+      ]
+    },
+    {
+      "text": "[8]程健豪. 面向语音隐私保护的选择性超声波干扰方法[D]. 武汉大学, 2023. DOI:10.27379/d.cnki.gwhdu.2023.000602.",
+      "style": "Normal",
+      "alignment": "None",
+      "first_indent": "None",
+      "line_spacing": "None",
+      "runs": [
+        {
+          "text": "[",
+          "font": null,
+          "size": null,
+          "bold": null,
+          "east": ""
+        },
+        {
+          "text": "8",
+          "font": null,
+          "size": null,
+          "bold": null,
+          "east": ""
+        },
+        {
+          "text": "]",
+          "font": null,
+          "size": null,
+          "bold": null,
+          "east": ""
+        }
+      ]
+    },
+    {
+      "text": "[9]刘星雨,姜乃卓,徐宇航,等. 一种无线电信号的模拟调制参数测量系统设计 [J]. 国外电子测量技术, 2024, 43 (05): 116-126. DOI:10.19652/j.cnki.femt.2305806.",
+      "style": "Normal",
+      "alignment": "None",
+      "first_indent": "None",
+      "line_spacing": "None",
+      "runs": [
+        {
+          "text": "[",
+          "font": null,
+          "size": null,
+          "bold": null,
+          "east": ""
+        },
+        {
+          "text": "9",
+          "font": null,
+          "size": null,
+          "bold": null,
+          "east": ""
+        },
+        {
+          "text": "]",
+          "font": null,
+          "size": null,
+          "bold": null,
+          "east": ""
+        }
+      ]
+    },
+    {
+      "text": "[10]Chen, Y., Gao, M., Liu, Y., Liu, J., Xu, X., Cheng, L., & Han, J. (2021). Implement of a secure selective ultrasonic microphone jammer. CCF Trans. Pervasive",
+      "style": "Normal",
+      "alignment": "None",
+      "first_indent": "None",
+      "line_spacing": "None",
+      "runs": [
+        {
+          "text": "[",
+          "font": null,
+          "size": null,
+          "bold": null,
+          "east": ""
+        },
+        {
+          "text": "10",
+          "font": null,
+          "size": null,
+          "bold": null,
+          "east": ""
+        },
+        {
+          "text": "]",
+          "font": null,
+          "size": null,
+          "bold": null,
+          "east": ""
+        }
+      ]
+    },
+    {
+      "text": "[11]Gombots, S., Nowak, J., & Kaltenbacher, M. (2021). Sound source localization – state of the art and new inverse scheme. High-Confidence Computing, 3, 100129",
+      "style": "Normal",
+      "alignment": "None",
+      "first_indent": "None",
+      "line_spacing": "None",
+      "runs": [
+        {
+          "text": "[",
+          "font": null,
+          "size": null,
+          "bold": null,
+          "east": ""
+        },
+        {
+          "text": "11",
+          "font": null,
+          "size": null,
+          "bold": null,
+          "east": ""
+        },
+        {
+          "text": "]",
+          "font": null,
+          "size": null,
+          "bold": null,
+          "east": ""
+        }
+      ]
+    },
+    {
+      "text": "[12]Han, Z., Ma, J., Xu, C., & Zhang, G. (2023). UltraJam: Ultrasonic adaptive jammer based on nonlinearity effect of microphone circuits. High-Confidence Compu",
+      "style": "Normal",
+      "alignment": "None",
+      "first_indent": "None",
+      "line_spacing": "None",
+      "runs": [
+        {
+          "text": "[",
+          "font": null,
+          "size": null,
+          "bold": null,
+          "east": ""
+        },
+        {
+          "text": "12",
+          "font": null,
+          "size": null,
+          "bold": null,
+          "east": ""
+        },
+        {
+          "text": "]",
+          "font": null,
+          "size": null,
+          "bold": null,
+          "east": ""
+        }
+      ]
+    }
+  ]
+}

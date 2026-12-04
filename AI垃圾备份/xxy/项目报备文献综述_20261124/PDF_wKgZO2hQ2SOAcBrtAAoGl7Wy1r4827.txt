@@ -1,0 +1,72 @@
+
+
+=== PDF PAGE 1 ===
+1
+SMF05C
+5-Line ESD Protection Diode Array
+General description
+Designed to protect voltage sensitive electronic components from ESD and other
+transients. Excellent clamping capability, low leakage, low capacitance, and fast
+response time provide best in class protection on designs that are exposed to
+ESD. The combination of small size, low capacitance, and high level of ESD
+protection makes them a flexible solution for applications such as HDMI, Display
+Port TM, and MDDI interfaces. It is designed to replace multiplayer varistors (MLV)
+in consumer equipments applications such as mobile phone, notebook, PAD, STB, LCD TV etc.. Features and benefits
+• Uni-directional ESD protection of 5 lines
+• IEC 61000-4-2 Level 4 ESD protection
+• Low reverse stand−off voltage: 5V
+• Low reverse clamping voltage
+• Low leakage current • Fast response time
+• Small package saves board space
+• RoHS compliant
+Application information
+• Computers and peripheral • Audio and video equipment • Cellular handsets and accessories
+• Portable electronics
+• Other electronics equipments communication systems
+Ordering information
+Device Package Packaging Reel Size
+SMF05C SOT363 3000/Tape & Reel 7 inch
+2022/12/15
+
+=== PDF PAGE 2 ===
+2
+SMF05C
+Schematic & Pin configuration
+Simplified outline Graphic symbol
+top view Maximum Ratings (TA = 25 °C, unless otherwise specified)
+Electrical Characteristics (TA= 25 °C, unless otherwise specified)
+Parameter Symbol Min Typ Max Unit Condition
+Reverse Working Voltage VRWM -- -- 5.0 V
+Breakdown Voltage VBR 6.0 -- 7.5 V IT=1mA
+Leakage Current ILeak IR -- -- 100 nA VRWM=5V
+Clamping Voltage VC -- -- 9.0 V IPP=1A,Tp=8/20μs
+Clamping Voltage VC -- -- 12.0 V IPP=5A,Tp=8/20μs
+Junction Capacitance Cj -- 30 35 pF VR=0V, f=1MHz
+Parameter Symbol Value Unit
+Peak Pulse Power (Tp = 8/20µs) PPPM 60 W
+Rated Peak Pulse Current (Tp = 8/20µs) IPPM 5 A
+ESD voltage IEC 61000-4-2 (air discharge) VESD 20 kV
+ESD voltage IEC 61000-4-2 (contact discharge) VESD 15 kV
+Maximum lead temperature for soldering during 10s TL 260 °C
+Storage Temperature Range Tstg -55 to +150 °C
+Operating Temperature Range TOP -40 to +125 °C
+2022/12/15
+
+=== PDF PAGE 3 ===
+3
+SMF05C
+Typical Characteristics
+IEC61000−4−2 Waveform IEC 61000-4-5 Waveform( 8/20µs pulse)
+Package Outline Dimensions(SOT363)
+Symbol
+Dimensions In Millimet
+Min Max
+A 2.0 2.2
+B 1.10 1.40
+C 2.10 2.50
+D 0.65BSC
+E 0.15 0.35
+F 0.90 1.1
+G 0.00 0.12
+H 0.05 0.20
+2022/12/15

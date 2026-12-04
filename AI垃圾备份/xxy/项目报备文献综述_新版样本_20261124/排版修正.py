@@ -1,0 +1,12 @@
+from pathlib import Path
+w=Path(__file__).parent;p=w/'综述正文.txt';t=p.read_text(encoding='utf-8')
+t=t.replace('电极状态变化也会改变信号传递和干扰水平。这意味着','电极状态变化也会改变信号传递和干扰水平[1,2]。这意味着')
+t=t.replace('这一结构也说明，STM32的主要职责是可靠控制与搬运数据，而不是用片内普通ADC替代脑电专用前端；波形显示和文件保存可交由上位机承担。','这一结构明确了数字处理部分的职责：STM32负责前端配置、时序控制与数据搬运，专用AFE承担微弱信号转换，波形显示和文件保存则由上位机完成。')
+t=t.replace('避免结题材料只有成功截图而缺少可核查过程。','提高工程结论的可核查性与后续比较的可重复性。')
+p.write_text(t,encoding='utf-8')
+p=w/'生成修订文献综述.py';s=p.read_text(encoding='utf-8-sig')
+s=s.replace("f.line_spacing=1;f.space_before", "f.line_spacing=Pt(14.8);f.space_before")
+s=s.replace("p.paragraph_format.line_spacing=1\n text=f", "p.paragraph_format.line_spacing=Pt(12.5)\n text=f")
+s=s.replace("# add simple page number", "# Disable template grid snapping so body and compact references use their intended leading.\nfor para in d.paragraphs:\n grid=OxmlElement('w:snapToGrid');grid.set(qn('w:val'),'0');para._p.get_or_add_pPr().append(grid)\n# add simple page number")
+s=s.replace("p.alignment=WD_ALIGN_PARAGRAPH.JUSTIFY;p.paragraph_format.left_indent=Cm(.65)","p.alignment=WD_ALIGN_PARAGRAPH.LEFT;p.paragraph_format.left_indent=Cm(.65)")
+p.write_text(s,encoding='utf-8')

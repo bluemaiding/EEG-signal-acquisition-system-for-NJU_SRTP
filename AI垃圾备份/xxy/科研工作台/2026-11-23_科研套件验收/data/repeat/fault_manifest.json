@@ -1,0 +1,18 @@
+{
+  "dropped": [
+    200,
+    600
+  ],
+  "corrupted": [
+    400,
+    900
+  ],
+  "observed_missing": [
+    200,
+    400,
+    600,
+    900
+  ],
+  "crc_errors": 2,
+  "note": "known injected faults, not estimated real link BER"
+}

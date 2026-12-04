@@ -1,0 +1,165 @@
+{
+  "title": "基于国产 LHE7909-8 的8通道脑电信号采集系统设计",
+  "subtitle": "文献综述",
+  "sections": [
+    {
+      "heading": "1 引言",
+      "paragraphs": [
+        "无创头皮脑电（EEG）是脑机接口与认知实验的重要信息来源。其幅值通常处于微伏量级，采集结果不仅取决于模数转换分辨率，还受到电极接触、工频干扰和前端噪声影响[1]。因此，可靠获取原始脑电数据，是开展注意力检测等应用研究的前提。",
+        "2025年发布的《关于推动脑机接口产业创新发展的实施意见》将脑信号采集芯片、噪声抑制和试验验证能力列为发展重点[2]。面向本科创新训练，采用国产模拟前端（AFE）搭建可复用系统，既有助于理解微弱信号测量，也可积累国产器件的应用经验。本文围绕电极输入、模拟前端、主控、电源和数据传输五个电路模块及配套上位机，综述相关方案与工程问题。"
+      ]
+    },
+    {
+      "heading": "2 无创脑电采集系统总体架构",
+      "paragraphs": [
+        "电极输入模块连接头皮与测量电路。湿式Ag/AgCl电极依靠导电介质改善接触，适合建立首轮测试基准；干电极简化佩戴准备，但较高且易变的接触阻抗增加了抗干扰难度。Zhao等对不同电极的研究表明，电极结构与是否采用有源缓冲均会影响信号质量[3]，不能仅按佩戴便捷性选型。",
+        "模拟前端可采用分立放大与转换电路，或集成专用AFE。ADS1299将可编程增益放大器、同步采样ADC、偏置驱动和导联脱落检测集成于芯片内[4]，减少了外围器件，但输入保护、供电和布局仍须单独设计。主控负责寄存器配置、SPI读取与缓存组帧，传输模块将数据送至PC，上位机完成解析、波形显示和原始数据保存。算法分析可在此链路稳定后开展。从系统层面看，AFE决定了噪声、动态范围与采样能力的重要边界，而整机性能仍需通过端到端测量确认。"
+      ]
+    },
+    {
+      "heading": "3 脑电模拟前端与采集平台的国内外研究现状",
+      "subsections": [
+        {
+          "heading": "3.1 国外芯片与开放平台",
+          "paragraphs": [
+            "TI的ADS1299提供8通道、24位同步采样，数据率为250 SPS至16 kSPS，已成为便携式脑电系统的重要参考器件[4]。基于该芯片的OpenBCI形成了硬件、通信与主机软件相配套的开发生态。Frey将OpenBCI与医疗级g.USBamp进行同步记录比较，观察到其在所考察任务中的可用性[5]；但研究样本有限，不能据此认定两类设备在全部场景下等效。这类平台提供了成熟基线，其价值主要在于可借鉴的系统设计和验证方法。"
+          ]
+        },
+        {
+          "heading": "3.2 国内采集系统与国产前端应用",
+          "paragraphs": [
+            "国内研究已由单一采集电路扩展至完整平台。乐航宇等采用ADS1299与STM32实现多通道采集和PC显示[6]；Zou等提出的BEATS进一步提供32通道采集、无线传输及开放工程文件[7]。这些工作说明，完整软硬件链路已有先例，但系统国产化仍取决于核心器件的选择。",
+            "领慧立芯LHE7909系列手册列出24位同步采样、PGA、导联脱落检测及偏置驱动等功能，8通道型号为本项目提供器件基础[8]。Meng等已实现基于ESP32-S3与LH7909的采集、Wi-Fi传输和存储系统；其试验在32 kSPS下出现缓存溢出，降至4 kSPS后报告无丢包[9]，说明芯片数据率上限不等于整机有效传输能力。Yu等在5名参与者的经典脑电实验中比较ADS1299与LHE7909，报告两者均能获得目标响应，同时观察到LHE7909略多的低频噪声[10]。这些结果支持国产前端的应用可行性，但尚不能代替不同电路、参数和环境下的整机验证。"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "4 关键工程技术及其局限",
+      "paragraphs": [
+        "首先是噪声与供电。工频耦合、数字开关电流和电极阻抗不平衡均可能影响微伏级输入。MT-031与MT-101强调低阻抗回流和就地去耦[11-12]，因此应按功能分区、安排模拟与数字供电支路，结合目标芯片要求控制回流，避免机械分割地平面。稳压器选型需同时考虑自身噪声、目标频率处的电源抑制能力及稳定性条件；测试也应区分电源纹波与输入参考噪声。",
+        "其次是输入保护与接触检测。限流、钳位和滤波网络需兼顾防护、漏电流、电容与差分对称性。芯片级静电耐受不等于整机抗扰度，更不代表人体电气安全已得到验证[13]。导联状态可提示接触异常，但不能直接等同于校准后的接触阻抗。设计时还应区分测量参考与人体偏置驱动的用途，并检查保护网络对输入阻抗和噪声的影响[4]。",
+        "最后是时序与传输完整性。主控须在数据就绪后完成读取，并以DMA、缓存和独立传输任务减轻阻塞。按8通道、24位、250 SPS计算，仅通道数据即为6 kB/s，尚需计入状态字和协议开销。帧序号、校验与溢出计数应共同用于验证连续记录；显示出波形并不能证明没有漏采[7,9]。选择USB或无线方案时，须同时比较有效带宽、阻塞时间、功耗和主机连接方式，不能只按接口标称速率决定采样率。"
+      ]
+    },
+    {
+      "heading": "5 现有方案对比与研究切入点",
+      "paragraphs": [
+        "综合来看，商用仪器重视标准化测量与配套服务，开放平台便于修改和复现，国产AFE样机提供了器件应用的直接证据。国产前端的完整采集链路已有实现基础，后续工作需要进一步落实到特定硬件组合的工程验证。对本项目而言，重点是补充LHE7909-8与STM32组合下，输入保护、电源布局、驱动时序和主机软件共同作用后的可复现实测记录。",
+        "据此，项目拟以8通道原型为载体，在明确带宽、增益和输入条件的基础上，建立噪声、幅值误差、通道一致性及丢包测试记录。不同文献的测量条件不一致，不宜据其标称参数直接排列性能优劣；还需结合工程文件的可获得性、验证条件的完整性和故障定位能力评价方案的复用价值。"
+      ]
+    },
+    {
+      "heading": "6 本项目拟开展的研究",
+      "paragraphs": [
+        "本项目拟围绕五个电路模块完成原理图与PCB设计，以LHE7909-8和STM32构建采集核心，开发配置、读取、缓存和组帧固件，并配套PC端控制、显示与存储软件。先开展输入短路、内部测试信号和外部微弱信号标定，再比较传输启停、不同采样率及长时间记录下的噪声和数据完整性。在开展人体脑电采集前，拟完成电气安全检查，并按《脑机接口研究伦理指引》申请伦理审查、取得知情同意并落实数据保护要求[14]。最终拟整理工程文件、测试条件与结果，为后续算法验证提供硬件基础。"
+      ]
+    },
+    {
+      "heading": "7 小结",
+      "paragraphs": [
+        "脑电采集系统的性能由电极、前端、电源和数据链路共同决定。ADS1299平台提供了成熟参考，LHE7909已有应用研究则为国产方案提供了依据。本项目将以完整链路实现和可复现测试为重点，积累国产AFE在本科科研原型中的工程经验。"
+      ]
+    }
+  ],
+  "references": [
+    {
+      "id": 1,
+      "text": "USAKLI A B. Improvement of EEG signal acquisition: An electrical aspect for state of the art of front end[J]. Computational Intelligence and Neuroscience, 2010, 2010: 630649. DOI:10.1155/2010/630649.",
+      "url": "https://doi.org/10.1155/2010/630649",
+      "local": "文献调研/静电防护/CIN2010-630649.pdf",
+      "scope": "partial: abstract, introduction, electrode interface and noise sections"
+    },
+    {
+      "id": 2,
+      "text": "工业和信息化部, 国家发展改革委, 教育部, 等. 关于推动脑机接口产业创新发展的实施意见: 工信部联科〔2025〕164号[Z/OL]. (2025-07-30)[2026-11-24].",
+      "url": "https://www.miit.gov.cn/jgsj/kjs/wjfb/art/2025/art_438e059801414869abc50abdb06eeac6.html",
+      "local": "GPT中间产物/文献调研_20261122/来源快照/P02_国家脑机接口产业意见.html",
+      "scope": "official full webpage archived on 2026-11-22; reviewed locally 2026-11-24, no new live verification claimed"
+    },
+    {
+      "id": 3,
+      "text": "ZHAO Z, IVANOV K, LUBICH L, et al. Signal quality and electrode-skin impedance evaluation in the context of wearable electroencephalographic systems[C]//2018 40th Annual International Conference of the IEEE Engineering in Medicine and Biology Society. IEEE, 2018: 4965-4968. DOI:10.1109/EMBC.2018.8513457.",
+      "url": "https://doi.org/10.1109/EMBC.2018.8513457",
+      "local": "EEG系统实现方案/Signal_Quality_and_Electrode-Skin_Impedance_Evaluation_in_the_Context_of_Wearable_Electroencephalographic_Systems.pdf",
+      "scope": "partial: abstract, introduction, electrode selection and measurement setup; DOI and bibliographic identity verified via Crossref title query on 2026-11-24"
+    },
+    {
+      "id": 4,
+      "text": "TEXAS INSTRUMENTS. ADS1299, ADS1299-4, ADS1299-6: Low-noise, 4-, 6-, 8-channel, 24-bit, analog-to-digital converter for EEG and biopotential measurements[DS]. SBAS499C, 2017.",
+      "url": "https://www.ti.com/lit/ds/symlink/ads1299.pdf",
+      "local": "文献调研/电源模块资料/04_TI_ADS1299数据手册.pdf",
+      "scope": "partial: front page, input, bias, interface and layout sections"
+    },
+    {
+      "id": 5,
+      "text": "FREY J. Comparison of an open-hardware electroencephalography amplifier with medical grade device in brain-computer interface applications[EB/OL]. arXiv:1606.02438, 2016[2026-11-24]. DOI:10.48550/arXiv.1606.02438.",
+      "url": "https://arxiv.org/abs/1606.02438",
+      "local": "文献调研/政策+ADS1299复现/ADS1299实现论文/P10_OpenBCI与gUSBamp对照_Frey_2016_开放稿.pdf",
+      "scope": "partial: acquisition setup, participant limitations, discussion and conclusion"
+    },
+    {
+      "id": 6,
+      "text": "乐航宇, 朱子孚, 袁思念, 等. 便携式多通道脑电信号采集系统[J]. 中国医疗器械杂志, 2022, 46(4): 404-407. DOI:10.3969/j.issn.1671-7104.2022.04.011.",
+      "url": "https://zgylqxzz.xml-journal.net/article/doi/10.3969/j.issn.1671-7104.2022.04.011",
+      "local": "文献调研/政策+ADS1299复现/ADS1299实现论文/P01_便携式多通道脑电信号采集系统_2022.pdf",
+      "scope": "partial: abstract, system block and conclusion"
+    },
+    {
+      "id": 7,
+      "text": "ZOU B, ZHENG Y, SHEN M, et al. BEATS: An open-source, high-precision, multi-channel EEG acquisition tool system[J]. IEEE Transactions on Biomedical Circuits and Systems, 2022, 16(6): 1287-1298. DOI:10.1109/TBCAS.2022.3230500.",
+      "url": "https://doi.org/10.1109/TBCAS.2022.3230500",
+      "local": "文献调研/政策+ADS1299复现/ADS1299实现论文/P04_BEATS_32通道ADS1299完整系统_开放稿.pdf",
+      "scope": "partial author preprint: abstract, architecture, DMA/FIFO and validation discussion; journal identity verified via Crossref"
+    },
+    {
+      "id": 8,
+      "text": "领慧立芯. LHE7909-x 适用于EEG和生物电势测量的低噪声4通道、6通道、8通道、24位模数转换器[DS]. Rev.C, 2025.",
+      "url": "",
+      "local": "数据手册/LHE7909 数据手册.pdf",
+      "scope": "partial: pages 1, 6, 8-14 and interface/register sections"
+    },
+    {
+      "id": 9,
+      "text": "MENG X, ZHU Y, HUANG S, et al. A solution for EEG acquisition device based on ESP32-S3 and LH7909[C]//Proceedings of the 2024 8th International Conference on Electronic Information Technology and Computer Engineering. New York: ACM, 2024: 450-456. DOI:10.1145/3711129.3711206.",
+      "url": "https://doi.org/10.1145/3711129.3711206",
+      "local": "EEG系统实现方案/A Solution for EEG Acquisition Device Based on ESP32-S3 and LH7909.pdf",
+      "scope": "partial original PDF: abstract, architecture, ring buffer, section 3.3 and conclusion; ACM live page returned 403, relied on local publisher PDF"
+    },
+    {
+      "id": 10,
+      "text": "YU R, ZHU Y, PAN Y, et al. Comparison between ADS1299 and LHE7909 on classic electroencephalogram experiments[C]//Proceedings of the 2024 International Conference on Biomedicine and Intelligent Technology. New York: ACM, 2024: 45-50. DOI:10.1145/3700486.3700494.",
+      "url": "https://doi.org/10.1145/3700486.3700494",
+      "local": "EEG系统实现方案/对比ADS1299和LHE7909论文——南京大学.pdf",
+      "scope": "partial original PDF: abstract, participants, experimental methods, results and conclusion; publisher page unavailable 403"
+    },
+    {
+      "id": 11,
+      "text": "KESTER W, BRYANT J, BYRNE M. Grounding data converters and solving the mystery of AGND and DGND[R]. MT-031, Rev.A. Analog Devices, 2008.",
+      "url": "https://www.analog.com/media/en/training-seminars/tutorials/MT-031.pdf",
+      "local": "文献调研/电源模块资料/02_ADI_MT-031混合信号接地.pdf",
+      "scope": "partial: ground planes, current return, converter grounding; document revision 10/08"
+    },
+    {
+      "id": 12,
+      "text": "ANALOG DEVICES. Decoupling techniques[R]. MT-101, Rev.0. Analog Devices, 2009.",
+      "url": "https://www.analog.com/media/en/training-seminars/tutorials/MT-101.pdf",
+      "local": "文献调研/电源模块资料/03_ADI_MT-101电源去耦.pdf",
+      "scope": "partial: supply noise, decoupling placement and parasitics; revision 03/09"
+    },
+    {
+      "id": 13,
+      "text": "STOLL C, KAY A. 如何保护运算放大器免受静电放电和电气过应力损坏[R]. ZHCAFM2. Texas Instruments, 2025.",
+      "url": "https://www.ti.com/cn/lit/an/zhcafm2/zhcafm2.pdf",
+      "local": "文献调研/静电防护/zhcafm2.pdf",
+      "scope": "partial: ESD structures, device/system protection, electrical overstress"
+    },
+    {
+      "id": 14,
+      "text": "国家科技伦理委员会人工智能伦理分委员会. 脑机接口研究伦理指引[Z/OL]. 科学技术部, (2024-02-02)[2026-11-24].",
+      "url": "https://www.most.gov.cn/kjbgz/202402/t20240202_189582.html",
+      "local": "文献调研/政策+ADS1299复现/政策相关/脑机接口研究伦理指引_2024.pdf",
+      "scope": "partial: independent review, informed consent and privacy/data provisions"
+    }
+  ]
+}

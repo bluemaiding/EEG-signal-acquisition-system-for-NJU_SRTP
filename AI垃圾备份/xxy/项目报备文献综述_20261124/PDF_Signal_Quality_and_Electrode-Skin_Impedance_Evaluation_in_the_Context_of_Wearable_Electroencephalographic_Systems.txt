@@ -1,0 +1,416 @@
+
+
+=== PDF PAGE 1 ===
+Abstract— Recent advancement in technology has brought
+about increase in the application areas of wearable 
+electroencephalographic devices. In that, new types of electrodes 
+take place, and particular attention is needed to ensure the
+required quality of obtained signals. In this study, we evaluate 
+electrode-skin impedance and signal quality for several kinds of 
+electrodes when used in conditions typical for wearable devices. 
+Results suggest that active dry electrode coated with gold alloy 
+is superior while it was challenging to obtain appropriate signal 
+quality when using passive dry electrodes. We also demonstrate 
+electrode-skin impedance measurement using the analog 
+frontend ADS1299, which is suitable for implementation in 
+wearable devices.
+Keywords— wearable EEG system, electrode-skin impedance, 
+dry electrodes, ADS1299, g.tec, g.SAHARA
+I. INTRODUCTION
+Recently, applications of wearable 
+electroencephalographic (EEG) devices increase. These 
+include neurofeedback, cognitive load monitoring, and brain￾computer interfaces, to name a few [1-3]. When using wet 
+EEG electrodes, the low electrode-skin impedance, typically 
+below 10 kΩ, ensures capturing of a signal with acceptable 
+quality [4, 5]. However, the application of classical wet 
+electrodes in wearable devices is not practical because of the 
+complicated preparation procedure and the related user 
+discomfort. Therefore, dry electrodes are actively developed 
+[6]. There is also a kind of electrode, available in existing 
+commercial EEG headsets and known as a saline-soaked felt 
+pad electrode [7]. It involves simplified preparation procedure 
+with saline solution, and thus its characteristics go closer to 
+wet electrodes, while it causes less discomfort than them. Due 
+to the nature of dry electrodes, their electrode-skin impedance 
+during normal operation is few orders of magnitude higher 
+than that of wet electrodes [8-10]. Thus, when using dry 
+electrodes, while contact impedance monitoring is still 
+desired, additional objective methods for signal quality 
+evaluation should be devised. Passive dry electrodes are also 
+very susceptible to electromagnetic interference. This problem 
+is alleviated when placing a buffer with a high input 
+impedance and a low output impedance in the close vicinity of 
+the dry electrode to implement what is known as an active dry 
+electrode [9]. So far there are no universal measures of signal 
+quality when using dry electrodes, and these are mostly 
+application-specific [10-12]. One of the approaches is to apply 
+sensory stimulation to the patient during the capturing and 
+evaluate the related evoked response potential component in 
+the EEG signal mixture [12].
+While there are works that compare the qualities of 
+different kinds of EEG electrodes, the number of electrodes
+compared in each work is limited [12, 13]. In this work, we 
+compare the impedance and signal quality of five different 
+types of electrodes, namely, a wet Ag/AgCl electrode, a 
+passive dry Ag/AgCl electrode, a commercial saline-soaked 
+felt pad electrode, a custom silver-coated electrode and a state￾of-the-art gold-alloy coated electrode. We tested the custom 
+silver-coated and the gold-alloy coated electrodes in both 
+passive and active configurations. For impedance evaluation, 
+we applied the low-noise analog front-end ADS1299. 
+Although this front-end has been widely used in previous 
+studies, only a few works covered impedance evaluation [14, 
+15]. Furthermore, as an independent indicator for signal 
+quality, we utilized steady-state visual evoked potentials.
+II. METHODS
+A. Signal acquisition
+For signal capturing we built a custom device based on the 
+analog front-end ADS1299 [16] (Fig.1). The sampling 
+frequency was 500 Hz. Digitized data were transferred to a 
+portable computer through a serial port wire connection. To 
+ensure the patient safety, the receiving computer was 
+disconnected from the mains and was powered by its built-in 
+battery during the experiments.
+B. Electrode-skin impedance evaluation
+In this work, the impedance measurement is based on 
+injecting current with a known value into the patient’s body. 
+The implementation of the method when using ADS1299 was 
+discussed in [15] and validated in [14]. For continuous
+monitoring, it is not acceptable to have the injected current 
+frequency falling within the usable EEG signal band. Thus, we 
+selected a frequency of ¼ of the sampling rate, that is, 125 Hz. 
+We also selected the lowest value of the current (a peak 
+amplitude of 6 nA). The injected signal is measured as a part 
+of the EEG signal mixture. The configuration used for 
+impedance evaluation is illustrated in Fig. 2. For a rectangular 
+signal that is symmetric towards the x-axis and has a 50% duty 
+cycle, the amplitude of the first harmonic is (4/π) the amplitude 
+of the rectangular wave. In that, under amplitude of the 
+rectangular signal, half of the peak-to-peak value is meant.
+Signal quality and electrode-skin impedance evaluation 
+in the context of wearable electroencephalographic systems*
+Zhichun Zhaoa
+, Kamen Ivanova
+, Ludwig Lubich, Olatunji Mumini Omisore, 
+Zhanyong Mei, Nan Fu, Jinying Chen, and Lei Wangb
+*This project was supported in parts by the Key Program of National 
+Natural Science Foundation of China, grant #71531004; and the Foundation 
+of Public Technology Service of Biomedical Electronics (in Shenzhen) under 
+the grant #2015B020233004;
+Z. Zhao, K. Ivanov, O. Omisore, N. Fu, and L. Wang are with the Shenzhen 
+Institutes of Advanced Technology, Chinese Academy of Sciences, Shenzhen 
+518055, China; Email: {zc.zhao, kamen, omisore, nan.fu, & wang.lei}@siat.ac.cn;
+Z. Zhao, Z. Mei (zhanyongm99@163.com) and J. Chen (chjy@cdut.edu.cn) are 
+with the College of Information Science and Technology, Chengdu University of 
+Technology, Chengdu 610059, China; L. Lubich (lvl@tu-sofia.bg) is with Faculty 
+of Telecommunications, Technical University of Sofia, Sofia 1756, Bulgaria; K. 
+Ivanov and O. Omisore are also with Shenzhen College of Advanced Technology, 
+University of Chinese Academy of Sciences, Shenzhen, China.
+aAuthors with equal contributions; bCorresponding author;
+978-1-5386-3646-6/18/$31.00 ©2018 IEEE 4965
+Authorized licensed use limited to: Nanjing University. Downloaded on September 12,2026 at 02:34:12 UTC from IEEE Xplore. Restrictions apply. 
+
+=== PDF PAGE 2 ===
+Fig. 1. General experimental framework
+The injected rectangular-wave current produces a 
+corresponding rectangular-wave voltage. Because of the 50%
+duty cycle, the first non-zero harmonic after the main one will 
+be the third one, and it falls outside the processed bandwidth. 
+Therefore, the measured voltage, caused by the injected 
+current will result only from the first harmonic. Thus the 
+impedance is determined by the measured voltage divided by 
+the first harmonic of the current. Since we measured an RMS 
+value, we have to divide it to the RMS of the first harmonic of 
+the current, which will be * (4 /  ) 2 p
+I
+. Finally, the 
+impedance is:
+p
+Hz RMS
+I
+U
+Z
+. 2. / 4 125 ( ) 
+ (1)
+where U125Hz(RMS)
+is the root mean square (RMS) of the 
+component with the frequency of the excitation signal as 
+obtained after performing a Fast Fourier Transform (FFT), and
+the amplitude of the injected square-wave current is Ip=6nA. 
+In the derivation of the impedance, we considered the 
+presence of the capacitors that form the RC-filter at the inputs 
+of the differential amplifier. Also, due to the subsampling of 
+the injected signal, there was a difference between the 
+theoretically expected value of the first harmonic and its 
+measured value. A third source of error is the tolerance of the 
+generated current, which is ±20%. To account for that 
+tolerance, before actual measurements, we performed a 
+calibration procedure using a precise resistor with a known 
+value. The impedance formed between the two electrode leads 
+is a complex one [13]. For the sake of the present work to be 
+practical, we skip analyzing the different components. In that, 
+it is assumed that the tissue impedance is much lower 
+compared to contact impedance and can be neglected. As to 
+the influence of the differential amplifier, since its input 
+impedance is very high, practically no currents flow into its 
+inputs. Values of impedance were taken from the middle point 
+of the recording session (i.e. ~ four minutes after the start).
+C. Active electrode hardware setup
+To perform experiments with dry active electrodes, we 
+used the state-of-the-art dry electrode system g.Sahara by 
+Guger Technologies OG, Austria [17]. To provide a proper 
+operating mode of the electrodes, they connect to the amplifier 
+through an interface box called g.SaharaBox. The interface 
+box has a built-in 0.1 Hz - 40 Hz filter. We connected the 
+outputs of the interface box to the input of our custom 
+ADS1299-based acquisition system taking care of the DC 
+mode at the inputs of the differential amplifier of the front-end. 
+Due to using standard connectors, it was easier to replace the
+Fig. 2. Illustration of the impedance measurement setup
+original gold-alloy coated electrode header with the silver￾coated custom electrode.
+D. Signal quality evaluation using SSVEP
+As an additional evaluation measure, we utilized the so￾called steady-state visual evoked potentials (SSVEP). They are 
+a periodic component of the EEG signal that arises as a result 
+of periodic visual stimulation and characterizes with a high 
+signal-to-noise ratio and is thus easy to detect.
+One drawback of this method is that obtaining an SSVEP 
+component can be influenced by factors such as attention and 
+fatigue that are difficult to control. In our experiments, we 
+chose a frequency of 15 Hz that, according to literature, is 
+optimal - not too low to mix with the alpha-activity, and not 
+too high, so that the amplitude of the obtained signal is high. 
+For the stimulation, a custom square light-emitting (LED) 
+panel was used, with dimensions of 80 mm x 80 mm, with a 
+LED mounted at each corner, and one LED located at the 
+center of the panel, thus having five LEDs in total. All light￾emitting diodes were of a type HLMP-EG1B-Z10DD, with a 
+wavelength of 626 nm, viewing angle of 15°, and maximum 
+brightness of 21000 mcd. The LEDs were driven by a 
+rectangular signal with 50% duty cycle, controlled using pulse 
+width modulation. For ensuring that there was no interference 
+between capturing part and the stimulation panel, the latter was 
+controlled by a separate microcontroller, the two parts had no 
+wire connection, and the captured signal was tested for the 
+absence of components with the frequency of stimulation 
+when no subject was connected. 
+E. Explored electrodes and experimental procedure
+Ten healthy subjects (eight males and two females, age 
+range 20-40) participated in the experiment. Each subject
+signed an informed consent before the experiments. The 
+experimental procedures were in accordance with the 
+Declaration of Helsinki and were approved by the ethics
+committee of the Shenzhen Institutes of Advanced 
+Technology. Parts that come in contact with the hair and skin 
+were sanitized every time before use. Subjects performed 
+experiments while sitting comfortably in a chair. In all 
+experiments, the distance between the LED panel and subject 
+eyes was maintained to be around 0.5 m. In some cases when 
+subject felt uncomfortable due to the high stimulus brightness, 
+a semi-transparent plastic sheet was placed in front of the LED 
+panel. To avoid subject fatigue, the stimulation panel blinked 
+for 5 seconds followed by being off for another 5 seconds, and 
+4966
+Authorized licensed use limited to: Nanjing University. Downloaded on September 12,2026 at 02:34:12 UTC from IEEE Xplore. Restrictions apply. 
+
+=== PDF PAGE 3 ===
+Fig. 3. Explored electrode types
+the total duration of a single recording session was 500 s. Since 
+obtaining SSVEP depends on the attention, subjects were 
+instructed to focus on one of the stimulation light-emitting
+diodes during the recording sessions. However, head and body 
+movements were not restricted.
+Each subject performed several recording sessions. First, a 
+recording was performed by simultaneously capturing signals 
+using four passive electrodes. The first electrode was a dry 
+Ag/AgCl-plated electrode (Florida Research Instruments Inc.). 
+A short-pin version TDE-200 (Fig. 3c) was used for subjects 
+with short hair, while long-pin TDE-210 (Fig. 3f) was used for 
+subjects with long hair. The second type was a custom-made 
+electrode with a diameter of 15 mm and pins with a length of 
+3 mm constructed as steel base coated with 0.3 µm silver (Fig. 
+3b). The base was produced by 3D printing using a design 
+suggested in [18]. We did not make any special effort to
+improve the contact of the dry electrodes with the skin, such 
+as skin scratching or applying extra force, since these are not 
+expected in normal daily use. The third electrode was a TDE￾201 wet electrode (Fig. 3e). We used it with conductive gel 
+(GT-10, Wuhan Greentek Pty. Ltd., Wuhan, China). The 
+fourth electrode was a saline-soaked felt pad electrode taken 
+from an Emotiv EPOC+ headset (Fig. 3a, Emotiv Inc., 
+Australia) which required the application of saline solution 
+(ReNu MultiPlus). The four electrodes were attached to a 
+Velcro band, as close as possible to each other. Care was taken 
+not to spread conductive substances aside from the designated 
+electrode. In a separate session, signals were captured using 
+the g.Sahara gold-alloy coated electrode header without active 
+electrode clip attached (Fig. 3d). The evaluated electrodes 
+were placed over the region of the occipital area (Oz position) 
+where the SSVEP component is strongest [19].
+Then, active electrode configuration was tested using the 
+active electrode clip of g.Sahara system, collecting signal 
+sequentially using original gold-alloy coated electrode and 
+then again the custom silver-coated electrode attached to the 
+active clip. In these sessions, the electrodes were mounted on 
+a g.GAMMAcap, at the Oz position. First, the short pin version 
+(7 mm) of gold-alloy coated electrode was used. In case of 
+signal failure, the session was repeated using the long-pinned 
+electrode (16 mm). 
+Electrode attachment for each case is presented in Fig. 4.
+For all recordings, for the BIAS (or GND, respectively) and
+REF electrodes, adhesive hydrogel electrodes (AC impedance
+≤ 3kOhm, DC offset voltage ≤ 100 mV) were attached at 
+the left and right mastoid areas, respectively. Before applying
+the electrodes, the skin was scratched using abrasive paper.
+Fig. 4. Electrode attachment: (a, b) four passive electrodes on a female and 
+male subject, resp.; 1: wet electrode; 2) saline-soaked felt pad; 3) dry Ag/AgCl; 
+4) silver-coated (c,d) active electrode testing in female and male subject, resp.
+III. RESULTS
+Measured electrode-skin impedance values vary between 
+subjects, measurement sites on the body, and sessions. In the 
+previous section, we listed several factors that do influence 
+the measurement accuracy significantly. Moreover, there 
+were situations when we faced saturation. To resemble natural 
+environment, the subjects were not instructed to avoid head 
+movements, which led to motion artifacts. From a practical 
+point of view, it makes sense to compare the order of the 
+electrode-skin impedance. Having these motives, we consider 
+it acceptable to provide averaged data for the impedance, 
+similarly to [13]; we discarded invalid data and used data only 
+from subjects that elicited SSVEP.
+A. Electrode-skin impedance evaluation
+The results of electrode-skin impedance measurement are 
+provided in Table I.
+TABLE I. MEASURED IMPEDANCE (AVERAGE)@125HZ
+Electrode Dry
+Ag/AgCl
+Saline
+Soaked
+Wet
+Ag/AgCl
+Silver
+Coated
+Gold
+Alloy
+Avg. Imp. (kΩ) 360 kΩ 21 kΩ 17 kΩ 250 kΩ 208 kΩ
+Fig. 5a shows the result for one of the subjects. The 
+increasing of the impedance for the dry Ag/AgCl electrode 
+implies unstable contact that degrades right after the 
+attachment. When using gold-alloy coated electrode, the 
+setting time should be taken into account. It is needed for 
+stabilization of the galvanic junction between electrode and 
+skin. We performed a single recording with longer duration to 
+examine the setting time. The impedance reached a stable 
+level after more than twenty minutes after setting the 
+electrode on the subject’s head (Fig. 5b).
+B. Signal quality evaluation based on SSVEP
+We got some success in obtaining SSVEP with passive 
+electrodes but it was generally challenging. In an active 
+electrode configuration, both gold-alloy and silver-coated 
+electrodes showed better results in SSVEP capturing (Fig. 6). 
+Gold-alloy coated electrode signal captured an SSVEP with a 
+higher amplitude. Results of SVVEP measurement are 
+presented in Table II. While gold-alloy coated active dry 
+electrode showed superior SSVEP performance among all 
+tested electrode configurations, the short-pinned version often 
+failed even in subjects with short hair.
+TABLE II. PRESENCE OF SVVEP
+Electrode Dry
+Ag/AgCl
+Saline
+Soaked
+Wet
+Ag/AgCl
+Silver
+Passive
+Silver
+Active
+Gold
+Passive
+Gold
+Active
+Presence 
+Ratio 2/10 3/10 5/10 1/10 3/6 0/1 8/9
+4967
+Authorized licensed use limited to: Nanjing University. Downloaded on September 12,2026 at 02:34:12 UTC from IEEE Xplore. Restrictions apply. 
+
+=== PDF PAGE 4 ===
+Fig. 5. Representative electrode-skin impedance measurements
+On the other side, the long-pinned version showed 
+excellent performance in all cases, including for subjects with 
+long hair, and did not require complicated preparation or 
+adjustment. When evaluating signal quality, calculation of 
+signal-to-noise ratio is required. However, in the present study 
+the visual feedback we obtain from the FFT is a reliable 
+indicator.
+IV. CONCLUSIONS
+In this work, we provide a comparison of several kinds of 
+EEG electrodes in terms of electrode-skin impedance and 
+signal quality. In that, we present impedance evaluation 
+utilizing the analog front-end ADS1299. Such a method is 
+applicable for continuous impedance monitoring in wearable 
+EEG devices. We also suggested to combine the state-of-the￾art dry electrode system g.Sahara with ADS1299 to build a 
+complete EEG capturing solution. Overall, we proved that 
+collecting a usable EEG signal with a mobile device is a 
+challenging task. There are also limitations of this work. In 
+particular, we did not evaluate the noise and frequency 
+characteristics of the compared electrodes. To account for 
+electrode setting times, and contact quality changes over time, 
+long-duration recordings are needed, in the order of at least 
+one hour. Also, all experiments were conducted while subjects 
+were sitting. An in-depth evaluation for application in mobile 
+settings would require testing for different activities of daily 
+living. For representative results, a larger number of subjects 
+is required. We consider the present work as the first step to 
+conducting larger, in-depth evaluation and comparison of
+different EEG electrode types.
+Fig. 6. A representative result when using active dry electrode g.Sahara
+ACKNOWLEDGMENT
+We thank the volunteers who participated in this study.
+REFERENCES
+[1] T. Wei, D. Chang, Y. Liu, C. Liu, C. Young, S. Liang, et al., “Portable 
+wireless neurofeedback system of EEG alpha rhythm enhances 
+memory”, BioMedical Engineering OnLine, vol. 16, p. 128, 2017.
+[2] R. Zheng, “Cognitive load measurement and application: a theoretical 
+framework for meaningful research and practice”, Taylor & Francis, 
+2017.
+[3] M. Spüler, “A high-speed brain-computer interface (BCI) using dry 
+EEG electrodes”, PLOS One, vol. 12, p. e0172400, 2017.
+[4] M. Teplan, “Fundamentals of Eeg Measurement”, 2003.
+[5] A. Tautan, V. Mihajlovic, Y. Chen, B. Grundlehner, J. Penders, and W. 
+Serdijn, "Signal quality in dry electrode EEG and the relation to skin￾electrode contact impedance magnitude” in Biodevices, 2014.
+[6] M. Lopez-Gordo, D. Sanchez-Morillo, and F. Valle, “Dry EEG 
+Electrodes”, Sensors, vol. 14, p. 12847, 2014.
+[7] EMOTIV, www.emotiv.com
+[8] Y. Chi, T. Jung, and G. Cauwenberghs, “Dry-contact and noncontact 
+biopotential electrodes: methodological review”, IEEE Reviews in 
+Biomedical Engineering, vol. 3, pp. 106-119, 2010.
+[9] J. Xu, S. Mitra, C. Hoof, R. Yazicioglu, and K. Makinwa, “Active 
+electrodes for wearable eeg acquisition: review and electronics design 
+methodology”, IEEE Reviews in Biomedical Engineering, 2017, vol. 
+PP, pp. 1-1.
+[10] Y. Higashi, Y. Yokota, and Y. Naruse, “Signal correlation between wet 
+and original dry electrodes in electroencephalogram according to the 
+contact impedance of dry electrodes”, 39th International Conference of 
+the Engineering in Medicine and Biology Society, 2017, pp. 1062-1065.
+[11] T. Radüntz, “Signal quality evaluation of emerging EEG devices”,
+Frontiers in Physiology, 2018, 9(4) .
+[12] A. M. Tăuţan, W. Serdijn, V. Mihajlović, B. Grundlehner, and J. 
+Penders, “Framework for evaluating EEG signal quality of dry 
+electrode recordings”, 9th IEEE Biomedical Circuits and Systems 
+Conference (BioCAS), 2013, pp. 186-189.
+[13] A. Albulbul, “Evaluating major electrode types for idle biological 
+signal measurements for modern medical technology”, Bioengineering, 
+2016, vol. 3, p. 20.
+[14] C. Leonardo and M. Guillermo La, “Skin-electrode impedance 
+measurement during ECG acquisition: method’s validation”, Journal of 
+Physics: Conference Series, 2016, vol. 705, p. 12.
+[15] OpenBCI: Measuring Electrode Impedance, 
+http://eeghacker.blogspot.com/2014/04/openbci-measuring-electrode￾impedance.html . Last accessed Feb. 2018.
+[16] T. Instruments, “ADS1299-x low-noise, 4-,6-,8-channel, 24-bit, 
+analog-to-digital converter for EEG and biopotential measurements”, 
+2017.
+[17] Guger Technologices OG, www.gtec.at
+[18] S. Krachunov and A. Casson, “3D Printed Dry EEG Electrodes”, 
+Sensors, vol. 16, p. 1635, 2016.
+[19] A. M. Norcia, L. G. Appelbaum, J. M. Ales, B. R. Cottereau, and B. 
+Rossion, “The steady-state visual evoked potential in vision research: 
+A review”, Journal of Vision, 2015, vol. 15, pp. 4.
+4968
+Authorized licensed use limited to: Nanjing University. Downloaded on September 12,2026 at 02:34:12 UTC from IEEE Xplore. Restrictions apply. 

@@ -1,0 +1,42 @@
+[
+  {
+    "text": "V3 design files repository",
+    "url": "https://github.com/OpenBCI/V3_Hardware_Design_Files"
+  },
+  {
+    "text": "​",
+    "url": "#openbci-cyton-board-circuit-schematic"
+  },
+  {
+    "text": "OpenBCI 32bit gerber & BOM",
+    "url": "https://github.com/OpenBCI/V3_Hardware_Design_Files/tree/master/OpenBCI%20Cyton%20Designs/OBCI_Cyton_Plots"
+  },
+  {
+    "text": "​",
+    "url": "#openbci-dongle-circuit-schematic"
+  },
+  {
+    "text": "OpenBCI Dongle Gerber & BOM",
+    "url": "https://github.com/OpenBCI/V3_Hardware_Design_Files/tree/master/OpenBCI%20Dongle%20Designs/OBCI_Dongle_Plots"
+  },
+  {
+    "text": "​",
+    "url": "#openbci-daisy-module-circuit-schematic"
+  },
+  {
+    "text": "OpenBCI Daisy Module Gerber Files",
+    "url": "https://github.com/OpenBCI/V3_Hardware_Design_Files/tree/master/OpenBCI%20Daisy%20Designs/OBCI_Daisy_Plots"
+  },
+  {
+    "text": "OpenBCI Cyton Board Circuit Schematic",
+    "url": "#openbci-cyton-board-circuit-schematic"
+  },
+  {
+    "text": "OpenBCI Dongle Circuit Schematic",
+    "url": "#openbci-dongle-circuit-schematic"
+  },
+  {
+    "text": "OpenBCI Daisy Module Circuit Schematic",
+    "url": "#openbci-daisy-module-circuit-schematic"
+  }
+]

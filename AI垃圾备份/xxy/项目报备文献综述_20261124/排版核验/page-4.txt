@@ -1,0 +1,16 @@
+4
+参考文献
+[1] USAKLI A B. Improvement of EEG signal acquisition: An electrical aspect for state of the art
+of front end[J]. Computational Intelligence and Neuroscience, 2010, 2010: 630649. DOI:10.1155/2010/630649. [2] 工业和信息化部, 国家发展改革委, 教育部, 等. 关于推动脑机接口产业创新发展的实施意
+见: 工信部联科〔2025〕164 号[Z/OL]. (2025-07-30)[2026-11-24]. https://www.miit.gov.cn/jgsj/kjs/wjfb/art/2025/art_438e059801414869abc50abdb06eeac6.html
+[3] ZHAO Z, IVANOV K, LUBICH L, et al. Signal quality and electrode-skin impedance
+evaluation in the context of wearable electroencephalographic systems[C]//2018 40th Annual
+International Conference of the IEEE Engineering in Medicine and Biology Society. IEEE, 2018: 4965-4968. DOI:10.1109/EMBC.2018.8513457. [4] TEXAS INSTRUMENTS. ADS1299, ADS1299-4, ADS1299-6: Low-noise, 4-, 6-, 8-channel, 24-bit, analog-to-digital converter for EEG and biopotential measurements[DS]. SBAS499C, 2017. [5] FREY J. Comparison of an open-hardware electroencephalography amplifier with medical
+grade device in brain-computer interface applications[EB/OL]. arXiv:1606.02438, 2016[2026-11-24]. DOI:10.48550/arXiv.1606.02438. [6] 乐航宇, 朱子孚, 袁思念, 等. 便携式多通道脑电信号采集系统[J]. 中国医疗器械杂志, 2022, 46(4): 404-407. DOI:10.3969/j.issn.1671-7104.2022.04.011. [7] ZOU B, ZHENG Y, SHEN M, et al. BEATS: An open-source, high-precision, multi-channel
+EEG acquisition tool system[J]. IEEE Transactions on Biomedical Circuits and Systems, 2022, 16(6): 1287-1298. DOI:10.1109/TBCAS.2022.3230500. [8] 领慧立芯. LHE7909-x 适用于 EEG 和生物电势测量的低噪声 4 通道、6 通道、8 通道、
+24 位模数转换器[DS]. Rev.C, 2025. [9] MENG X, ZHU Y, HUANG S, et al. A solution for EEG acquisition device based on ESP32- S3 and LH7909[C]//Proceedings of the 2024 8th International Conference on Electronic
+Information Technology and Computer Engineering. New York: ACM, 2024: 450-456. DOI:10.1145/3711129.3711206. [10] YU R, ZHU Y, PAN Y, et al. Comparison between ADS1299 and LHE7909 on classic
+electroencephalogram experiments[C]//Proceedings of the 2024 International Conference on
+Biomedicine and Intelligent Technology. New York: ACM, 2024: 45-50. DOI:10.1145/3700486.3700494. [11] KESTER W, BRYANT J, BYRNE M. Grounding data converters and solving the mystery of
+AGND and DGND[R]. MT-031, Rev.A. Analog Devices, 2008. [12] ANALOG DEVICES. Decoupling techniques[R]. MT-101, Rev.0. Analog Devices, 2009. [13] STOLL C, KAY A. 如何保护运算放大器免受静电放电和电气过应力损坏[R]. ZHCAFM2. Texas Instruments, 2025. [14] 国家科技伦理委员会人工智能伦理分委员会. 脑机接口研究伦理指引[Z/OL]. 科学技术
+部, (2024-02-02)[2026-11-24]. https://www.most.gov.cn/kjbgz/202402/t20240202_189582.html

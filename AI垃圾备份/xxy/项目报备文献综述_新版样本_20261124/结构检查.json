@@ -1,0 +1,25 @@
+{
+  "body_non_whitespace_characters": 6941,
+  "body_chinese_characters": 5683,
+  "all_paragraph_non_whitespace_characters": 9822,
+  "figures": 8,
+  "references": 15,
+  "citation_ids": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+  ],
+  "docx": "D:\\Desktop\\知识库\\03 项目\\姜乃卓大创\\文献调研\\基于国产LHE7909-8的8通道脑电信号采集系统设计_文献综述_按样本修订版.docx"
+}

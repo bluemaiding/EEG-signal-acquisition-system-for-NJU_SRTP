@@ -1,0 +1,82 @@
+[
+  {
+    "name": "01_便携式多通道脑电信号采集系统_2018",
+    "url": "https://www.ejournal.org.cn/CN/article/downloadArticleFile.do?attachType=PDF&id=10549",
+    "status": "failed",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "name": "02_Modular_Board_EEG_2018",
+    "url": "https://mdpi-res.com/d_attachment/sensors/sensors-18-02140/article_deploy/sensors-18-02140.pdf",
+    "final": "https://mdpi-res.com/d_attachment/sensors/sensors-18-02140/article_deploy/sensors-18-02140.pdf",
+    "path": "D:\\Desktop\\知识库\\03 项目\\姜乃卓大创\\文献调研\\xxy\\ADS1299实现论文\\02_Modular_Board_EEG_2018.pdf",
+    "pages": 17,
+    "bytes": 6103216,
+    "sha256": "f8566cd6586a7cef13a9fca8dcf8de1e95ad1bf36f157322f694593eefeedb7f",
+    "direct": false,
+    "status": "ok"
+  },
+  {
+    "name": "03_Wireless_8Channel_Vo_2017",
+    "url": "https://jst.vn/index.php/etsd/article/download/690/635/635",
+    "status": "failed",
+    "error": "HTTP Error 404: Not Found"
+  },
+  {
+    "name": "04_Creamino_2019",
+    "url": "https://cris.unibo.it/retrieve/handle/11585/661710/e1dcb339-7f32-7715-e053-1705fe0a6cc9/PP%20Creamino_A_Cost-Effective_Open-Source_EEG-Based_BCI_System.pdf",
+    "status": "failed",
+    "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1010)>"
+  },
+  {
+    "name": "05_CochlEEG_2019",
+    "url": "https://www.etsmtl.ca/docs/unites-de-recherche/criteas/documents/tbcas2887384",
+    "status": "failed",
+    "error": "HTTP Error 404: Not Found"
+  },
+  {
+    "name": "06_Reconfigurable_OpenEEG_2018",
+    "url": "https://mdpi-res.com/d_attachment/sensors/sensors-18-02363/article_deploy/sensors-18-02363.pdf",
+    "final": "https://mdpi-res.com/d_attachment/sensors/sensors-18-02363/article_deploy/sensors-18-02363.pdf",
+    "path": "D:\\Desktop\\知识库\\03 项目\\姜乃卓大创\\文献调研\\xxy\\ADS1299实现论文\\06_Reconfigurable_OpenEEG_2018.pdf",
+    "pages": 20,
+    "bytes": 3970897,
+    "sha256": "1631ce16da47ab2da1853221daeaea400a001d9694bd9f312778fb1265ea900d",
+    "direct": false,
+    "status": "ok"
+  },
+  {
+    "name": "07_LowCost_Mobile_SSVEP_2016",
+    "url": "https://hal.inria.fr/hal-01311643/document",
+    "status": "failed",
+    "error": "Not PDF: <!doctype html><html lang=\"en\"><head><title>Making sure you&"
+  },
+  {
+    "name": "08_WEEGEE_2022",
+    "url": "https://jkiees.org/archive/view_article_pdf?pid=jkiees-33-12-957",
+    "status": "failed",
+    "error": "HTTP Error 500: Internal Server Error"
+  },
+  {
+    "name": "09_DryElectrode_Wireless_2021",
+    "url": "https://mdpi-res.com/d_attachment/applsci/applsci-11-04728/article_deploy/applsci-11-04728.pdf",
+    "final": "https://mdpi-res.com/d_attachment/applsci/applsci-11-04728/article_deploy/applsci-11-04728.pdf",
+    "path": "D:\\Desktop\\知识库\\03 项目\\姜乃卓大创\\文献调研\\xxy\\ADS1299实现论文\\09_DryElectrode_Wireless_2021.pdf",
+    "pages": 23,
+    "bytes": 2298714,
+    "sha256": "cea156ae9130fbcf055a6f1b728e3ddb2b0ab49c838fb0b760b0bc7cd359ff0e",
+    "direct": false,
+    "status": "ok"
+  },
+  {
+    "name": "10_LowCost_Wireless_EEG_Neurofeedback_2023",
+    "url": "https://mdpi-res.com/d_attachment/applsci/applsci-13-00096/article_deploy/applsci-13-00096.pdf",
+    "final": "https://mdpi-res.com/d_attachment/applsci/applsci-13-00096/article_deploy/applsci-13-00096.pdf",
+    "path": "D:\\Desktop\\知识库\\03 项目\\姜乃卓大创\\文献调研\\xxy\\ADS1299实现论文\\10_LowCost_Wireless_EEG_Neurofeedback_2023.pdf",
+    "pages": 25,
+    "bytes": 3026616,
+    "sha256": "f6c322a97e69d085575d17c2e9cf0596e941464db31b2cc2b6c36517edd2b54a",
+    "direct": false,
+    "status": "ok"
+  }
+]

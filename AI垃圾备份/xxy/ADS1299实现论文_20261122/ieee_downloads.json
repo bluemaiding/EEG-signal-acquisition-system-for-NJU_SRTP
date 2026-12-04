@@ -1,0 +1,32 @@
+[
+  {
+    "name": "PiEEG_IEEE_2022",
+    "id": "9707969",
+    "status": "failed",
+    "error": "Expecting value: line 1 column 1 (char 0)"
+  },
+  {
+    "name": "8Channel_Mobile_EEG_IEEE_2018",
+    "id": "8596959",
+    "status": "failed",
+    "error": "Expecting value: line 1 column 1 (char 0)"
+  },
+  {
+    "name": "RealTime_Impedance_EEG_IEEE_2020",
+    "id": "9263533",
+    "pages": 5,
+    "bytes": 413482,
+    "sha256": "69861e689bce436be334641c9b35be9807a41158537694982297a1fdd81f4636",
+    "status": "ok",
+    "source": "IEEE browser Nanjing University institutional access"
+  },
+  {
+    "name": "EEG_ADS1299FE_IEEE_2015",
+    "id": "7359346",
+    "pages": 5,
+    "bytes": 886093,
+    "sha256": "9d013663303d5c23cdd1816603d4396dbe00b6c6454b7f7bd3166bd038e3150b",
+    "status": "ok",
+    "source": "IEEE browser Nanjing University institutional access"
+  }
+]
