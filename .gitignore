@@ -8,3 +8,14 @@ AI垃圾备份/
 申请书.docx
 文献综述.docx
 文献综述.pdf
+# ---- Keil MDK 构建产物与 Python 缓存（2026-12-11）----
+STM32主控部分-xxy/EEG_on_STM32/MDK-ARM/ADC_Voltage/
+STM32主控部分-xxy/EEG_on_STM32/MDK-ARM/DebugConfig/
+Listings/
+Objects/
+*.uvguix.*
+__pycache__/
+*.pyc
+JLinkLog.txt
+*.bak
+~$*
